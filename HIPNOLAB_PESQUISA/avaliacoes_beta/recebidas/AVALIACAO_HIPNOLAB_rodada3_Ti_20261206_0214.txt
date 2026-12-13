@@ -1,0 +1,286 @@
+﻿HIPNO-LAB · avaliação das vozes · rodada 3
+Avaliador: Ti
+Data: 05/12/2026, 23:14:47
+Avaliados: 23 de 24
+
+#001 Tammy Grit (expressiva): boa — ela é boa, mas parece um pouco forçada.
+#002 Tammy Grit (expressiva pausada): boa — ela é boa, mas parece um pouco forçada.
+#003 Tammy Grit (natural pausada): mais ou menos — ela é boa, mas parece um pouco forçada, "leve" e "luz verde" fitou robotizada.
+#004 Aaron Dreschner (expressiva): mais ou menos — em "suave" teve um corte abrupto da fala, ela soa natural, mas meio robotizada.
+#005 Aaron Dreschner (expressiva pausada): mais ou menos — em "pouco mais" teve uma travada, ela soa natural, mas meio robotizada.
+#006 Aaron Dreschner (natural pausada): mais ou menos — em "leve" soa meio robotizada e em "suave" tem um corte abrupto da frase, ela soa natural, mas meio robotizada.
+#007 Asya Anara (expressiva): mais ou menos — ela é boa, mas parece um pouco forçada, também meio robotizada.
+#008 Asya Anara (expressiva pausada): boa — não parece pausada, mas é menos forçada que "#007".
+#009 Asya Anara (natural pausada): melhor — em "leve" e "aqui e agora" soou robotizado, mas melhor que suas outras versões "#007 e #008".
+#010 Zofija Kendrick (expressiva): melhor
+#011 Zofija Kendrick (expressiva pausada): melhor — em "seguro" soou meio robotizado.
+#012 Zofija Kendrick (natural pausada): melhor — em "suave" soou meio robotizado.
+#013 Baldur Sanjin (expressiva): mais ou menos — ela é boa, mas parece um pouco forçada.
+#014 Baldur Sanjin (expressiva pausada): mais ou menos — ela é boa, mas parece um pouco forçada.
+#015 Baldur Sanjin (natural pausada): ruim — ela é boa, mas parece um pouco forçada e meio robotizada.
+#016 Nova Hogarth (expressiva): boa — ela é boa, mas parece um pouco forçada.
+#017 Nova Hogarth (expressiva pausada): boa — em "luz verde" soou meio robotizado, ela é boa, mas parece um pouco forçada.
+#018 Nova Hogarth (natural pausada): sem nota — em "leve" soou meio robotizado, ela é boa, mas parece um pouco forçada, porém melhor que suas outras versões "#016 e #017".
+#019 Narelle Moon (expressiva): mais ou menos — em "fecharem" e "leve" soou robotizado, a voz errou a fonética de "suave", ela é boa, mas parece um pouco forçada.
+#020 Narelle Moon (expressiva pausada): boa — ela soa natural, mas meio robotizada.
+#021 Narelle Moon (natural pausada): boa — em "leve" soou robotizado, mas soou natural.
+#022 Luis Moray (expressiva): mais ou menos — ela é boa, mas parece um pouco forçada, também meio robotizada.
+#023 Luis Moray (expressiva pausada): mais ou menos — ela é boa, mas parece um pouco forçada, também meio robotizada, ela se atropelou em "onde uma luz verde se abre, suave", faltando a respiração da virgula antes de "suave".
+#024 Luis Moray (natural pausada): mais ou menos — ela é boa, mas parece um pouco forçada, também meio robotizada.
+
+(fim da avaliação HIPNO-LAB rodada 3)
+
+----- DADOS PARA O PROGRAMA DO DOUGLAS (nao apague) -----
+{
+ "formato": "HIPNOLAB_AVALIACAO_V1",
+ "programa": "HIPNO-LAB",
+ "rodada": 3,
+ "avaliador": "Ti",
+ "quando": "2026-12-06T02:14:47.339Z",
+ "navegador": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+ "geral": "",
+ "total": 24,
+ "itens": [
+  {
+   "n": 1,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz3_001.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "ela é boa, mas parece um pouco forçada."
+  },
+  {
+   "n": 2,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "expressiva pausada",
+   "arquivo": "voz3_002.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "ela é boa, mas parece um pouco forçada."
+  },
+  {
+   "n": 3,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "natural pausada",
+   "arquivo": "voz3_003.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "ela é boa, mas parece um pouco forçada, \"leve\" e \"luz verde\" fitou robotizada."
+  },
+  {
+   "n": 4,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz3_004.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "em \"suave\" teve um corte abrupto da fala, ela soa natural, mas meio robotizada."
+  },
+  {
+   "n": 5,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "expressiva pausada",
+   "arquivo": "voz3_005.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "em \"pouco mais\" teve uma travada, ela soa natural, mas meio robotizada."
+  },
+  {
+   "n": 6,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "natural pausada",
+   "arquivo": "voz3_006.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "em \"leve\" soa meio robotizada e em \"suave\" tem um corte abrupto da frase, ela soa natural, mas meio robotizada."
+  },
+  {
+   "n": 7,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz3_007.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "ela é boa, mas parece um pouco forçada, também meio robotizada."
+  },
+  {
+   "n": 8,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "expressiva pausada",
+   "arquivo": "voz3_008.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "não parece pausada, mas é menos forçada que \"#007\"."
+  },
+  {
+   "n": 9,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "natural pausada",
+   "arquivo": "voz3_009.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": "em \"leve\" e \"aqui e agora\" soou robotizado, mas melhor que suas outras versões \"#007 e #008\"."
+  },
+  {
+   "n": 10,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz3_010.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": ""
+  },
+  {
+   "n": 11,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "expressiva pausada",
+   "arquivo": "voz3_011.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": "em \"seguro\" soou meio robotizado."
+  },
+  {
+   "n": 12,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "natural pausada",
+   "arquivo": "voz3_012.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": "em \"suave\" soou meio robotizado."
+  },
+  {
+   "n": 13,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz3_013.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "ela é boa, mas parece um pouco forçada."
+  },
+  {
+   "n": 14,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "expressiva pausada",
+   "arquivo": "voz3_014.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "ela é boa, mas parece um pouco forçada."
+  },
+  {
+   "n": 15,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "natural pausada",
+   "arquivo": "voz3_015.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "ela é boa, mas parece um pouco forçada e meio robotizada."
+  },
+  {
+   "n": 16,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz3_016.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "ela é boa, mas parece um pouco forçada."
+  },
+  {
+   "n": 17,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "expressiva pausada",
+   "arquivo": "voz3_017.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "em \"luz verde\" soou meio robotizado, ela é boa, mas parece um pouco forçada."
+  },
+  {
+   "n": 18,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "natural pausada",
+   "arquivo": "voz3_018.wav",
+   "marca": "sem nota",
+   "nota": null,
+   "comentario": "em \"leve\" soou meio robotizado, ela é boa, mas parece um pouco forçada, porém melhor que suas outras versões \"#016 e #017\"."
+  },
+  {
+   "n": 19,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz3_019.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "em \"fecharem\" e \"leve\" soou robotizado, a voz errou a fonética de \"suave\",  ela é boa, mas parece um pouco forçada."
+  },
+  {
+   "n": 20,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "expressiva pausada",
+   "arquivo": "voz3_020.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "ela soa natural, mas meio robotizada."
+  },
+  {
+   "n": 21,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "natural pausada",
+   "arquivo": "voz3_021.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "em \"leve\" soou robotizado, mas soou natural."
+  },
+  {
+   "n": 22,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz3_022.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "ela é boa, mas parece um pouco forçada, também meio robotizada."
+  },
+  {
+   "n": 23,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "expressiva pausada",
+   "arquivo": "voz3_023.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "ela é boa, mas parece um pouco forçada, também meio robotizada, ela se atropelou em \"onde uma luz verde se abre, suave\", faltando a respiração da virgula antes de \"suave\"."
+  },
+  {
+   "n": 24,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "natural pausada",
+   "arquivo": "voz3_024.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "ela é boa, mas parece um pouco forçada, também meio robotizada."
+  }
+ ]
+}
+----- FIM DOS DADOS -----

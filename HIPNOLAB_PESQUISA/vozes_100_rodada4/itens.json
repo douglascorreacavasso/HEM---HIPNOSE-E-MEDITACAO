@@ -1,0 +1,5569 @@
+[
+ {
+  "n": 1,
+  "voz": "Nova Hogarth",
+  "genero": "feminina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.6,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Estou aqui bem pertinho, e a minha voz vai ficando cada vez mais macia.",
+  "arquivo": "voz4_001.wav",
+  "leitor_ouviu": "Estou aqui bem pertinho.  E a minha voz vai ficando cada vez mais macia.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Estou aqui bem pertinho",
+    "ouviu": "Estou aqui bem pertinho.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.328,
+    "corte_fim": 0.34,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e a minha voz vai ficando cada vez mais macia",
+    "ouviu": "E a minha voz vai ficando cada vez mais macia.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.25,
+    "corte_fim": 0.3,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.1
+ },
+ {
+  "n": 2,
+  "voz": "Nova Hogarth",
+  "genero": "feminina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.6,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Aqui, bem no seu ouvido, eu conto um segredo: você já sabe relaxar.",
+  "arquivo": "voz4_002.wav",
+  "leitor_ouviu": "Aqui, bem no seu ouvido.  Eu conto um segredo.  Você já sabe relaxar.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 5,
+  "pedacos": [
+   {
+    "pedaco": "Aqui, bem no seu ouvido",
+    "ouviu": "Aqui, bem no seu ouvido.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.272,
+    "corte_fim": 0.24,
+    "versoes": 1
+   },
+   {
+    "pedaco": "eu conto um segredo",
+    "ouviu": "Eu conto um segredo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.316,
+    "corte_fim": 0.24,
+    "versoes": 1
+   },
+   {
+    "pedaco": "você já sabe relaxar",
+    "ouviu": "Você já sabe relaxar.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.369,
+    "corte_fim": 0.33,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 7.6
+ },
+ {
+  "n": 3,
+  "voz": "Nova Hogarth",
+  "genero": "feminina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.6,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Solte o ar pela boca, bem devagar, e espere.",
+  "arquivo": "voz4_003.wav",
+  "leitor_ouviu": "Solte o ar pela boca, bem devagar, e espere.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Solte o ar pela boca, bem devagar, e espere",
+    "ouviu": "Solte o ar pela boca, bem devagar, e espere.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.26,
+    "corte_fim": 0.41,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 5.2
+ },
+ {
+  "n": 4,
+  "voz": "Nova Hogarth",
+  "genero": "feminina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.55,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Agora a sua atenção se junta num só lugar, clara e firme.",
+  "arquivo": "voz4_004.wav",
+  "leitor_ouviu": "Agora, a sua atenção se junta num só lugar.  Clara e firme.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 5,
+  "pedacos": [
+   {
+    "pedaco": "Agora a sua atenção se junta num só lugar",
+    "ouviu": "Agora, a sua tensão se junta num só lugar.",
+    "palavras": 0.889,
+    "sobra": 0.0,
+    "confianca": -0.237,
+    "corte_fim": 0.23,
+    "versoes": 2
+   },
+   {
+    "pedaco": "clara e firme",
+    "ouviu": "clara e firme.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.361,
+    "corte_fim": 0.16,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 5.9
+ },
+ {
+  "n": 5,
+  "voz": "Nova Hogarth",
+  "genero": "feminina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.55,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Feche os olhos agora.",
+  "arquivo": "voz4_005.wav",
+  "leitor_ouviu": "Feche os olhos agora.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Feche os olhos agora",
+    "ouviu": "Feche os olhos agora.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.356,
+    "corte_fim": 0.31,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 1.8
+ },
+ {
+  "n": 6,
+  "voz": "Nova Hogarth",
+  "genero": "feminina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.75,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "Bom dia! Hoje é um ótimo dia para começar algo novo.",
+  "arquivo": "voz4_006.wav",
+  "leitor_ouviu": "Bom dia, hoje é um ótimo dia para começar algo novo.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Bom dia, Hoje é um ótimo dia para começar algo novo",
+    "ouviu": "Bom dia. Hoje é um ótimo dia para começar algo novo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.252,
+    "corte_fim": 0.36,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.5
+ },
+ {
+  "n": 7,
+  "voz": "Nova Hogarth",
+  "genero": "feminina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.7,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Eu sei que hoje foi difícil, e está tudo bem sentir isso.",
+  "arquivo": "voz4_007.wav",
+  "leitor_ouviu": "Eu sei que hoje foi difícil, e está tudo bem sentir isso.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Eu sei que hoje foi difícil",
+    "ouviu": "Eu sei que hoje foi difícil.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.276,
+    "corte_fim": 0.28,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e está tudo bem sentir isso",
+    "ouviu": "E está tudo bem sentir isso.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.289,
+    "corte_fim": 0.54,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.3
+ },
+ {
+  "n": 8,
+  "voz": "Nova Hogarth",
+  "genero": "feminina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.6,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "Tudo está em paz, e você pode descansar.",
+  "arquivo": "voz4_008.wav",
+  "leitor_ouviu": "Tudo está em paz.  E você pode descansar.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Tudo está em paz",
+    "ouviu": "Tudo está em paz.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.422,
+    "corte_fim": 0.37,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e você pode descansar",
+    "ouviu": "e você pode descansar.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.312,
+    "corte_fim": 0.4,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 4.6
+ },
+ {
+  "n": 9,
+  "voz": "Nova Hogarth",
+  "genero": "feminina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.72,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Imagine uma porta de madeira antiga, e atrás dela, um jardim secreto.",
+  "arquivo": "voz4_009.wav",
+  "leitor_ouviu": "Imagine uma porta de madeira antiga. E atrás dela, um jardim secreto.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 6,
+  "pedacos": [
+   {
+    "pedaco": "Imagine uma porta de madeira antiga",
+    "ouviu": "Imagine uma porta de madeira antiga.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.245,
+    "corte_fim": 0.35,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e atrás dela",
+    "ouviu": "e atrás dela.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.24,
+    "corte_fim": 0.34,
+    "versoes": 2
+   },
+   {
+    "pedaco": "um jardim secreto",
+    "ouviu": "Um jardim secreto.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.365,
+    "corte_fim": 0.32,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 6.6
+ },
+ {
+  "n": 10,
+  "voz": "Nova Hogarth",
+  "genero": "feminina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Vamos começar com calma, ajeite o corpo do jeito mais confortável.",
+  "arquivo": "voz4_010.wav",
+  "leitor_ouviu": "Vamos começar com calma. Ajeite o corpo do jeito mais confortável.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Vamos começar com calma",
+    "ouviu": "Vamos começar com calma.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.299,
+    "corte_fim": 0.59,
+    "versoes": 1
+   },
+   {
+    "pedaco": "ajeite o corpo do jeito mais confortável",
+    "ouviu": "Ajeite o corpo do jeito mais confortável.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.217,
+    "corte_fim": 0.32,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.6
+ },
+ {
+  "n": 11,
+  "voz": "Asya Anara",
+  "genero": "feminina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.6,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Ouça o som suave das palavras, uma de cada vez, sem pressa nenhuma.",
+  "arquivo": "voz4_011.wav",
+  "leitor_ouviu": "Ouça o som suave das palavras. Uma de cada vez. Sem pressa nenhuma.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 5,
+  "pedacos": [
+   {
+    "pedaco": "Ouça o som suave das palavras",
+    "ouviu": "Ouça o som suave das palavras.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.198,
+    "corte_fim": 0.42,
+    "versoes": 1
+   },
+   {
+    "pedaco": "uma de cada vez",
+    "ouviu": "uma de cada vez.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.38,
+    "corte_fim": 0.53,
+    "versoes": 1
+   },
+   {
+    "pedaco": "sem pressa nenhuma",
+    "ouviu": "Sem pressa nenhuma.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.364,
+    "corte_fim": 0.29,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 7.8
+ },
+ {
+  "n": 12,
+  "voz": "Asya Anara",
+  "genero": "feminina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.6,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Escute só deste lado, e perceba o outro lado ficando em silêncio.",
+  "arquivo": "voz4_012.wav",
+  "leitor_ouviu": "escute só deste lado  e perceba o outro lado ficando em silêncio.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Escute só deste lado",
+    "ouviu": "escute só deste lado",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.388,
+    "corte_fim": 0.32,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e perceba o outro lado ficando em silêncio",
+    "ouviu": "E perceba o outro lado ficando em silêncio.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.18,
+    "corte_fim": 0.31,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.8
+ },
+ {
+  "n": 13,
+  "voz": "Asya Anara",
+  "genero": "feminina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.6,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Uma respiração, mais uma, e o corpo fica mais pesado.",
+  "arquivo": "voz4_013.wav",
+  "leitor_ouviu": "Uma respiração, mais uma.  E o corpo fica mais pesado.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Uma respiração, mais uma",
+    "ouviu": "Uma respiração, mais uma.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.3,
+    "corte_fim": 0.31,
+    "versoes": 2
+   },
+   {
+    "pedaco": "e o corpo fica mais pesado",
+    "ouviu": "e o corpo fica mais pesado.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.265,
+    "corte_fim": 0.28,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.2
+ },
+ {
+  "n": 14,
+  "voz": "Asya Anara",
+  "genero": "feminina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.55,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Escolha uma tarefa, e veja todo o resto ficar em segundo plano.",
+  "arquivo": "voz4_014.wav",
+  "leitor_ouviu": "Escolha uma tarefa.  E veja todo o resto ficar em segundo plano.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Escolha uma tarefa",
+    "ouviu": "Escolha uma tarefa.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.34,
+    "corte_fim": 0.35,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e veja todo o resto ficar em segundo plano",
+    "ouviu": "E veja todo o resto ficar em segundo plano.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.191,
+    "corte_fim": 0.41,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.2
+ },
+ {
+  "n": 15,
+  "voz": "Asya Anara",
+  "genero": "feminina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.55,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Inspire fundo, segure, e solte tudo de uma vez.",
+  "arquivo": "voz4_015.wav",
+  "leitor_ouviu": "inspire fundo, segure e solte tudo de uma vez.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Inspire fundo, segure",
+    "ouviu": "inspire fundo, segure.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.392,
+    "corte_fim": 0.36,
+    "versoes": 3
+   },
+   {
+    "pedaco": "e solte tudo de uma vez",
+    "ouviu": "E solte tudo de uma vez.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.268,
+    "corte_fim": 0.29,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.4
+ },
+ {
+  "n": 16,
+  "voz": "Asya Anara",
+  "genero": "feminina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.75,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "Sinta a energia subindo pelos pés e chegando até o topo da cabeça.",
+  "arquivo": "voz4_016.wav",
+  "leitor_ouviu": "Sinta a energia subindo pelos pés e chegando até o topo da cabeça.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Sinta a energia subindo pelos pés e chegando até o topo da cabeça",
+    "ouviu": "Sinta a energia subindo pelos pés e chegando até o topo da cabeça.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.149,
+    "corte_fim": 0.38,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.4
+ },
+ {
+  "n": 17,
+  "voz": "Asya Anara",
+  "genero": "feminina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.7,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Às vezes a saudade aperta, e a gente só precisa respirar.",
+  "arquivo": "voz4_017.wav",
+  "leitor_ouviu": "Às vezes a saudade aperta e a gente só precisa respirar.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Às vezes a saudade aperta",
+    "ouviu": "Às vezes a saudade aperta.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.206,
+    "corte_fim": 0.47,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e a gente só precisa respirar",
+    "ouviu": "e a gente só precisa respirar.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.329,
+    "corte_fim": 0.45,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.8
+ },
+ {
+  "n": 18,
+  "voz": "Asya Anara",
+  "genero": "feminina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.6,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "A brisa da tarde passa devagar pelas folhas.",
+  "arquivo": "voz4_018.wav",
+  "leitor_ouviu": "A brisa da tarde passa devagar pelas folhas.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "A brisa da tarde passa devagar pelas folhas",
+    "ouviu": "A brisa da tarde passa devagar pelas folhas.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.21,
+    "corte_fim": 0.52,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.1
+ },
+ {
+  "n": 19,
+  "voz": "Asya Anara",
+  "genero": "feminina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.72,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Primeiro, você percebe o som. Depois, o cheiro. E por fim, a cor.",
+  "arquivo": "voz4_019.wav",
+  "leitor_ouviu": "Primeiro, você percebe o som.  Depois, o cheiro.  E, por fim, a cor.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 5,
+  "pedacos": [
+   {
+    "pedaco": "Primeiro, você percebe o som",
+    "ouviu": "Primeiro, você percebe o som.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.288,
+    "corte_fim": 0.35,
+    "versoes": 1
+   },
+   {
+    "pedaco": "Depois, o cheiro",
+    "ouviu": "Depois, o cheiro.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.362,
+    "corte_fim": 0.25,
+    "versoes": 3
+   },
+   {
+    "pedaco": "E por fim, a cor",
+    "ouviu": "E, por fim, a cor.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.34,
+    "corte_fim": 0.23,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 8.2
+ },
+ {
+  "n": 20,
+  "voz": "Asya Anara",
+  "genero": "feminina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Hoje a gente vai fazer um exercício simples de respiração.",
+  "arquivo": "voz4_020.wav",
+  "leitor_ouviu": "Hoje a gente vai fazer um exercício simples de respiração.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Hoje a gente vai fazer um exercício simples de respiração",
+    "ouviu": "Hoje a gente vai fazer um exercício simples de respiração.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.161,
+    "corte_fim": 0.46,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.6
+ },
+ {
+  "n": 21,
+  "voz": "Chandra MacFarland",
+  "genero": "feminina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.6,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Repare como o silêncio entre as frases também acalma.",
+  "arquivo": "voz4_021.wav",
+  "leitor_ouviu": "Repare como o silêncio entre as frases também acalma.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Repare como o silêncio entre as frases também acalma",
+    "ouviu": "Repare como o silêncio entre as frases também acalma.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.173,
+    "corte_fim": 0.43,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.4
+ },
+ {
+  "n": 22,
+  "voz": "Chandra MacFarland",
+  "genero": "feminina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.6,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "A minha voz entra devagar e vai direto para onde está o cansaço.",
+  "arquivo": "voz4_022.wav",
+  "leitor_ouviu": "A minha voz entra devagar e vai direto para onde está o cansaço.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "A minha voz entra devagar e vai direto para onde está o cansaço",
+    "ouviu": "A minha voz entra devagar e vai direto para onde está o cansaço.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.152,
+    "corte_fim": 0.41,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.1
+ },
+ {
+  "n": 23,
+  "voz": "Chandra MacFarland",
+  "genero": "feminina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.6,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Os pés descansam, as pernas descansam, tudo descansa.",
+  "arquivo": "voz4_023.wav",
+  "leitor_ouviu": "Os pés descansam.  As pernas descansam.  Tudo descansa.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Os pés descansam",
+    "ouviu": "Os pés descansam.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.311,
+    "corte_fim": 0.34,
+    "versoes": 1
+   },
+   {
+    "pedaco": "as pernas descansam, tudo descansa",
+    "ouviu": "As pernas descansam, tudo descansa.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.247,
+    "corte_fim": 0.34,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.3
+ },
+ {
+  "n": 24,
+  "voz": "Chandra MacFarland",
+  "genero": "feminina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.55,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "A sua mente fica afiada, como uma lâmina bem cuidada.",
+  "arquivo": "voz4_024.wav",
+  "leitor_ouviu": "A sua mente fica afiada.  Como uma lâmina bem cuidada.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "A sua mente fica afiada",
+    "ouviu": "A sua mente fica afiada.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.271,
+    "corte_fim": 0.42,
+    "versoes": 1
+   },
+   {
+    "pedaco": "como uma lâmina bem cuidada",
+    "ouviu": "Como uma lâmina bem cuidada.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.255,
+    "corte_fim": 0.25,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 5.1
+ },
+ {
+  "n": 25,
+  "voz": "Chandra MacFarland",
+  "genero": "feminina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.55,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Sente-se com a coluna reta e as mãos sobre as pernas.",
+  "arquivo": "voz4_025.wav",
+  "leitor_ouviu": "Sente-se com a coluna reta e as mãos sobre as pernas.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Sente-se com a coluna reta e as mãos sobre as pernas",
+    "ouviu": "Sente-se com a coluna reta e as mãos sobre as pernas.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.183,
+    "corte_fim": 0.36,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.2
+ },
+ {
+  "n": 26,
+  "voz": "Chandra MacFarland",
+  "genero": "feminina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.75,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "Abra os olhos, espreguice o corpo inteiro e sorria.",
+  "arquivo": "voz4_026.wav",
+  "leitor_ouviu": "Abra os olhos.  Espreguice o corpo inteiro e sorria.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 5,
+  "pedacos": [
+   {
+    "pedaco": "Abra os olhos",
+    "ouviu": "Abra os olhos.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.412,
+    "corte_fim": 0.36,
+    "versoes": 3
+   },
+   {
+    "pedaco": "espreguice o corpo inteiro e sorria",
+    "ouviu": "Espreguice o corpo inteiro e sorria.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.263,
+    "corte_fim": 0.41,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 4.7
+ },
+ {
+  "n": 27,
+  "voz": "Chandra MacFarland",
+  "genero": "feminina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.7,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Pode chorar se precisar, as lágrimas também lavam por dentro.",
+  "arquivo": "voz4_027.wav",
+  "leitor_ouviu": "Pode chorar se precisar.  As lágrimas também lavam por dentro.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Pode chorar se precisar",
+    "ouviu": "Pode chorar se precisar.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.269,
+    "corte_fim": 0.49,
+    "versoes": 1
+   },
+   {
+    "pedaco": "as lágrimas também lavam por dentro",
+    "ouviu": "As lágrimas também lavam por dentro.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.19,
+    "corte_fim": 0.35,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 5.5
+ },
+ {
+  "n": 28,
+  "voz": "Chandra MacFarland",
+  "genero": "feminina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.6,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "O seu corpo afunda na cama, macio e quentinho.",
+  "arquivo": "voz4_028.wav",
+  "leitor_ouviu": "O seu corpo afunda na cama, macio e quentinho.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "O seu corpo afunda na cama",
+    "ouviu": "O seu corpo afunda na cama.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.263,
+    "corte_fim": 0.31,
+    "versoes": 1
+   },
+   {
+    "pedaco": "macio e quentinho",
+    "ouviu": "Macio e quentinho.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.295,
+    "corte_fim": 0.39,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 5.4
+ },
+ {
+  "n": 29,
+  "voz": "Chandra MacFarland",
+  "genero": "feminina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.72,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Quanto mais você tenta lembrar, mais fácil fica esquecer a tensão.",
+  "arquivo": "voz4_029.wav",
+  "leitor_ouviu": "Quanto mais você tenta lembrar, mais fácil fica esquecer a atenção.",
+  "palavras_ok": 0.909,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Quanto mais você tenta lembrar",
+    "ouviu": "Quanto mais você tenta lembrar.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.277,
+    "corte_fim": 0.27,
+    "versoes": 1
+   },
+   {
+    "pedaco": "mais fácil fica esquecer a tensão",
+    "ouviu": "Mais fácil fica esquecer a atenção.",
+    "palavras": 0.833,
+    "sobra": 0.0,
+    "confianca": -0.339,
+    "corte_fim": 0.48,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.3
+ },
+ {
+  "n": 30,
+  "voz": "Chandra MacFarland",
+  "genero": "feminina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Se surgir algum barulho, tudo bem, ele faz parte do momento.",
+  "arquivo": "voz4_030.wav",
+  "leitor_ouviu": "Se surgir algum barulho, tudo bem.  Ele faz parte do momento.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Se surgir algum barulho, tudo bem",
+    "ouviu": "Se surgir algum barulho, tudo bem.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.264,
+    "corte_fim": 0.53,
+    "versoes": 1
+   },
+   {
+    "pedaco": "ele faz parte do momento",
+    "ouviu": "Ele faz parte do momento.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.378,
+    "corte_fim": 0.3,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.1
+ },
+ {
+  "n": 31,
+  "voz": "Tammy Grit",
+  "genero": "feminina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.6,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Deixe que esse sussurro desça devagar pelos seus ombros.",
+  "arquivo": "voz4_031.wav",
+  "leitor_ouviu": "Deixe que esse sussurro desça devagar pelos seus ombros.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Deixe que esse sussurro desça devagar pelos seus ombros",
+    "ouviu": "Deixe que esse sussurro desça devagar pelos seus ombros.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.201,
+    "corte_fim": 0.59,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.7
+ },
+ {
+  "n": 32,
+  "voz": "Tammy Grit",
+  "genero": "feminina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.6,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Ninguém mais precisa ouvir, isto fica só entre nós dois.",
+  "arquivo": "voz4_032.wav",
+  "leitor_ouviu": "Ninguém mais precisa ouvir.  Isto fica só entre nós dois.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Ninguém mais precisa ouvir",
+    "ouviu": "Ninguém mais precisa ouvir.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.267,
+    "corte_fim": 0.33,
+    "versoes": 1
+   },
+   {
+    "pedaco": "isto fica só entre nós dois",
+    "ouviu": "Isto fica só entre nós dois.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.331,
+    "corte_fim": 0.34,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 5.7
+ },
+ {
+  "n": 33,
+  "voz": "Tammy Grit",
+  "genero": "feminina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.6,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Não existe pressa aqui, cada coisa no seu tempo.",
+  "arquivo": "voz4_033.wav",
+  "leitor_ouviu": "Não existe pressa aqui.  Cada coisa no seu tempo.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Não existe pressa aqui",
+    "ouviu": "Não existe pressa aqui.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.317,
+    "corte_fim": 0.42,
+    "versoes": 1
+   },
+   {
+    "pedaco": "cada coisa no seu tempo",
+    "ouviu": "cada coisa no seu tempo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.318,
+    "corte_fim": 0.45,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.8
+ },
+ {
+  "n": 34,
+  "voz": "Tammy Grit",
+  "genero": "feminina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.55,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Cada distração que aparece perde a força e vai embora.",
+  "arquivo": "voz4_034.wav",
+  "leitor_ouviu": "Cada distração que aparece, perde a força e vai embora.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Cada distração que aparece perde a força e vai embora",
+    "ouviu": "Cada distração que aparece, perde a força e vai embora.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.177,
+    "corte_fim": 0.43,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.5
+ },
+ {
+  "n": 35,
+  "voz": "Tammy Grit",
+  "genero": "feminina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.55,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Escute apenas a minha voz e siga cada instrução.",
+  "arquivo": "voz4_035.wav",
+  "leitor_ouviu": "Escute apenas a minha voz e siga cada instrução.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Escute apenas a minha voz e siga cada instrução",
+    "ouviu": "Escute apenas a minha voz e siga cada instrução.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.217,
+    "corte_fim": 0.35,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.1
+ },
+ {
+  "n": 36,
+  "voz": "Tammy Grit",
+  "genero": "feminina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.75,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "Você acordou disposto, leve e cheio de vontade.",
+  "arquivo": "voz4_036.wav",
+  "leitor_ouviu": "Você acordou disposto.  Leve e cheio de vontade.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Você acordou disposto",
+    "ouviu": "Você acordou disposto.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.309,
+    "corte_fim": 0.35,
+    "versoes": 2
+   },
+   {
+    "pedaco": "leve e cheio de vontade",
+    "ouviu": "leve e cheio de vontade.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.243,
+    "corte_fim": 0.28,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.6
+ },
+ {
+  "n": 37,
+  "voz": "Tammy Grit",
+  "genero": "feminina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.7,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Nem todo dia é leve, e você não precisa fingir que é.",
+  "arquivo": "voz4_037.wav",
+  "leitor_ouviu": "Nem todo dia é leve.  E você não precisa fingir que é.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Nem todo dia é leve",
+    "ouviu": "Nem todo dia é leve.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.337,
+    "corte_fim": 0.33,
+    "versoes": 3
+   },
+   {
+    "pedaco": "e você não precisa fingir que é",
+    "ouviu": "E você não precisa fingir que é.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.282,
+    "corte_fim": 0.39,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.3
+ },
+ {
+  "n": 38,
+  "voz": "Tammy Grit",
+  "genero": "feminina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.6,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "Imagine um jardim silencioso, cheio de flores.",
+  "arquivo": "voz4_038.wav",
+  "leitor_ouviu": "Imagine um jardim silencioso, cheio de flores.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Imagine um jardim silencioso",
+    "ouviu": "Imagine um jardim silencioso.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.222,
+    "corte_fim": 0.41,
+    "versoes": 1
+   },
+   {
+    "pedaco": "cheio de flores",
+    "ouviu": "Cheio de flores.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.409,
+    "corte_fim": 0.36,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.0
+ },
+ {
+  "n": 39,
+  "voz": "Tammy Grit",
+  "genero": "feminina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.72,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Será que você já percebeu como a sua mão direita está mais leve?",
+  "arquivo": "voz4_039.wav",
+  "leitor_ouviu": "Será que você já percebeu como a sua mão direita está mais leve?",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Será que você já percebeu como a sua mão direita está mais leve",
+    "ouviu": "Será que você já percebeu como a sua mão direita está mais leve?",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.173,
+    "corte_fim": 0.32,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.3
+ },
+ {
+  "n": 40,
+  "voz": "Tammy Grit",
+  "genero": "feminina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Coloque o celular de lado e dê a você esses minutos.",
+  "arquivo": "voz4_040.wav",
+  "leitor_ouviu": "Coloque o celular de lado e dê a você esses minutos.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Coloque o celular de lado e dê a você esses minutos",
+    "ouviu": "Coloque o celular de lado e dê a você esses minutos.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.188,
+    "corte_fim": 0.29,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.8
+ },
+ {
+  "n": 41,
+  "voz": "Szofi Granger",
+  "genero": "feminina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.6,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Cada palavra que eu digo chega leve, como uma pena encostando na pele.",
+  "arquivo": "voz4_041.wav",
+  "leitor_ouviu": "Cada palavra que eu digo chega leve.  Como uma pena encostando na pele.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Cada palavra que eu digo chega leve",
+    "ouviu": "Cada palavra que eu digo, chega leve.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.281,
+    "corte_fim": 0.31,
+    "versoes": 2
+   },
+   {
+    "pedaco": "como uma pena encostando na pele",
+    "ouviu": "como uma pena encostando na pele.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.328,
+    "corte_fim": 0.19,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.8
+ },
+ {
+  "n": 42,
+  "voz": "Szofi Granger",
+  "genero": "feminina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.6,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Perceba o calor da minha voz chegando pertinho da sua orelha.",
+  "arquivo": "voz4_042.wav",
+  "leitor_ouviu": "Perceba o calor da minha voz chegando pertinho da sua orelha.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Perceba o calor da minha voz chegando pertinho da sua orelha",
+    "ouviu": "Perceba o calor da minha voz chegando pertinho da sua orelha.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.18,
+    "corte_fim": 0.3,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.0
+ },
+ {
+  "n": 43,
+  "voz": "Szofi Granger",
+  "genero": "feminina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.6,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Sinta o chão segurando você, firme e tranquilo.",
+  "arquivo": "voz4_043.wav",
+  "leitor_ouviu": "Sinta o chão segurando você.  Firme e tranquilo.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Sinta o chão segurando você",
+    "ouviu": "Sinta o chão segurando você.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.26,
+    "corte_fim": 0.34,
+    "versoes": 1
+   },
+   {
+    "pedaco": "firme e tranquilo",
+    "ouviu": "Firme e tranquilo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.417,
+    "corte_fim": 0.31,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.4
+ },
+ {
+  "n": 44,
+  "voz": "Szofi Granger",
+  "genero": "feminina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.55,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Você lê com calma e entende cada linha na primeira vez.",
+  "arquivo": "voz4_044.wav",
+  "leitor_ouviu": "Você lê com calma, e entende cada linha na primeira vez.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Você lê com calma e entende cada linha na primeira vez",
+    "ouviu": "Você lê com calma e entende cada linha na primeira vez.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.188,
+    "corte_fim": 0.45,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.4
+ },
+ {
+  "n": 45,
+  "voz": "Szofi Granger",
+  "genero": "feminina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.55,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Relaxe a mandíbula, agora.",
+  "arquivo": "voz4_045.wav",
+  "leitor_ouviu": "Relaxe a mandíbula. Agora.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Relaxe a mandíbula, agora",
+    "ouviu": "Relaxe a mandíbula. Agora!",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.462,
+    "corte_fim": 0.31,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 3.1
+ },
+ {
+  "n": 46,
+  "voz": "Szofi Granger",
+  "genero": "feminina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.75,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "Que tal sentir o sol entrando pela janela agora mesmo?",
+  "arquivo": "voz4_046.wav",
+  "leitor_ouviu": "Que tal sentir o sol entrando pela janela agora mesmo?",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Que tal sentir o sol entrando pela janela agora mesmo",
+    "ouviu": "Que tal sentir o sol entrando pela janela agora mesmo?",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.226,
+    "corte_fim": 0.3,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.5
+ },
+ {
+  "n": 47,
+  "voz": "Szofi Granger",
+  "genero": "feminina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.7,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Aquela perda ainda dói, e essa dor mostra o quanto foi importante.",
+  "arquivo": "voz4_047.wav",
+  "leitor_ouviu": "Aquela perda ainda dói.  E essa dor mostra o quanto foi importante.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Aquela perda ainda dói",
+    "ouviu": "Aquela perda ainda dói.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.279,
+    "corte_fim": 0.29,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e essa dor mostra o quanto foi importante",
+    "ouviu": "E essa dor mostra o quanto foi importante.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.226,
+    "corte_fim": 0.27,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.4
+ },
+ {
+  "n": 48,
+  "voz": "Szofi Granger",
+  "genero": "feminina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.6,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "Cada músculo se solta, como um laço que se desfaz.",
+  "arquivo": "voz4_048.wav",
+  "leitor_ouviu": "Cada músculo se solta.  Como um laço que se desfaz.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Cada músculo se solta",
+    "ouviu": "Cada músculo se solta.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.298,
+    "corte_fim": 0.25,
+    "versoes": 1
+   },
+   {
+    "pedaco": "como um laço que se desfaz",
+    "ouviu": "como um laço que se desfaz.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.276,
+    "corte_fim": 0.37,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 5.2
+ },
+ {
+  "n": 49,
+  "voz": "Szofi Granger",
+  "genero": "feminina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.72,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Lá no alto da montanha, o ar é fresco e o horizonte é enorme.",
+  "arquivo": "voz4_049.wav",
+  "leitor_ouviu": "lá no alto da montanha.  O ar é fresco e o horizonte é enorme.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Lá no alto da montanha",
+    "ouviu": "Lá no alto da montanha.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.345,
+    "corte_fim": 0.31,
+    "versoes": 1
+   },
+   {
+    "pedaco": "o ar é fresco e o horizonte é enorme",
+    "ouviu": "O ar é fresco e o horizonte é enorme.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.202,
+    "corte_fim": 0.4,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.8
+ },
+ {
+  "n": 50,
+  "voz": "Szofi Granger",
+  "genero": "feminina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Repare na temperatura do ar entrando pelo nariz.",
+  "arquivo": "voz4_050.wav",
+  "leitor_ouviu": "Repare na temperatura do ar entrando pelo nariz.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Repare na temperatura do ar entrando pelo nariz",
+    "ouviu": "Repare na temperatura do ar entrando pelo nariz.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.261,
+    "corte_fim": 0.37,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.2
+ },
+ {
+  "n": 51,
+  "voz": "Camilla Holmström",
+  "genero": "feminina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.6,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Agora preste atenção só na minha voz, e deixe o resto lá fora.",
+  "arquivo": "voz4_051.wav",
+  "leitor_ouviu": "Agora preste atenção só na minha voz.  E deixe o resto lá fora.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Agora preste atenção só na minha voz",
+    "ouviu": "Agora preste atenção só na minha voz.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.274,
+    "corte_fim": 0.29,
+    "versoes": 2
+   },
+   {
+    "pedaco": "e deixe o resto lá fora",
+    "ouviu": "E deixe o resto lá fora.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.34,
+    "corte_fim": 0.33,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.8
+ },
+ {
+  "n": 52,
+  "voz": "Camilla Holmström",
+  "genero": "feminina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.6,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Cada palavra sussurrada solta um nó que estava apertado.",
+  "arquivo": "voz4_052.wav",
+  "leitor_ouviu": "Cada palavra sussurrada solta um nó que estava apertado.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Cada palavra sussurrada solta um nó que estava apertado",
+    "ouviu": "Cada palavra sussurrada solta um nó que estava apertado.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.174,
+    "corte_fim": 0.38,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.6
+ },
+ {
+  "n": 53,
+  "voz": "Camilla Holmström",
+  "genero": "feminina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.6,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "A luz do quarto fica mais fraca, e a mente acompanha.",
+  "arquivo": "voz4_053.wav",
+  "leitor_ouviu": "A luz do quarto fica mais fraco.  E a mente acompanha.",
+  "palavras_ok": 0.909,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "A luz do quarto fica mais fraca",
+    "ouviu": "A luz do quarto fica mais fraca.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.288,
+    "corte_fim": 0.28,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e a mente acompanha",
+    "ouviu": "E a mente acompanha.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.352,
+    "corte_fim": 0.26,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 5.0
+ },
+ {
+  "n": 54,
+  "voz": "Camilla Holmström",
+  "genero": "feminina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.55,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Respire fundo, organize as ideias, e comece pelo mais importante.",
+  "arquivo": "voz4_054.wav",
+  "leitor_ouviu": "Respire fundo, organize as ideias e comece pelo mais importante.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 5,
+  "pedacos": [
+   {
+    "pedaco": "Respire fundo, organize as ideias",
+    "ouviu": "Respire fundo. Organize as ideias.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.329,
+    "corte_fim": 0.33,
+    "versoes": 2
+   },
+   {
+    "pedaco": "e comece pelo mais importante",
+    "ouviu": "E comece pelo mais importante.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.35,
+    "corte_fim": 0.36,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 5.9
+ },
+ {
+  "n": 55,
+  "voz": "Camilla Holmström",
+  "genero": "feminina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.55,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Quando eu disser já, você vai afundar dez vezes mais. Já.",
+  "arquivo": "voz4_055.wav",
+  "leitor_ouviu": "Quando eu disser já, você vai afundar 10 vezes mais, já.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Quando eu disser já",
+    "ouviu": "Quando eu disser já.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.48,
+    "corte_fim": 0.33,
+    "versoes": 1
+   },
+   {
+    "pedaco": "você vai afundar dez vezes mais, Já",
+    "ouviu": "Você vai afundar 10 vezes mais, já.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.38,
+    "corte_fim": 0.37,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 5.6
+ },
+ {
+  "n": 56,
+  "voz": "Camilla Holmström",
+  "genero": "feminina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.75,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "A cada respiração, o seu corpo fica mais acordado e animado.",
+  "arquivo": "voz4_056.wav",
+  "leitor_ouviu": "a cada respiração.  O seu corpo fica mais acordado e animado.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "A cada respiração",
+    "ouviu": "a cada respiração.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.305,
+    "corte_fim": 0.41,
+    "versoes": 1
+   },
+   {
+    "pedaco": "o seu corpo fica mais acordado e animado",
+    "ouviu": "o seu corpo fica mais acordado e animado.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.269,
+    "corte_fim": 0.25,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.3
+ },
+ {
+  "n": 57,
+  "voz": "Camilla Holmström",
+  "genero": "feminina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.7,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Deixe a tristeza sentar ao seu lado, sem medo dela.",
+  "arquivo": "voz4_057.wav",
+  "leitor_ouviu": "Deixe a tristeza sentar ao seu lado.  Sem medo dela.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Deixe a tristeza sentar ao seu lado",
+    "ouviu": "Deixe a tristeza sentar ao seu lado.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.227,
+    "corte_fim": 0.35,
+    "versoes": 1
+   },
+   {
+    "pedaco": "sem medo dela",
+    "ouviu": "Sem medo dela.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.533,
+    "corte_fim": 0.37,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 5.1
+ },
+ {
+  "n": 58,
+  "voz": "Camilla Holmström",
+  "genero": "feminina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.6,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "Ouça o mar ao longe, indo e voltando.",
+  "arquivo": "voz4_058.wav",
+  "leitor_ouviu": "Ouça o mar ao longe.  Indo e voltando.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Ouça o mar ao longe",
+    "ouviu": "Ouça o mar ao longe.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.367,
+    "corte_fim": 0.29,
+    "versoes": 3
+   },
+   {
+    "pedaco": "indo e voltando",
+    "ouviu": "indo e voltando.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.32,
+    "corte_fim": 0.3,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.6
+ },
+ {
+  "n": 59,
+  "voz": "Camilla Holmström",
+  "genero": "feminina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.72,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Você caminha pela praia, e a areia está morna sob os pés.",
+  "arquivo": "voz4_059.wav",
+  "leitor_ouviu": "Você caminha pela praia  E a areia está morna sob os pés",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Você caminha pela praia",
+    "ouviu": "Você caminha pela praia",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.231,
+    "corte_fim": 0.3,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e a areia está morna sob os pés",
+    "ouviu": "E a areia está morna sob os pés.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.279,
+    "corte_fim": 0.28,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.3
+ },
+ {
+  "n": 60,
+  "voz": "Camilla Holmström",
+  "genero": "feminina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Não existe jeito certo ou errado de fazer isto.",
+  "arquivo": "voz4_060.wav",
+  "leitor_ouviu": "Não existe jeito certo ou errado de fazer isto.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Não existe jeito certo ou errado de fazer isto",
+    "ouviu": "Não existe jeito certo ou errado de fazer isto.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.208,
+    "corte_fim": 0.43,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.6
+ },
+ {
+  "n": 61,
+  "voz": "Lilya Stainthorpe",
+  "genero": "feminina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.6,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Imagine uma manta quentinha cobrindo você, bem devagar.",
+  "arquivo": "voz4_061.wav",
+  "leitor_ouviu": "Imagine uma manta quentinha cobrindo você.  Bem devagar.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Imagine uma manta quentinha cobrindo você, bem devagar",
+    "ouviu": "Imagine uma manta quentinha cobrindo você.  Bem devagar.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.32,
+    "corte_fim": 0.3,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 4.8
+ },
+ {
+  "n": 62,
+  "voz": "Lilya Stainthorpe",
+  "genero": "feminina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.6,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Ouça com atenção, porque eu vou falar cada vez mais baixo.",
+  "arquivo": "voz4_062.wav",
+  "leitor_ouviu": "Ouça com atenção, porque eu vou falar cada vez mais baixo.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Ouça com atenção",
+    "ouviu": "Ouça com atenção.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.335,
+    "corte_fim": 0.44,
+    "versoes": 1
+   },
+   {
+    "pedaco": "porque eu vou falar cada vez mais baixo",
+    "ouviu": "Porque eu vou falar cada vez mais baixo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.317,
+    "corte_fim": 0.37,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.6
+ },
+ {
+  "n": 63,
+  "voz": "Lilya Stainthorpe",
+  "genero": "feminina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.6,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Agora, pense em uma escada que desce para um lugar calmo.",
+  "arquivo": "voz4_063.wav",
+  "leitor_ouviu": "Agora, pense em uma escada que desce para um lugar calmo.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Agora, pense em uma escada que desce para um lugar calmo",
+    "ouviu": "Agora, pense em uma escada que desce para um lugar calmo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.139,
+    "corte_fim": 0.31,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.3
+ },
+ {
+  "n": 64,
+  "voz": "Lilya Stainthorpe",
+  "genero": "feminina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.55,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "O seu foco dura o tempo que você precisar.",
+  "arquivo": "voz4_064.wav",
+  "leitor_ouviu": "O seu foco dura o tempo que você precisar.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "O seu foco dura o tempo que você precisar",
+    "ouviu": "O seu foco dura o tempo que você precisar.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.189,
+    "corte_fim": 0.57,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 3.1
+ },
+ {
+  "n": 65,
+  "voz": "Lilya Stainthorpe",
+  "genero": "feminina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.55,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Deixe o braço direito ficar pesado como chumbo.",
+  "arquivo": "voz4_065.wav",
+  "leitor_ouviu": "Deixe o braço direito ficar pesado como chumbo.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Deixe o braço direito ficar pesado como chumbo",
+    "ouviu": "Deixe o braço direito ficar pesado como chumbo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.253,
+    "corte_fim": 0.5,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.2
+ },
+ {
+  "n": 66,
+  "voz": "Lilya Stainthorpe",
+  "genero": "feminina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.75,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "Você tem tudo o que precisa para conquistar o seu objetivo.",
+  "arquivo": "voz4_066.wav",
+  "leitor_ouviu": "Você tem tudo o que precisa para conquistar o seu objetivo.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Você tem tudo o que precisa para conquistar o seu objetivo",
+    "ouviu": "Você tem tudo o que precisa para conquistar o seu objetivo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.184,
+    "corte_fim": 0.39,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.7
+ },
+ {
+  "n": 67,
+  "voz": "Lilya Stainthorpe",
+  "genero": "feminina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.7,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "A chuva lá fora combina com o que você sente agora.",
+  "arquivo": "voz4_067.wav",
+  "leitor_ouviu": "A chuva lá fora combina com o que você sente agora.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "A chuva lá fora combina com o que você sente agora",
+    "ouviu": "A chuva lá fora combina com o que você sente agora.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.146,
+    "corte_fim": 0.41,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.0
+ },
+ {
+  "n": 68,
+  "voz": "Lilya Stainthorpe",
+  "genero": "feminina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.6,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "A noite chega tranquila, e traz um sono gostoso.",
+  "arquivo": "voz4_068.wav",
+  "leitor_ouviu": "A noite chega tranquila  e traz um sono gostoso.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "A noite chega tranquila",
+    "ouviu": "A noite chega tranquila.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.339,
+    "corte_fim": 0.23,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e traz um sono gostoso",
+    "ouviu": "e traz um sono gostoso.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.324,
+    "corte_fim": 0.47,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.6
+ },
+ {
+  "n": 69,
+  "voz": "Lilya Stainthorpe",
+  "genero": "feminina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.72,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "De repente, tudo fica claro, e você entende o que precisa fazer.",
+  "arquivo": "voz4_069.wav",
+  "leitor_ouviu": "De repente, tudo fica claro.  E você entende o que precisa fazer.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "De repente, tudo fica claro",
+    "ouviu": "De repente, tudo fica claro.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.274,
+    "corte_fim": 0.46,
+    "versoes": 2
+   },
+   {
+    "pedaco": "e você entende o que precisa fazer",
+    "ouviu": "e você entende o que precisa fazer.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.26,
+    "corte_fim": 0.4,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.6
+ },
+ {
+  "n": 70,
+  "voz": "Lilya Stainthorpe",
+  "genero": "feminina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Você pode mexer o corpo sempre que precisar.",
+  "arquivo": "voz4_070.wav",
+  "leitor_ouviu": "Você pode mexer o corpo sempre que precisar.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Você pode mexer o corpo sempre que precisar",
+    "ouviu": "Você pode mexer o corpo sempre que precisar.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.194,
+    "corte_fim": 0.48,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 2.9
+ },
+ {
+  "n": 71,
+  "voz": "Zofija Kendrick",
+  "genero": "feminina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.6,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Sinta o arrepio gostoso que começa na nuca e se espalha.",
+  "arquivo": "voz4_071.wav",
+  "leitor_ouviu": "Sinta o arrepio gostoso que começa na nuca e se espalha.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Sinta o arrepio gostoso que começa na nuca e se espalha",
+    "ouviu": "Sinta o arrepio gostoso que começa na nuca e se espalha.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.159,
+    "corte_fim": 0.32,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.6
+ },
+ {
+  "n": 72,
+  "voz": "Zofija Kendrick",
+  "genero": "feminina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.6,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Deixe a cabeça pender um pouco para este lado, bem confortável.",
+  "arquivo": "voz4_072.wav",
+  "leitor_ouviu": "Deixe a cabeça pender um pouco para este lado.  Bem confortável.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Deixe a cabeça pender um pouco para este lado, bem confortável",
+    "ouviu": "Deixe a cabeça pender um pouco para este lado.  Bem confortável.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.338,
+    "corte_fim": 0.32,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.5
+ },
+ {
+  "n": 73,
+  "voz": "Zofija Kendrick",
+  "genero": "feminina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.6,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Um degrau, e depois outro, e mais outro.",
+  "arquivo": "voz4_073.wav",
+  "leitor_ouviu": "Um degrau e depois outro.  E mais outro.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Um degrau, e depois outro",
+    "ouviu": "Um degrau e depois outro.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.38,
+    "corte_fim": 0.28,
+    "versoes": 3
+   },
+   {
+    "pedaco": "e mais outro",
+    "ouviu": "e mais outro.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.338,
+    "corte_fim": 0.31,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.6
+ },
+ {
+  "n": 74,
+  "voz": "Zofija Kendrick",
+  "genero": "feminina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.55,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Imagine um farol iluminando só o caminho à sua frente.",
+  "arquivo": "voz4_074.wav",
+  "leitor_ouviu": "Imagine um farol iluminando só o caminho à sua frente.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Imagine um farol iluminando só o caminho à sua frente",
+    "ouviu": "Imagine um farol iluminando só o caminho à sua frente.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.2,
+    "corte_fim": 0.29,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.2
+ },
+ {
+  "n": 75,
+  "voz": "Zofija Kendrick",
+  "genero": "feminina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.55,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Pare de lutar contra o sono e entregue-se.",
+  "arquivo": "voz4_075.wav",
+  "leitor_ouviu": "Pare de lutar contra o sono e entregue-se.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Pare de lutar contra o sono e entregue-se",
+    "ouviu": "Pare de lutar contra o sono e entregue-se.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.21,
+    "corte_fim": 0.36,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.1
+ },
+ {
+  "n": 76,
+  "voz": "Zofija Kendrick",
+  "genero": "feminina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.75,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "Levante, beba um copo de água e comece com tudo!",
+  "arquivo": "voz4_076.wav",
+  "leitor_ouviu": "Levante, beba um copo de água e comece com tudo.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Levante, beba um copo de água e comece com tudo",
+    "ouviu": "Levante, beba um copo de água e comece com tudo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.176,
+    "corte_fim": 0.33,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.0
+ },
+ {
+  "n": 77,
+  "voz": "Zofija Kendrick",
+  "genero": "feminina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.7,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Você fez o melhor que podia com o que sabia naquele momento.",
+  "arquivo": "voz4_077.wav",
+  "leitor_ouviu": "Você fez o melhor que podia com o que sabia naquele momento.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Você fez o melhor que podia com o que sabia naquele momento",
+    "ouviu": "Você fez o melhor que podia com o que sabia naquele momento.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.203,
+    "corte_fim": 0.44,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.5
+ },
+ {
+  "n": 78,
+  "voz": "Zofija Kendrick",
+  "genero": "feminina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.6,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "Deixe o dia ir embora, ele já passou.",
+  "arquivo": "voz4_078.wav",
+  "leitor_ouviu": "Deixe o dia ir embora.  Ele já passou.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Deixe o dia ir embora",
+    "ouviu": "Deixe o dia ir embora.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.342,
+    "corte_fim": 0.32,
+    "versoes": 2
+   },
+   {
+    "pedaco": "ele já passou",
+    "ouviu": "Ele já passou.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.351,
+    "corte_fim": 0.32,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 4.0
+ },
+ {
+  "n": 79,
+  "voz": "Zofija Kendrick",
+  "genero": "feminina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.72,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Uma voz antiga, dentro de você, diz que é hora de mudar.",
+  "arquivo": "voz4_079.wav",
+  "leitor_ouviu": "Uma voz antiga dentro de você.  Diz que é hora de mudar.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Uma voz antiga",
+    "ouviu": "Uma voz antiga.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.317,
+    "corte_fim": 0.33,
+    "versoes": 1
+   },
+   {
+    "pedaco": "dentro de você",
+    "ouviu": "dentro de você.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.295,
+    "corte_fim": 0.36,
+    "versoes": 1
+   },
+   {
+    "pedaco": "diz que é hora de mudar",
+    "ouviu": "Diz que é hora de mudar.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.253,
+    "corte_fim": 0.3,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.0
+ },
+ {
+  "n": 80,
+  "voz": "Zofija Kendrick",
+  "genero": "feminina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Pense em algo que deixou você feliz esta semana.",
+  "arquivo": "voz4_080.wav",
+  "leitor_ouviu": "Pense em algo que deixou você feliz esta semana.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Pense em algo que deixou você feliz esta semana",
+    "ouviu": "Pense em algo que deixou você feliz esta semana.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.224,
+    "corte_fim": 0.37,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.5
+ },
+ {
+  "n": 81,
+  "voz": "Narelle Moon",
+  "genero": "feminina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.6,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Eu vou falar bem baixinho, e você só precisa escutar.",
+  "arquivo": "voz4_081.wav",
+  "leitor_ouviu": "Eu vou falar bem baixinho.  E você só precisa escutar.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Eu vou falar bem baixinho",
+    "ouviu": "Eu vou falar bem baixinho.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.276,
+    "corte_fim": 0.34,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e você só precisa escutar",
+    "ouviu": "e você só precisa escutar.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.284,
+    "corte_fim": 0.42,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.4
+ },
+ {
+  "n": 82,
+  "voz": "Narelle Moon",
+  "genero": "feminina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.6,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Eu fico aqui ao seu lado enquanto a sua mente descansa.",
+  "arquivo": "voz4_082.wav",
+  "leitor_ouviu": "Eu fico aqui ao seu lado enquanto a sua mente descansa.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Eu fico aqui ao seu lado enquanto a sua mente descansa",
+    "ouviu": "Eu fico aqui ao seu lado enquanto a sua mente descansa.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.136,
+    "corte_fim": 0.34,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.9
+ },
+ {
+  "n": 83,
+  "voz": "Narelle Moon",
+  "genero": "feminina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.6,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Cada som lá de fora vira um motivo para relaxar ainda mais.",
+  "arquivo": "voz4_083.wav",
+  "leitor_ouviu": "Cada som lá de fora vira um motivo para relaxar ainda mais.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Cada som lá de fora vira um motivo para relaxar ainda mais",
+    "ouviu": "Cada som lá de fora vira um motivo para relaxar ainda mais.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.16,
+    "corte_fim": 0.32,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.1
+ },
+ {
+  "n": 84,
+  "voz": "Narelle Moon",
+  "genero": "feminina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.55,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Os números ficam claros, as palavras ficam claras, tudo faz sentido.",
+  "arquivo": "voz4_084.wav",
+  "leitor_ouviu": "Os números ficam claros.  As palavras ficam claras.  Tudo faz sentido.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Os números ficam claros",
+    "ouviu": "Os números ficam claros.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.285,
+    "corte_fim": 0.33,
+    "versoes": 1
+   },
+   {
+    "pedaco": "as palavras ficam claras",
+    "ouviu": "As palavras ficam claras.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.268,
+    "corte_fim": 0.27,
+    "versoes": 1
+   },
+   {
+    "pedaco": "tudo faz sentido",
+    "ouviu": "Tudo faz sentido.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.337,
+    "corte_fim": 0.32,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 7.0
+ },
+ {
+  "n": 85,
+  "voz": "Narelle Moon",
+  "genero": "feminina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.55,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Abra os olhos, levante-se e comece o seu dia com energia.",
+  "arquivo": "voz4_085.wav",
+  "leitor_ouviu": "Abra os olhos.  Levante-se, e comece o seu dia com energia.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Abra os olhos",
+    "ouviu": "Abra os olhos.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.305,
+    "corte_fim": 0.35,
+    "versoes": 2
+   },
+   {
+    "pedaco": "levante-se e comece o seu dia com energia",
+    "ouviu": "Levante-se e comece o seu dia com energia.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.156,
+    "corte_fim": 0.29,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.6
+ },
+ {
+  "n": 86,
+  "voz": "Narelle Moon",
+  "genero": "feminina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.75,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "As suas ideias estão fervilhando, prontas para sair do papel.",
+  "arquivo": "voz4_086.wav",
+  "leitor_ouviu": "As suas ideias estão fervilhando, prontas para sair do papel.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "As suas ideias estão fervilhando",
+    "ouviu": "As suas ideias estão fervilhando.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.292,
+    "corte_fim": 0.33,
+    "versoes": 1
+   },
+   {
+    "pedaco": "prontas para sair do papel",
+    "ouviu": "prontas para sair do papel.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.215,
+    "corte_fim": 0.39,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.7
+ },
+ {
+  "n": 87,
+  "voz": "Narelle Moon",
+  "genero": "feminina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.7,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Algumas despedidas não têm palavras, só silêncio.",
+  "arquivo": "voz4_087.wav",
+  "leitor_ouviu": "Algumas despedidas não tem palavras.  Só silêncio.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Algumas despedidas não têm palavras, só silêncio",
+    "ouviu": "Algumas despedidas não tem palavras.  Só silêncio.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.221,
+    "corte_fim": 0.3,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.1
+ },
+ {
+  "n": 88,
+  "voz": "Narelle Moon",
+  "genero": "feminina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.6,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "Uma luz dourada envolve você com carinho.",
+  "arquivo": "voz4_088.wav",
+  "leitor_ouviu": "Uma luz dourada envolve você com carinho.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Uma luz dourada envolve você com carinho",
+    "ouviu": "Uma luz dourada envolve você com carinho.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.135,
+    "corte_fim": 0.29,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.4
+ },
+ {
+  "n": 89,
+  "voz": "Narelle Moon",
+  "genero": "feminina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.72,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Repare: a respiração mudou, o rosto mudou, e você também.",
+  "arquivo": "voz4_089.wav",
+  "leitor_ouviu": "Repare, a respiração mudou, o rosto mudou, e você também.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Repare, a respiração mudou",
+    "ouviu": "Repare. A respiração mudou.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.323,
+    "corte_fim": 0.45,
+    "versoes": 1
+   },
+   {
+    "pedaco": "o rosto mudou",
+    "ouviu": "O rosto mudou.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.218,
+    "corte_fim": 0.19,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e você também",
+    "ouviu": "E você também.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.351,
+    "corte_fim": 0.36,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 6.5
+ },
+ {
+  "n": 90,
+  "voz": "Narelle Moon",
+  "genero": "feminina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Agora vamos prestar atenção nos sons da casa.",
+  "arquivo": "voz4_090.wav",
+  "leitor_ouviu": "Agora, vamos prestar atenção nos sons da casa.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Agora vamos prestar atenção nos sons da casa",
+    "ouviu": "Agora, vamos prestar atenção nos sons da casa.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.223,
+    "corte_fim": 0.35,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.2
+ },
+ {
+  "n": 91,
+  "voz": "Aaron Dreschner",
+  "genero": "masculina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.55,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Respire junto comigo, enchendo o peito com calma.",
+  "arquivo": "voz4_091.wav",
+  "leitor_ouviu": "Respire junto comigo, enchendo o peito com calma.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Respire junto comigo",
+    "ouviu": "Respire junto comigo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.409,
+    "corte_fim": 0.32,
+    "versoes": 2
+   },
+   {
+    "pedaco": "enchendo o peito com calma",
+    "ouviu": "enchendo o peito com calma.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.244,
+    "corte_fim": 0.25,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.0
+ },
+ {
+  "n": 92,
+  "voz": "Aaron Dreschner",
+  "genero": "masculina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.55,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "O que eu sussurro fica guardado em você, mesmo depois de acordar.",
+  "arquivo": "voz4_092.wav",
+  "leitor_ouviu": "O que o sussurro fica guardado em você.  Mesmo depois de acordar.",
+  "palavras_ok": 0.917,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "O que eu sussurro fica guardado em você",
+    "ouviu": "O que o sussurro fica guardado em você?",
+    "palavras": 0.875,
+    "sobra": 0.0,
+    "confianca": -0.21,
+    "corte_fim": 0.41,
+    "versoes": 2
+   },
+   {
+    "pedaco": "mesmo depois de acordar",
+    "ouviu": "mesmo depois de acordar.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.303,
+    "corte_fim": 0.4,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.0
+ },
+ {
+  "n": 93,
+  "voz": "Aaron Dreschner",
+  "genero": "masculina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.55,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Os ombros caem, as mãos abrem, o rosto fica sereno.",
+  "arquivo": "voz4_093.wav",
+  "leitor_ouviu": "Os ombros caem.  As mãos abrem.  O rosto fica sereno.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 5,
+  "pedacos": [
+   {
+    "pedaco": "Os ombros caem",
+    "ouviu": "Os ombros caem.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.351,
+    "corte_fim": 0.25,
+    "versoes": 3
+   },
+   {
+    "pedaco": "as mãos abrem",
+    "ouviu": "As mãos abrem.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.338,
+    "corte_fim": 0.22,
+    "versoes": 1
+   },
+   {
+    "pedaco": "o rosto fica sereno",
+    "ouviu": "O rosto fica sereno.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.278,
+    "corte_fim": 0.44,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 7.0
+ },
+ {
+  "n": 94,
+  "voz": "Aaron Dreschner",
+  "genero": "masculina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.5,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Você termina o que começa, um passo de cada vez.",
+  "arquivo": "voz4_094.wav",
+  "leitor_ouviu": "Você termina o que começa.  Um passo de cada vez.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Você termina o que começa",
+    "ouviu": "Você termina o que começa.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.315,
+    "corte_fim": 0.35,
+    "versoes": 1
+   },
+   {
+    "pedaco": "um passo de cada vez",
+    "ouviu": "um passo de cada vez.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.284,
+    "corte_fim": 0.47,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.3
+ },
+ {
+  "n": 95,
+  "voz": "Aaron Dreschner",
+  "genero": "masculina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.5,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Lembre-se desta frase sempre que precisar de calma: eu estou no controle.",
+  "arquivo": "voz4_095.wav",
+  "leitor_ouviu": "Lembre-se desta frase sempre que precisar de calma.  Eu estou no controle.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Lembre-se desta frase sempre que precisar de calma",
+    "ouviu": "Lembre-se desta frase sempre que precisar de calma.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.142,
+    "corte_fim": 0.58,
+    "versoes": 1
+   },
+   {
+    "pedaco": "eu estou no controle",
+    "ouviu": "Eu estou no controle.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.375,
+    "corte_fim": 0.52,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 6.1
+ },
+ {
+  "n": 96,
+  "voz": "Aaron Dreschner",
+  "genero": "masculina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.7,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "Hoje as coisas vão dar certo, e você vai perceber isso logo cedo.",
+  "arquivo": "voz4_096.wav",
+  "leitor_ouviu": "Hoje as coisas vão dar certo.  E você vai perceber isso logo cedo.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Hoje as coisas vão dar certo",
+    "ouviu": "Hoje as coisas vão dar certo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.254,
+    "corte_fim": 0.44,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e você vai perceber isso logo cedo",
+    "ouviu": "E você vai perceber isso logo cedo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.272,
+    "corte_fim": 0.45,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.7
+ },
+ {
+  "n": 97,
+  "voz": "Aaron Dreschner",
+  "genero": "masculina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.65,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "O seu coração está cansado, e merece descanso.",
+  "arquivo": "voz4_097.wav",
+  "leitor_ouviu": "O seu coração está cansado.  E merece descanso.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "O seu coração está cansado",
+    "ouviu": "O seu coração está cansado.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.282,
+    "corte_fim": 0.28,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e merece descanso",
+    "ouviu": "e merece descanso.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.22,
+    "corte_fim": 0.45,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.6
+ },
+ {
+  "n": 98,
+  "voz": "Aaron Dreschner",
+  "genero": "masculina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.55,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "Os pensamentos se acalmam, como água parada.",
+  "arquivo": "voz4_098.wav",
+  "leitor_ouviu": "Os pensamentos se acalmam.  Como água parada.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Os pensamentos se acalmam",
+    "ouviu": "Os pensamentos se acalmam.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.256,
+    "corte_fim": 0.22,
+    "versoes": 1
+   },
+   {
+    "pedaco": "como água parada",
+    "ouviu": "como água parada.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.383,
+    "corte_fim": 0.24,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.7
+ },
+ {
+  "n": 99,
+  "voz": "Aaron Dreschner",
+  "genero": "masculina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.67,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Por um lado, você quer ficar acordado; por outro, o sono chega.",
+  "arquivo": "voz4_099.wav",
+  "leitor_ouviu": "Por um lado, você quer ficar acordado.  Por outro, o sono chega.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 6,
+  "pedacos": [
+   {
+    "pedaco": "Por um lado",
+    "ouviu": "por um lado.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.44,
+    "corte_fim": 0.26,
+    "versoes": 1
+   },
+   {
+    "pedaco": "você quer ficar acordado",
+    "ouviu": "Você quer ficar acordado.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.385,
+    "corte_fim": 0.43,
+    "versoes": 2
+   },
+   {
+    "pedaco": "por outro, o sono chega",
+    "ouviu": "Por outro, o sono chega.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.353,
+    "corte_fim": 0.34,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 6.4
+ },
+ {
+  "n": 100,
+  "voz": "Aaron Dreschner",
+  "genero": "masculina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.6,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "A água que você bebe hoje ajuda o corpo a funcionar melhor.",
+  "arquivo": "voz4_100.wav",
+  "leitor_ouviu": "A água que você bebe hoje ajuda o corpo a funcionar melhor.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "A água que você bebe hoje ajuda o corpo a funcionar melhor",
+    "ouviu": "A água que você bebe hoje ajuda o corpo a funcionar melhor.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.15,
+    "corte_fim": 0.37,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.2
+ },
+ {
+  "n": 101,
+  "voz": "Baldur Sanjin",
+  "genero": "masculina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.55,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Os seus pensamentos ficam pequenos, como gotas escorrendo no vidro.",
+  "arquivo": "voz4_101.wav",
+  "leitor_ouviu": "Os seus pensamentos ficam pequenos, como gotas escorrendo no vidro.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Os seus pensamentos ficam pequenos",
+    "ouviu": "Os seus pensamentos ficam pequenos.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.313,
+    "corte_fim": 0.53,
+    "versoes": 1
+   },
+   {
+    "pedaco": "como gotas escorrendo no vidro",
+    "ouviu": "como gotas escorrendo no vidro.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.276,
+    "corte_fim": 0.32,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.4
+ },
+ {
+  "n": 102,
+  "voz": "Baldur Sanjin",
+  "genero": "masculina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.55,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Agora a sua orelha fica quente, e essa sensação desce pelo pescoço.",
+  "arquivo": "voz4_102.wav",
+  "leitor_ouviu": "Agora a sua orelha fica quente e essa sensação desce pelo pescoço.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Agora a sua orelha fica quente",
+    "ouviu": "Agora a sua orelha fica quente.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.244,
+    "corte_fim": 0.32,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e essa sensação desce pelo pescoço",
+    "ouviu": "E essa sensação desce pelo pescoço.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.211,
+    "corte_fim": 0.32,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.2
+ },
+ {
+  "n": 103,
+  "voz": "Baldur Sanjin",
+  "genero": "masculina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.55,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Imagine a água morna de um lago parado.",
+  "arquivo": "voz4_103.wav",
+  "leitor_ouviu": "Imagine a água morna de um lago parado.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Imagine a água morna de um lago parado",
+    "ouviu": "Imagine a água morna de um lago parado.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.191,
+    "corte_fim": 0.24,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.9
+ },
+ {
+  "n": 104,
+  "voz": "Baldur Sanjin",
+  "genero": "masculina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.5,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "O barulho de fora vira apenas um fundo distante.",
+  "arquivo": "voz4_104.wav",
+  "leitor_ouviu": "O barulho de fora vira apenas um fundo distante.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "O barulho de fora vira apenas um fundo distante",
+    "ouviu": "O barulho de fora vira apenas um fundo distante.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.181,
+    "corte_fim": 0.31,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.3
+ },
+ {
+  "n": 105,
+  "voz": "Baldur Sanjin",
+  "genero": "masculina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.5,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Conte comigo, três, dois, um, e acorde totalmente desperto.",
+  "arquivo": "voz4_105.wav",
+  "leitor_ouviu": "Conte comigo 3, 2, 1 e acorde totalmente desperto.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Conte comigo, três, dois, um",
+    "ouviu": "Conte comigo! 3, 2, 1...",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.493,
+    "corte_fim": 0.49,
+    "versoes": 2
+   },
+   {
+    "pedaco": "e acorde totalmente desperto",
+    "ouviu": "e acorde totalmente desperto.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.299,
+    "corte_fim": 0.23,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 6.8
+ },
+ {
+  "n": 106,
+  "voz": "Baldur Sanjin",
+  "genero": "masculina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.7,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "Comemore por dentro, porque você chegou até aqui.",
+  "arquivo": "voz4_106.wav",
+  "leitor_ouviu": "Comemore por dentro.  Porque você chegou até aqui?",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 5,
+  "pedacos": [
+   {
+    "pedaco": "Comemore por dentro",
+    "ouviu": "comemore por dentro.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.388,
+    "corte_fim": 0.25,
+    "versoes": 2
+   },
+   {
+    "pedaco": "porque você chegou até aqui",
+    "ouviu": "Porque você chegou até aqui?",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.346,
+    "corte_fim": 0.41,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 4.4
+ },
+ {
+  "n": 107,
+  "voz": "Baldur Sanjin",
+  "genero": "masculina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.65,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Lembre de alguém que já cuidou de você com carinho.",
+  "arquivo": "voz4_107.wav",
+  "leitor_ouviu": "Lembre de alguém que já cuidou de você com carinho.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Lembre de alguém que já cuidou de você com carinho",
+    "ouviu": "Lembre de alguém que já cuidou de você com carinho.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.192,
+    "corte_fim": 0.32,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.9
+ },
+ {
+  "n": 108,
+  "voz": "Baldur Sanjin",
+  "genero": "masculina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.55,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "O silêncio é confortável, e você se sente bem nele.",
+  "arquivo": "voz4_108.wav",
+  "leitor_ouviu": "O silêncio é confortável e você se sente bem nele.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "O silêncio é confortável",
+    "ouviu": "O silêncio é confortável.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.272,
+    "corte_fim": 0.32,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e você se sente bem nele",
+    "ouviu": "E você se sente bem nele.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.319,
+    "corte_fim": 0.26,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.4
+ },
+ {
+  "n": 109,
+  "voz": "Baldur Sanjin",
+  "genero": "masculina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.67,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "A floresta é escura, mas o caminho de pedras brilha à sua frente.",
+  "arquivo": "voz4_109.wav",
+  "leitor_ouviu": "A floresta é escura, mas o caminho de pedras brilha à sua frente.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "A floresta é escura",
+    "ouviu": "A floresta é escura.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.278,
+    "corte_fim": 0.33,
+    "versoes": 2
+   },
+   {
+    "pedaco": "mas o caminho de pedras brilha à sua frente",
+    "ouviu": "Mas o caminho de pedras brilha à sua frente.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.218,
+    "corte_fim": 0.37,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.9
+ },
+ {
+  "n": 110,
+  "voz": "Baldur Sanjin",
+  "genero": "masculina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.6,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Quando terminar, levante devagar e espreguice.",
+  "arquivo": "voz4_110.wav",
+  "leitor_ouviu": "Quando terminar, levante devagar e espreguice.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Quando terminar, levante devagar e espreguice",
+    "ouviu": "Quando terminar, levante devagar e espreguice.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.242,
+    "corte_fim": 0.43,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.2
+ },
+ {
+  "n": 111,
+  "voz": "Luis Moray",
+  "genero": "masculina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.55,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Escute o meu tom tranquilo, perto de você, sem nenhuma pressa.",
+  "arquivo": "voz4_111.wav",
+  "leitor_ouviu": "escute o meu tom tranquilo  perto de você  sem nenhuma pressa",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Escute o meu tom tranquilo",
+    "ouviu": "escute o meu tom tranquilo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.305,
+    "corte_fim": 0.26,
+    "versoes": 1
+   },
+   {
+    "pedaco": "perto de você",
+    "ouviu": "perto de você.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.356,
+    "corte_fim": 0.3,
+    "versoes": 2
+   },
+   {
+    "pedaco": "sem nenhuma pressa",
+    "ouviu": "sem nenhuma pressa.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.349,
+    "corte_fim": 0.26,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 7.2
+ },
+ {
+  "n": 112,
+  "voz": "Luis Moray",
+  "genero": "masculina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.55,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Imagine que o mundo inteiro ficou mudo, e só existe esta voz.",
+  "arquivo": "voz4_112.wav",
+  "leitor_ouviu": "Imagine que o mundo inteiro ficou mudo e só existe esta voz.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Imagine que o mundo inteiro ficou mudo",
+    "ouviu": "Imagine que o mundo inteiro ficou mudo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.235,
+    "corte_fim": 0.21,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e só existe esta voz",
+    "ouviu": "E só existe esta voz.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.323,
+    "corte_fim": 0.35,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 5.8
+ },
+ {
+  "n": 113,
+  "voz": "Luis Moray",
+  "genero": "masculina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.55,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "O tempo fica mais lento, e você também.",
+  "arquivo": "voz4_113.wav",
+  "leitor_ouviu": "O tempo fica mais lento.  E você também.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "O tempo fica mais lento",
+    "ouviu": "O tempo fica mais lento.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.289,
+    "corte_fim": 0.26,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e você também",
+    "ouviu": "E você também.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.39,
+    "corte_fim": 0.38,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.3
+ },
+ {
+  "n": 114,
+  "voz": "Luis Moray",
+  "genero": "masculina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.5,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "A sua memória guarda com facilidade o que você estuda agora.",
+  "arquivo": "voz4_114.wav",
+  "leitor_ouviu": "A sua memória guarda com facilidade o que você estuda agora.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "A sua memória guarda com facilidade o que você estuda agora",
+    "ouviu": "A sua memória guarda com facilidade o que você estuda agora.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.149,
+    "corte_fim": 0.3,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.4
+ },
+ {
+  "n": 115,
+  "voz": "Luis Moray",
+  "genero": "masculina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.5,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Solte os ombros e mantenha a respiração lenta.",
+  "arquivo": "voz4_115.wav",
+  "leitor_ouviu": "Solte os ombros e mantenha a respiração lenta.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Solte os ombros e mantenha a respiração lenta",
+    "ouviu": "Solte os ombros e mantenha a respiração lenta.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.169,
+    "corte_fim": 0.32,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.9
+ },
+ {
+  "n": 116,
+  "voz": "Luis Moray",
+  "genero": "masculina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.7,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "O seu coração bate com alegria e com coragem.",
+  "arquivo": "voz4_116.wav",
+  "leitor_ouviu": "O seu coração bate com alegria e com coragem.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "O seu coração bate com alegria e com coragem",
+    "ouviu": "O seu coração bate com alegria e com coragem.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.193,
+    "corte_fim": 0.3,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.3
+ },
+ {
+  "n": 117,
+  "voz": "Luis Moray",
+  "genero": "masculina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.65,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Mesmo nos dias cinzentos, existe um pouco de luz escondida.",
+  "arquivo": "voz4_117.wav",
+  "leitor_ouviu": "mesmo nos dias cinzentos.  Existe um pouco de luz escondida?",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Mesmo nos dias cinzentos",
+    "ouviu": "mesmo nos dias cinzentos.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.254,
+    "corte_fim": 0.21,
+    "versoes": 1
+   },
+   {
+    "pedaco": "existe um pouco de luz escondida",
+    "ouviu": "Existe um pouco de luz escondida?",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.207,
+    "corte_fim": 0.33,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.8
+ },
+ {
+  "n": 118,
+  "voz": "Luis Moray",
+  "genero": "masculina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.55,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "Você está protegido, aquecido e em paz.",
+  "arquivo": "voz4_118.wav",
+  "leitor_ouviu": "Você está protegido, aquecido e em paz.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Você está protegido",
+    "ouviu": "Você está protegido.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.376,
+    "corte_fim": 0.4,
+    "versoes": 2
+   },
+   {
+    "pedaco": "aquecido e em paz",
+    "ouviu": "Aquecido e em paz.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.234,
+    "corte_fim": 0.35,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.4
+ },
+ {
+  "n": 119,
+  "voz": "Luis Moray",
+  "genero": "masculina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.67,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Cada degrau que você sobe deixa você mais confiante.",
+  "arquivo": "voz4_119.wav",
+  "leitor_ouviu": "Cada degrau que você sobe deixa você mais confiante.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Cada degrau que você sobe deixa você mais confiante",
+    "ouviu": "Cada degrau que você sobe deixa você mais confiante.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.168,
+    "corte_fim": 0.35,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.9
+ },
+ {
+  "n": 120,
+  "voz": "Luis Moray",
+  "genero": "masculina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.6,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Esse é um bom momento para agradecer por alguma coisa.",
+  "arquivo": "voz4_120.wav",
+  "leitor_ouviu": "Esse é um bom momento para agradecer por alguma coisa.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Esse é um bom momento para agradecer por alguma coisa",
+    "ouviu": "Esse é um bom momento para agradecer por alguma coisa.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.189,
+    "corte_fim": 0.29,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.3
+ },
+ {
+  "n": 121,
+  "voz": "Viktor Menelaos",
+  "genero": "masculina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.55,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Tudo ao redor fica distante, e aqui dentro fica macio.",
+  "arquivo": "voz4_121.wav",
+  "leitor_ouviu": "Tudo ao redor fica distante.  E aqui dentro fica macio.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Tudo ao redor fica distante",
+    "ouviu": "Tudo ao redor fica distante.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.223,
+    "corte_fim": 0.33,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e aqui dentro fica macio",
+    "ouviu": "E aqui dentro fica macio.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.343,
+    "corte_fim": 0.38,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.6
+ },
+ {
+  "n": 122,
+  "voz": "Viktor Menelaos",
+  "genero": "masculina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.55,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Sinta a cócega suave que cada sílaba deixa no seu ouvido.",
+  "arquivo": "voz4_122.wav",
+  "leitor_ouviu": "Sinta a cócega suave que cada sílaba deixa no seu ouvido.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Sinta a cócega suave que cada sílaba deixa no seu ouvido",
+    "ouviu": "Sinta a cócega suave que cada sílaba deixa no seu ouvido.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.12,
+    "corte_fim": 0.36,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.3
+ },
+ {
+  "n": 123,
+  "voz": "Viktor Menelaos",
+  "genero": "masculina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.55,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Perceba o espaço entre uma batida do coração e a outra.",
+  "arquivo": "voz4_123.wav",
+  "leitor_ouviu": "Perceba o espaço entre uma batida do coração e a outra.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Perceba o espaço entre uma batida do coração e a outra",
+    "ouviu": "Perceba o espaço entre uma batida do coração e a outra.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.17,
+    "corte_fim": 0.37,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.4
+ },
+ {
+  "n": 124,
+  "voz": "Viktor Menelaos",
+  "genero": "masculina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.5,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Concentre-se na respiração por três ciclos, e depois volte ao trabalho.",
+  "arquivo": "voz4_124.wav",
+  "leitor_ouviu": "Concentre-se na respiração por três ciclos.  E depois volte ao trabalho.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Concentre-se na respiração por três ciclos",
+    "ouviu": "Concentre-se na respiração por três ciclos.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.153,
+    "corte_fim": 0.46,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e depois volte ao trabalho",
+    "ouviu": "e depois volte ao trabalho.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.316,
+    "corte_fim": 0.27,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.8
+ },
+ {
+  "n": 125,
+  "voz": "Viktor Menelaos",
+  "genero": "masculina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.5,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "A partir de agora, você escolhe a calma.",
+  "arquivo": "voz4_125.wav",
+  "leitor_ouviu": "A partir de agora.  Você escolhe a calma.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "A partir de agora",
+    "ouviu": "a partir de agora.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.336,
+    "corte_fim": 0.3,
+    "versoes": 1
+   },
+   {
+    "pedaco": "você escolhe a calma",
+    "ouviu": "Você escolhe a calma.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.335,
+    "corte_fim": 0.27,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.1
+ },
+ {
+  "n": 126,
+  "voz": "Viktor Menelaos",
+  "genero": "masculina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.7,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "Imagine o momento em que tudo o que você planejou se realiza!",
+  "arquivo": "voz4_126.wav",
+  "leitor_ouviu": "Imagine o momento em que tudo o que você planejou se realiza.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Imagine o momento em que tudo o que você planejou se realiza",
+    "ouviu": "Imagine o momento em que tudo o que você planejou se realiza.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.172,
+    "corte_fim": 0.27,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 3.6
+ },
+ {
+  "n": 127,
+  "voz": "Viktor Menelaos",
+  "genero": "masculina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.65,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Respire devagar, que esse peso vai ficando menor.",
+  "arquivo": "voz4_127.wav",
+  "leitor_ouviu": "Respire devagar, que esse peso vai ficando menor.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Respire devagar, que esse peso vai ficando menor",
+    "ouviu": "Respire devagar, que esse peso vai ficando menor.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.226,
+    "corte_fim": 0.34,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.9
+ },
+ {
+  "n": 128,
+  "voz": "Viktor Menelaos",
+  "genero": "masculina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.55,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "A respiração fica lenta e profunda, sozinha.",
+  "arquivo": "voz4_128.wav",
+  "leitor_ouviu": "A respiração fica lenta e profunda, sozinha.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "A respiração fica lenta e profunda, sozinha",
+    "ouviu": "A respiração fica lenta e profunda, sozinha.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.179,
+    "corte_fim": 0.31,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.2
+ },
+ {
+  "n": 129,
+  "voz": "Viktor Menelaos",
+  "genero": "masculina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.67,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Lembre de uma vitória sua, pequena ou grande, e sinta o orgulho.",
+  "arquivo": "voz4_129.wav",
+  "leitor_ouviu": "Lembre de uma vitória sua, pequena ou grande.  E sinta o orgulho.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Lembre de uma vitória sua",
+    "ouviu": "Lembre de uma vitória sua.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.29,
+    "corte_fim": 0.31,
+    "versoes": 1
+   },
+   {
+    "pedaco": "pequena ou grande",
+    "ouviu": "Pequena ou grande.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.35,
+    "corte_fim": 0.29,
+    "versoes": 2
+   },
+   {
+    "pedaco": "e sinta o orgulho",
+    "ouviu": "e sinta o orgulho.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.227,
+    "corte_fim": 0.24,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.5
+ },
+ {
+  "n": 130,
+  "voz": "Viktor Menelaos",
+  "genero": "masculina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.6,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Às vezes, cinco minutos de pausa mudam o dia inteiro.",
+  "arquivo": "voz4_130.wav",
+  "leitor_ouviu": "Às vezes, 5 minutos de pausa mudam o dia inteiro.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Às vezes, cinco minutos de pausa mudam o dia inteiro",
+    "ouviu": "Às vezes, 5 minutos de pausa mudam o dia inteiro.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.172,
+    "corte_fim": 0.29,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.0
+ },
+ {
+  "n": 131,
+  "voz": "Marcos Rudaski",
+  "genero": "masculina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.55,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Sinta o peso gostoso das pálpebras, cada vez mais pesado.",
+  "arquivo": "voz4_131.wav",
+  "leitor_ouviu": "Sinta o peso gostoso das pálpebras.  Cada vez mais pesado.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Sinta o peso gostoso das pálpebras",
+    "ouviu": "Sinta o peso gostoso das pálpebras.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.217,
+    "corte_fim": 0.4,
+    "versoes": 1
+   },
+   {
+    "pedaco": "cada vez mais pesado",
+    "ouviu": "cada vez mais pesado.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.271,
+    "corte_fim": 0.25,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.8
+ },
+ {
+  "n": 132,
+  "voz": "Marcos Rudaski",
+  "genero": "masculina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.55,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Você pode fechar os olhos e me escutar como num sonho.",
+  "arquivo": "voz4_132.wav",
+  "leitor_ouviu": "Você pode fechar os olhos e me escutar como num sonho.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Você pode fechar os olhos e me escutar como num sonho",
+    "ouviu": "Você pode fechar os olhos e me escutar como num sonho.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.206,
+    "corte_fim": 0.41,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.4
+ },
+ {
+  "n": 133,
+  "voz": "Marcos Rudaski",
+  "genero": "masculina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.55,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Deixe as palavras chegarem, e deixe que elas passem.",
+  "arquivo": "voz4_133.wav",
+  "leitor_ouviu": "Deixe as palavras chegarem.  E deixe que elas passem.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Deixe as palavras chegarem",
+    "ouviu": "Deixe as palavras chegarem.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.303,
+    "corte_fim": 0.34,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e deixe que elas passem",
+    "ouviu": "E deixe que elas passem.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.309,
+    "corte_fim": 0.44,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.7
+ },
+ {
+  "n": 134,
+  "voz": "Marcos Rudaski",
+  "genero": "masculina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.5,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Cada minuto de atenção vale por dez minutos distraídos.",
+  "arquivo": "voz4_134.wav",
+  "leitor_ouviu": "Cada minuto de atenção vale por 10 minutos distraídos.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Cada minuto de atenção vale por dez minutos distraídos",
+    "ouviu": "Cada minuto de atenção vale por 10 minutos distraídos.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.176,
+    "corte_fim": 0.32,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.9
+ },
+ {
+  "n": 135,
+  "voz": "Marcos Rudaski",
+  "genero": "masculina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.5,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Olhe para dentro e encontre a sua força.",
+  "arquivo": "voz4_135.wav",
+  "leitor_ouviu": "Olhe para dentro e encontre a sua força.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Olhe para dentro e encontre a sua força",
+    "ouviu": "Olhe para dentro e encontre a sua força.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.17,
+    "corte_fim": 0.28,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.4
+ },
+ {
+  "n": 136,
+  "voz": "Marcos Rudaski",
+  "genero": "masculina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.7,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "Mexa os dedos das mãos e dos pés, e sinta a vida voltando ao corpo.",
+  "arquivo": "voz4_136.wav",
+  "leitor_ouviu": "Mexa os dedos das mãos e dos pés.  E sinta a vida voltando ao corpo.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Mexa os dedos das mãos e dos pés",
+    "ouviu": "Mexa os dedos das mãos e dos pés.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.185,
+    "corte_fim": 0.41,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e sinta a vida voltando ao corpo",
+    "ouviu": "e sinta a vida voltando ao corpo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.215,
+    "corte_fim": 0.34,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.2
+ },
+ {
+  "n": 137,
+  "voz": "Marcos Rudaski",
+  "genero": "masculina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.65,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Não é fraqueza sentir, é coragem.",
+  "arquivo": "voz4_137.wav",
+  "leitor_ouviu": "Não é fraqueza sentir, é coragem.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Não é fraqueza sentir, é coragem",
+    "ouviu": "Não é fraqueza sentir, é coragem.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.259,
+    "corte_fim": 0.26,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.1
+ },
+ {
+  "n": 138,
+  "voz": "Marcos Rudaski",
+  "genero": "masculina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.55,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "Sinta o perfume de lavanda no ar.",
+  "arquivo": "voz4_138.wav",
+  "leitor_ouviu": "Sinta o perfume de lavanda no ar.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Sinta o perfume de lavanda no ar",
+    "ouviu": "Sinta o perfume de lavanda no ar.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.33,
+    "corte_fim": 0.36,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 2.8
+ },
+ {
+  "n": 139,
+  "voz": "Marcos Rudaski",
+  "genero": "masculina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.67,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Neste livro imaginário, a próxima página é escrita por você.",
+  "arquivo": "voz4_139.wav",
+  "leitor_ouviu": "neste livro imaginário.  A próxima página é escrita por você.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Neste livro imaginário",
+    "ouviu": "neste livro imaginário.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.278,
+    "corte_fim": 0.31,
+    "versoes": 1
+   },
+   {
+    "pedaco": "a próxima página é escrita por você",
+    "ouviu": "A próxima página é escrita por você.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.205,
+    "corte_fim": 0.41,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.6
+ },
+ {
+  "n": 140,
+  "voz": "Marcos Rudaski",
+  "genero": "masculina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.6,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Repare como os seus pés estão apoiados no chão.",
+  "arquivo": "voz4_140.wav",
+  "leitor_ouviu": "Repare como seus pés estão apoiados no chão.",
+  "palavras_ok": 0.889,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Repare como os seus pés estão apoiados no chão",
+    "ouviu": "Repare como seus pés estão apoiados no chão.",
+    "palavras": 0.889,
+    "sobra": 0.0,
+    "confianca": -0.186,
+    "corte_fim": 0.42,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.0
+ },
+ {
+  "n": 141,
+  "voz": "Dionisio Schuyler",
+  "genero": "masculina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.55,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Este momento é só seu, quieto e confortável.",
+  "arquivo": "voz4_141.wav",
+  "leitor_ouviu": "Este momento é só seu.  Quieto e confortável.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Este momento é só seu",
+    "ouviu": "Este momento é só seu.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.335,
+    "corte_fim": 0.26,
+    "versoes": 1
+   },
+   {
+    "pedaco": "quieto e confortável",
+    "ouviu": "quieto e confortável.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.337,
+    "corte_fim": 0.35,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.0
+ },
+ {
+  "n": 142,
+  "voz": "Dionisio Schuyler",
+  "genero": "masculina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.55,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Bem baixinho, eu digo para você: está tudo seguro.",
+  "arquivo": "voz4_142.wav",
+  "leitor_ouviu": "Bem baixinho, eu digo para você.  Está tudo seguro.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Bem baixinho, eu digo para você",
+    "ouviu": "Bem baixinho, eu digo para você.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.253,
+    "corte_fim": 0.36,
+    "versoes": 2
+   },
+   {
+    "pedaco": "está tudo seguro",
+    "ouviu": "Está tudo seguro.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.339,
+    "corte_fim": 0.35,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.8
+ },
+ {
+  "n": 143,
+  "voz": "Dionisio Schuyler",
+  "genero": "masculina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.55,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Você vai mais fundo agora, sem esforço.",
+  "arquivo": "voz4_143.wav",
+  "leitor_ouviu": "Você vai mais fundo agora.  Sem esforço.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Você vai mais fundo agora, sem esforço",
+    "ouviu": "Você vai mais fundo agora.  Sem esforço.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.372,
+    "corte_fim": 0.29,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 4.3
+ },
+ {
+  "n": 144,
+  "voz": "Dionisio Schuyler",
+  "genero": "masculina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.5,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Você percebe detalhes que antes passavam despercebidos.",
+  "arquivo": "voz4_144.wav",
+  "leitor_ouviu": "Você percebe detalhes que antes passavam despercebidos.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Você percebe detalhes que antes passavam despercebidos",
+    "ouviu": "Você percebe detalhes que antes passavam despercebidos.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.168,
+    "corte_fim": 0.39,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.0
+ },
+ {
+  "n": 145,
+  "voz": "Dionisio Schuyler",
+  "genero": "masculina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.5,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Mantenha a atenção aqui, sem se distrair.",
+  "arquivo": "voz4_145.wav",
+  "leitor_ouviu": "Mantenha a atenção aqui.  Sem se distrair.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 3,
+  "pedacos": [
+   {
+    "pedaco": "Mantenha a atenção aqui",
+    "ouviu": "Mantenha a atenção aqui.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.278,
+    "corte_fim": 0.23,
+    "versoes": 1
+   },
+   {
+    "pedaco": "sem se distrair",
+    "ouviu": "sem se distrair.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.352,
+    "corte_fim": 0.21,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 5.1
+ },
+ {
+  "n": 146,
+  "voz": "Dionisio Schuyler",
+  "genero": "masculina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.7,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "Você é capaz de muito mais do que imagina.",
+  "arquivo": "voz4_146.wav",
+  "leitor_ouviu": "Você é capaz de muito mais do que imagina.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Você é capaz de muito mais do que imagina",
+    "ouviu": "Você é capaz de muito mais do que imagina.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.169,
+    "corte_fim": 0.22,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 2.9
+ },
+ {
+  "n": 147,
+  "voz": "Dionisio Schuyler",
+  "genero": "masculina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.65,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "Abrace a si mesmo, como abraçaria um amigo triste.",
+  "arquivo": "voz4_147.wav",
+  "leitor_ouviu": "Abraça a si mesmo.  Como abraçaria um amigo triste?",
+  "palavras_ok": 0.889,
+  "falou_ponto": false,
+  "tentativas": 6,
+  "pedacos": [
+   {
+    "pedaco": "Abrace a si mesmo",
+    "ouviu": "Abrace a si mesmo.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.431,
+    "corte_fim": 0.33,
+    "versoes": 3
+   },
+   {
+    "pedaco": "como abraçaria um amigo triste",
+    "ouviu": "Como abraçaria um amigo triste?",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.307,
+    "corte_fim": 0.56,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 4.8
+ },
+ {
+  "n": 148,
+  "voz": "Dionisio Schuyler",
+  "genero": "masculina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.55,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "As estrelas aparecem uma a uma no céu escuro.",
+  "arquivo": "voz4_148.wav",
+  "leitor_ouviu": "As estrelas aparecem uma a uma no céu escuro.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "As estrelas aparecem uma a uma no céu escuro",
+    "ouviu": "As estrelas aparecem uma a uma no céu escuro.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.193,
+    "corte_fim": 0.19,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.1
+ },
+ {
+  "n": 149,
+  "voz": "Dionisio Schuyler",
+  "genero": "masculina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.67,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "Quem você vai ser daqui a um ano, se começar hoje?",
+  "arquivo": "voz4_149.wav",
+  "leitor_ouviu": "Quem você vai ser daqui a um ano?  Se começar hoje.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Quem você vai ser daqui a um ano",
+    "ouviu": "Quem você vai ser daqui a um ano?",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.275,
+    "corte_fim": 0.29,
+    "versoes": 1
+   },
+   {
+    "pedaco": "se começar hoje",
+    "ouviu": "Se começar hoje.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.499,
+    "corte_fim": 0.26,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 4.2
+ },
+ {
+  "n": 150,
+  "voz": "Dionisio Schuyler",
+  "genero": "masculina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.6,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Ninguém está cobrando nada de você agora.",
+  "arquivo": "voz4_150.wav",
+  "leitor_ouviu": "Ninguém está cobrando nada de você agora.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Ninguém está cobrando nada de você agora",
+    "ouviu": "Ninguém está cobrando nada de você agora.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.187,
+    "corte_fim": 0.27,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.0
+ },
+ {
+  "n": 151,
+  "voz": "Damien Black",
+  "genero": "masculina",
+  "tom": "asmr",
+  "tom_nome": "ASMR (perto do microfone)",
+  "velocidade": 0.88,
+  "temperatura": 0.55,
+  "pausa_s": 0.9,
+  "tratamento": "asmr",
+  "frase": "Vou contar baixinho de cinco até um, e você relaxa um pouco mais em cada número.",
+  "arquivo": "voz4_151.wav",
+  "leitor_ouviu": "Vou contar baixinho de 5 até 1 e você relaxa um pouco mais em cada número.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "Vou contar baixinho de cinco até um",
+    "ouviu": "Vou contar baixinho de 5 até 1.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.274,
+    "corte_fim": 0.31,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e você relaxa um pouco mais em cada número",
+    "ouviu": "e você relaxa um pouco mais em cada número.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.206,
+    "corte_fim": 0.37,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.8
+ },
+ {
+  "n": 152,
+  "voz": "Damien Black",
+  "genero": "masculina",
+  "tom": "sussurro_ouvido",
+  "tom_nome": "sussurro no ouvido",
+  "velocidade": 0.9,
+  "temperatura": 0.55,
+  "pausa_s": 0.8,
+  "tratamento": "ouvido",
+  "frase": "Cada vez que eu sussurro uma palavra, você relaxa mais.",
+  "arquivo": "voz4_152.wav",
+  "leitor_ouviu": "Cada vez que eu sussurro uma palavra, você relaxa mais.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Cada vez que eu sussurro uma palavra",
+    "ouviu": "cada vez que eu sussurro uma palavra.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.223,
+    "corte_fim": 0.42,
+    "versoes": 1
+   },
+   {
+    "pedaco": "você relaxa mais",
+    "ouviu": "Você relaxa mais.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.436,
+    "corte_fim": 0.36,
+    "versoes": 3
+   }
+  ],
+  "duracao_s": 5.1
+ },
+ {
+  "n": 153,
+  "voz": "Damien Black",
+  "genero": "masculina",
+  "tom": "sussurrado_devagar",
+  "tom_nome": "sussurrado, devagar e pausado",
+  "velocidade": 0.85,
+  "temperatura": 0.55,
+  "pausa_s": 1.15,
+  "tratamento": "sussurro",
+  "frase": "Mais um pouco, só mais um pouco, e tudo se aquieta.",
+  "arquivo": "voz4_153.wav",
+  "leitor_ouviu": "Mais um pouco.  Só mais um pouco.  E tudo se aquieta.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Mais um pouco",
+    "ouviu": "Mais um pouco.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.518,
+    "corte_fim": 0.21,
+    "versoes": 2
+   },
+   {
+    "pedaco": "só mais um pouco",
+    "ouviu": "Só mais um pouco.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.416,
+    "corte_fim": 0.41,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e tudo se aquieta",
+    "ouviu": "E tudo se aquieta.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.263,
+    "corte_fim": 0.36,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 6.2
+ },
+ {
+  "n": 154,
+  "voz": "Damien Black",
+  "genero": "masculina",
+  "tom": "concentrado",
+  "tom_nome": "concentrado",
+  "velocidade": 0.95,
+  "temperatura": 0.5,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "A clareza cresce dentro de você, estável e calma.",
+  "arquivo": "voz4_154.wav",
+  "leitor_ouviu": "A clareza cresce dentro de você.  Estável e calma.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "A clareza cresce dentro de você",
+    "ouviu": "A clareza cresce dentro de você.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.202,
+    "corte_fim": 0.41,
+    "versoes": 1
+   },
+   {
+    "pedaco": "estável e calma",
+    "ouviu": "estável e calma.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.271,
+    "corte_fim": 0.33,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 5.4
+ },
+ {
+  "n": 155,
+  "voz": "Damien Black",
+  "genero": "masculina",
+  "tom": "comando",
+  "tom_nome": "voz de comando",
+  "velocidade": 1.0,
+  "temperatura": 0.5,
+  "pausa_s": 0.6,
+  "tratamento": "comando",
+  "frase": "Afaste esse pensamento e volte para a respiração.",
+  "arquivo": "voz4_155.wav",
+  "leitor_ouviu": "Afaste esse pensamento e volte para a respiração.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Afaste esse pensamento e volte para a respiração",
+    "ouviu": "Afaste esse pensamento e volte para a respiração.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.172,
+    "corte_fim": 0.41,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.4
+ },
+ {
+  "n": 156,
+  "voz": "Damien Black",
+  "genero": "masculina",
+  "tom": "animado",
+  "tom_nome": "animado",
+  "velocidade": 1.06,
+  "temperatura": 0.7,
+  "pausa_s": 0.35,
+  "tratamento": "animado",
+  "frase": "A preguiça vai embora, e chega uma vontade enorme de fazer.",
+  "arquivo": "voz4_156.wav",
+  "leitor_ouviu": "A preguiça vai embora e chega uma vontade enorme de fazer.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 2,
+  "pedacos": [
+   {
+    "pedaco": "A preguiça vai embora",
+    "ouviu": "A preguiça vai embora.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.272,
+    "corte_fim": 0.33,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e chega uma vontade enorme de fazer",
+    "ouviu": "E chega uma vontade enorme de fazer.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.292,
+    "corte_fim": 0.38,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 4.3
+ },
+ {
+  "n": 157,
+  "voz": "Damien Black",
+  "genero": "masculina",
+  "tom": "triste",
+  "tom_nome": "triste",
+  "velocidade": 0.88,
+  "temperatura": 0.65,
+  "pausa_s": 1.1,
+  "tratamento": "triste",
+  "frase": "A dor de hoje não vai durar para sempre.",
+  "arquivo": "voz4_157.wav",
+  "leitor_ouviu": "A dor de hoje não vai durar para sempre.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "A dor de hoje não vai durar para sempre",
+    "ouviu": "A dor de hoje não vai durar para sempre.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.207,
+    "corte_fim": 0.35,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.6
+ },
+ {
+  "n": 158,
+  "voz": "Damien Black",
+  "genero": "masculina",
+  "tom": "calma_suave",
+  "tom_nome": "calma e suave",
+  "velocidade": 0.92,
+  "temperatura": 0.55,
+  "pausa_s": 1.0,
+  "tratamento": "suave",
+  "frase": "Nada precisa ser resolvido agora.",
+  "arquivo": "voz4_158.wav",
+  "leitor_ouviu": "Nada precisa ser resolvido agora.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 1,
+  "pedacos": [
+   {
+    "pedaco": "Nada precisa ser resolvido agora",
+    "ouviu": "Nada precisa ser resolvido agora.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.192,
+    "corte_fim": 0.38,
+    "versoes": 1
+   }
+  ],
+  "duracao_s": 3.2
+ },
+ {
+  "n": 159,
+  "voz": "Damien Black",
+  "genero": "masculina",
+  "tom": "entonacao_definida",
+  "tom_nome": "entonação mais definida",
+  "velocidade": 1.0,
+  "temperatura": 0.67,
+  "pausa_s": 0.6,
+  "tratamento": "limpo",
+  "frase": "O rio corre, contorna as pedras, e segue sempre em frente.",
+  "arquivo": "voz4_159.wav",
+  "leitor_ouviu": "O rio corre, contorna as pedras e segue sempre em frente.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "O rio corre",
+    "ouviu": "O rio corre.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.412,
+    "corte_fim": 0.36,
+    "versoes": 1
+   },
+   {
+    "pedaco": "contorna as pedras",
+    "ouviu": "contorna as pedras.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.34,
+    "corte_fim": 0.48,
+    "versoes": 1
+   },
+   {
+    "pedaco": "e segue sempre em frente",
+    "ouviu": "e segue sempre em frente.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.342,
+    "corte_fim": 0.49,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 6.4
+ },
+ {
+  "n": 160,
+  "voz": "Damien Black",
+  "genero": "masculina",
+  "tom": "natural",
+  "tom_nome": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.6,
+  "pausa_s": 0.7,
+  "tratamento": "limpo",
+  "frase": "Se a mente fugir, é só voltar, sem bronca.",
+  "arquivo": "voz4_160.wav",
+  "leitor_ouviu": "se a mente fugir.  É só voltar, sem bronca.",
+  "palavras_ok": 1.0,
+  "falou_ponto": false,
+  "tentativas": 4,
+  "pedacos": [
+   {
+    "pedaco": "Se a mente fugir",
+    "ouviu": "se a mente fugir.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.341,
+    "corte_fim": 0.32,
+    "versoes": 2
+   },
+   {
+    "pedaco": "é só voltar, sem bronca",
+    "ouviu": "É só voltar sem bronca.",
+    "palavras": 1.0,
+    "sobra": 0.0,
+    "confianca": -0.264,
+    "corte_fim": 0.41,
+    "versoes": 2
+   }
+  ],
+  "duracao_s": 4.6
+ }
+]

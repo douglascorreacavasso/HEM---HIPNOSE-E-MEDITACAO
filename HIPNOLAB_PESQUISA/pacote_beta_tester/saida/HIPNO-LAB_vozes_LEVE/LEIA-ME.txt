@@ -1,0 +1,33 @@
+HIPNO-LAB - VOZES PARA AVALIAR
+==============================
+
+Nao precisa instalar nada e nao precisa de internet.
+
+NO COMPUTADOR (Windows, Mac ou Linux)
+  1. Descompacte o .zip (clique com o botao direito > Extrair tudo / no Mac: dois cliques).
+  2. Abra o arquivo ABRIR_AQUI.html (dois cliques). Ele abre no navegador.
+     Funciona no Chrome, Edge, Firefox e Safari.
+  3. Escolha a rodada, ouca cada audio, marque melhor / boa / mais ou menos / ruim e,
+     se quiser, escreva um comentario.
+  4. No fim, escreva o seu nome no alto da pagina e clique em "Enviar avaliacao".
+     Ele baixa UM arquivo .txt (vai para a pasta Downloads). Mande esse arquivo para o Douglas
+     (WhatsApp, e-mail, o que for).
+     Ou clique em "Copiar para o WhatsApp" e cole a mensagem na conversa com o Douglas.
+
+NO CELULAR
+  Android: abra o .zip no app "Arquivos" (Files by Google), toque em "Extrair",
+           depois toque em rodada2.html ou rodada3.html e escolha abrir com o Chrome.
+  iPhone:  no app "Arquivos", toque no .zip (ele descompacta sozinho), depois toque
+           em rodada2.html ou rodada3.html. Os audios tocam. Se os botoes nao responderem
+           nessa tela, use "Copiar para o WhatsApp"; se nem isso funcionar, mande pelo WhatsApp
+           o numero de cada audio com a sua nota (ex.: "#12 boa - gostei da calma").
+
+As notas ficam guardadas no proprio navegador enquanto voce avalia; pode fechar e voltar depois.
+
+Paginas:
+  - rodada2.html  (Vozes - rodada 2 (100 áudios))
+  - rodada3.html  (Vozes - rodada 3 (24 áudios))
+
+Os audios estao dentro das proprias paginas (versao leve).
+
+Se algo nao abrir, avise o Douglas: ele manda outro jeito.

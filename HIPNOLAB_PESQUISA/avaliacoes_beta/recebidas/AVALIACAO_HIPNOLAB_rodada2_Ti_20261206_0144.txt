@@ -1,0 +1,1122 @@
+﻿HIPNO-LAB · avaliação das vozes · rodada 2
+Avaliador: Ti
+Data: 05/12/2026, 22:44:40
+Avaliados: 100 de 100
+
+#001 Nova Hogarth (natural): melhor — bem natural e convincente.
+#002 Nova Hogarth (natural quente): mais ou menos — Tem um som de chiado de fundo no meio da voz e muita ar passando na fala.
+#003 Nova Hogarth (expressiva): boa — ouso um chiado, mas não atrapalha muito.
+#004 Nova Hogarth (calma): mais ou menos — a fonética está vibrando de mais nessa voz, e parece que a voz está com falta de ar.
+#005 Nova Hogarth (pausada): boa — a parte vocal é bem natural, mas as ênfases de silabas não tá bem colocada.
+#006 Henriette Usha (natural): mais ou menos — não soa natural, parece alguém forçando a voz, e em "leve a atenção" ficou robótico.
+#007 Henriette Usha (natural quente): mais ou menos — "você está seguro" ficou duplicado e robotizado, a voz ainda é forçada.
+#008 Henriette Usha (expressiva): mais ou menos — "você está seguro" ficou duplicado e robotizado, a voz ainda é forçada.
+#009 Henriette Usha (calma): ruim — "você está seguro" ficou duplicado e robotizado, a voz ainda é forçada, mais robótica no geral.
+#010 Henriette Usha (pausada): ruim — "onde uma luz verde se abre" e "você está seguro" essas duas partes ficaram robóticas, a voz em si é forçada.
+#011 Asya Anara (natural): melhor — "você está seguro" teve duplicação de fonética, mas de resto ela é muito boa.
+#012 Asya Anara (natural quente): boa — "você está seguro" teve uma sonoridade não natural, mas de resto está muito bom.
+#013 Asya Anara (expressiva): melhor — "você está seguro" teve uma sonoridade não natural, mas de resto está muito bom.
+#014 Asya Anara (calma): ruim — "a cada respiração" e "onde uma luz verde" e "você está seguro" tiveram sons robóticos estranhos.
+#015 Asya Anara (pausada): mais ou menos — "de vagar" fiou robotizado e "entro do peito" teve uma interrupção abrupta da voz, mas as ênfases estão certas.
+#016 Chandra MacFarland (natural): mais ou menos — o inicio foi robotizado e a voz não parecia muito natural.
+#017 Chandra MacFarland (natural quente): ruim — tem chiado e a voz no geral é robotizada, e também tem ar de mais na voz.
+#018 Chandra MacFarland (expressiva): ruim — estava indo bem, mas a partir "luz verde" fiou robotizada e com chiado, "suave" teve um corte abrupto da frase.
+#019 Chandra MacFarland (calma): mais ou menos — teve chiado, mas fora isso ela tava indo bem, porém em "leve", "suave" e "seguro" ficou robotizado.
+#020 Chandra MacFarland (pausada): mais ou menos — teve uma interrupção abrupta em "peito", em "verde" e "suave" a voz ficou robotizada, teve um pouco de chiado, mas o ponto positivo em "um pouco mais" a voz teve mais intensidade e pareceu mais emotiva.
+#021 Tammy Grit (natural): mais ou menos — a voz pareceu um pouco forçada, em "fundo" e "leve" ficou robotizado.
+#022 Tammy Grit (natural quente): mais ou menos — uma voz com muito ar passando entre as palavras com som de assopro entre as palavras, em "leve" ficou robotizado.
+#023 Tammy Grit (expressiva): boa — O inicio é bem sonoro e emotivo o que é bom, em "um pouco mais" soou bem natural.
+#024 Tammy Grit (calma): mais ou menos — a voz não soa muito natural, em "luz verde" e "você está seguro aqui" está robotizado.
+#025 Tammy Grit (pausada): mais ou menos — em "leve" e "aqui e agora!" tá robotizado, em "suave" soou bem natural, mas de resto ela precisa de mais naturalidade.
+#026 Szofi Granger (natural): mais ou menos — a voz por si só não soa natural, em "leve", "suave" e "agora" a voz fica duplicada.
+#027 Szofi Granger (natural quente): ruim — voz muito robotizada, em "a cada respiração", "leve" e "aqui e agora" a voz fica duplicada.
+#028 Szofi Granger (expressiva): ruim — a voz está muito robótica, em "devagar", "leve" e "seguro" está duplicado e robotizado, em "respire" teve um som de chiado de entre os dentes que não soou natural.
+#029 Szofi Granger (calma): mais ou menos — a voz está muito robótica, em "fundo", "afunda" e "você está seguro aqui e agora" está duplicado e robotizado, mas em "para o centro" soou natural.
+#030 Szofi Granger (pausada): boa — a voz parece um pouco mais natural que suas outras versões, em "afunda" e "você está seguro aqui e agora" estava robotizado.
+#031 Camilla Holmström (natural): boa — a voz soa natural, mas em "olhos", "um pouco mais" e "leve" soou robotizado.
+#032 Camilla Holmström (natural quente): ruim — A partir de "devagar" e "respire fundo" fica robotizado até o fim da voz.
+#033 Camilla Holmström (expressiva): mais ou menos — de inicio soa natural, mas em "olhos", "leve", "luz verde" e "seguro" fica robotizado.
+#034 Camilla Holmström (calma): ruim — muito robotizada, em "suave" tem um corte abrupto da fase.
+#035 Camilla Holmström (pausada): mais ou menos — a voz em si não soa natural, em "olhos", "fundo" e "leve" ficou robotizado, mas em "suave" soou muito natural.
+#036 Lilya Stainthorpe (natural): mais ou menos — em "devagar", "afunda" e "luz verde" está robotizado, no geral a voz está no linear entre uma voz natural ou não.
+#037 Lilya Stainthorpe (natural quente): boa — em "centro do peito" e "seguro aqui e agora" soaram robotizados, mas de resto é uma vez expressiva, mas não muito natural.
+#038 Lilya Stainthorpe (expressiva): mais ou menos — no geral está robotizado, mas em "luz verde" conseguiu piorar, porém fora isso ela é bem expressiva.
+#039 Lilya Stainthorpe (calma): mais ou menos — estava indo bem até chegar em "a cada respiração" a partir dai ela seguiu robotizada, em "suave" teve uma acentuação vocal não natural.
+#040 Lilya Stainthorpe (pausada): ruim — muito robotizada, mas em "devagar" e "fundo" conseguiu piorar e em "peito" teve um corte abrupto da frase, sem falar que não foi dada a ênfase nas palavras certas.
+#041 Zofija Kendrick (natural): melhor — A voz está muito boa e bem natural, mas em "afunda" e "seguro aqui e agora" ficou com som duplicado e robotizado.
+#042 Zofija Kendrick (natural quente): mais ou menos — Em "respiração", "leve" e "verde" soa robotizado, mas fora isso até que está bom.
+#043 Zofija Kendrick (expressiva): boa — Em "suave" soou robotizado, mas de resto a entonação está boa e a ênfase de palavras também;
+#044 Zofija Kendrick (calma): mais ou menos — Em "a cada" soa robotizado e no final da voz fica corrido porque a voz demora muito para fala "suave", mas fora isso a voz é boa.
+#045 Zofija Kendrick (pausada): boa — Em "um pouco", "leve" e "luz verde" está robotizado, além disso a ênfase das pausas não soa natural.
+#046 Narelle Moon (natural): mais ou menos — Falta refinar melhor a voz, pois em vários momentos ela não soa natural.
+#047 Narelle Moon (natural quente): ruim — não parece natural e tá muito robotizado.
+#048 Narelle Moon (expressiva): mais ou menos
+#049 Narelle Moon (calma): ruim — Ela consegue ser lenta de forma consistente, mas tá muito robotizada.
+#050 Narelle Moon (pausada): boa — soa um pouco mais natural que as suas outras versões *045,047,048 e 049, mas ainda permanece robotizada.
+#051 Damien Black (natural): mais ou menos — Não soa natural, parece forçada.
+#052 Damien Black (natural quente): mais ou menos — entonação não natural e a voz em si soa forçada.
+#053 Damien Black (expressiva): mais ou menos — Em comparação com suas outras versões "#049,#050, #051 e #052" soa mais natural, mas continua forçado.
+#054 Damien Black (calma): boa — Em comparação com suas outras versões "#049,#050, #051, #052 e #053" soa mais natural e menos forçado.
+#055 Damien Black (pausada): mais ou menos — O som de ar na voz soa natural, mas a voz em si soa robotizada.
+#056 Viktor Menelaos (natural): mais ou menos
+#057 Viktor Menelaos (natural quente): mais ou menos
+#058 Viktor Menelaos (expressiva): melhor
+#059 Viktor Menelaos (calma): boa
+#060 Viktor Menelaos (pausada): boa — interrupção abrupta em "peito"
+#061 Gilberto Mathias (natural): ruim — Não soa natural e em alguns momentos até robotizada.
+#062 Gilberto Mathias (natural quente): ruim — Não soa natural e em alguns momentos até robotizada.
+#063 Gilberto Mathias (expressiva): ruim — Não soa natural e em alguns momentos até robotizada.
+#064 Gilberto Mathias (calma): ruim — Não soa natural e em alguns momentos até robotizada.
+#065 Gilberto Mathias (pausada): boa — Não soa natural e em alguns momentos até robotizada.
+#066 Luis Moray (natural): melhor — soa natural.
+#067 Luis Moray (natural quente): boa — soa natural, mas é meio engasgada.
+#068 Luis Moray (expressiva): boa — soa natural, mas é meio robotizada.
+#069 Luis Moray (calma): melhor
+#070 Luis Moray (pausada): boa — soa natural e a ênfase das palavras é boa, mas é meio robotizada.
+#071 Dionisio Schuyler (natural): melhor — soa natural e é bem acertada.
+#072 Dionisio Schuyler (natural quente): mais ou menos — soa natural, mas é meio robotizada.
+#073 Dionisio Schuyler (expressiva): ruim — soa natural, mas é meio robotizada, ela não consegue fazer outras entonações de forma natural.
+#074 Dionisio Schuyler (calma): mais ou menos — soa natural, mas é meio robotizada.
+#075 Dionisio Schuyler (pausada): mais ou menos — soa natural e acerta em vários momentos, mas é meio robotizada.
+#076 Marcos Rudaski (natural): boa — soa natural, mas é meio robotizada.
+#077 Marcos Rudaski (natural quente): mais ou menos — soa natural, mas é meio robotizada e tem momentos nos quais fica muito acentuado o tom robotizado.
+#078 Marcos Rudaski (expressiva): boa — soa natural e expressiva, mas é meio robotizada, em "suave" tem um corte abrupto da fala "aqui e agora" está muito robotizado.
+#079 Marcos Rudaski (calma): ruim — soa natural, mas é muito robotizada.
+#080 Marcos Rudaski (pausada): mais ou menos — soa natural, mas é meio robotizada.
+#081 Aaron Dreschner (natural): melhor
+#082 Aaron Dreschner (natural quente): melhor
+#083 Aaron Dreschner (expressiva): melhor
+#084 Aaron Dreschner (calma): boa — soa natural, mas é meio robotizada.
+#085 Aaron Dreschner (pausada): boa — O inicio está meio atropelado no ritmo da fala.
+#086 Craig Gutsy (natural): ruim — essa voz não soa natural e parece muito robotizada.
+#087 Craig Gutsy (natural quente): ruim — essa voz não soa natural e parece muito robotizada.
+#088 Craig Gutsy (expressiva): ruim — essa voz não soa natural e parece muito robotizada, mas é a melhor entre suas versões da "#086 e #087".
+#089 Craig Gutsy (calma): ruim — essa voz não soa natural e parece muito robotizada.
+#090 Craig Gutsy (pausada): ruim — essa voz não soa natural e parece muito robotizada.
+#091 Torcull Diarmuid (natural): ruim — essa voz não soa natural e parece muito robotizada.
+#092 Torcull Diarmuid (natural quente): ruim — essa voz não soa natural e parece muito robotizada.
+#093 Torcull Diarmuid (expressiva): ruim — essa voz não soa natural e parece muito robotizada.
+#094 Torcull Diarmuid (calma): ruim — essa voz não soa natural e parece muito robotizada.
+#095 Torcull Diarmuid (pausada): ruim — essa voz não soa natural e parece muito robotizada.
+#096 Baldur Sanjin (natural): melhor — soa bem natural, mas é meio robotizada e tem muito ar passando na fala.
+#097 Baldur Sanjin (natural quente): boa — soa bem natural, mas é meio robotizada e tem muito ar passando na fala.
+#098 Baldur Sanjin (expressiva): melhor — soa bem natural, mas é meio robotizada e tem muito ar passando na fala.
+#099 Baldur Sanjin (calma): boa — No início a voz tá duplicada e soa bem natural, mas é meio robotizada e tem muito ar passando na fala.
+#100 Baldur Sanjin (pausada): melhor — essa voz soa natural e parece um pouco robotizada.
+
+(fim da avaliação HIPNO-LAB rodada 2)
+
+----- DADOS PARA O PROGRAMA DO DOUGLAS (nao apague) -----
+{
+ "formato": "HIPNOLAB_AVALIACAO_V1",
+ "programa": "HIPNO-LAB",
+ "rodada": 2,
+ "avaliador": "Ti",
+ "quando": "2026-12-06T01:44:40.843Z",
+ "navegador": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+ "geral": "",
+ "total": 100,
+ "itens": [
+  {
+   "n": 1,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "arquivo": "voz2_001.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": "bem natural e convincente."
+  },
+  {
+   "n": 2,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_002.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "Tem um som de chiado de fundo no meio da voz e muita ar passando na fala."
+  },
+  {
+   "n": 3,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_003.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "ouso um chiado, mas não atrapalha muito."
+  },
+  {
+   "n": 4,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "arquivo": "voz2_004.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "a fonética está vibrando de mais nessa voz, e parece que a voz está com falta de ar."
+  },
+  {
+   "n": 5,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_005.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "a parte vocal é bem natural, mas as ênfases de silabas não tá bem colocada."
+  },
+  {
+   "n": 6,
+   "voz": "Henriette Usha",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "arquivo": "voz2_006.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "não soa natural, parece alguém forçando a voz, e em \"leve a atenção\" ficou robótico."
+  },
+  {
+   "n": 7,
+   "voz": "Henriette Usha",
+   "genero": "feminina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_007.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "\"você está seguro\" ficou duplicado e robotizado, a voz ainda é forçada."
+  },
+  {
+   "n": 8,
+   "voz": "Henriette Usha",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_008.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "\"você está seguro\" ficou duplicado e robotizado, a voz ainda é forçada."
+  },
+  {
+   "n": 9,
+   "voz": "Henriette Usha",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "arquivo": "voz2_009.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "\"você está seguro\" ficou duplicado e robotizado, a voz ainda é forçada, mais robótica no geral."
+  },
+  {
+   "n": 10,
+   "voz": "Henriette Usha",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_010.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "\"onde uma luz verde se abre\" e \"você está seguro\" essas duas partes ficaram robóticas, a voz em si é forçada."
+  },
+  {
+   "n": 11,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "arquivo": "voz2_011.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": "\"você está seguro\" teve duplicação de fonética, mas de resto ela é muito boa."
+  },
+  {
+   "n": 12,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_012.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "\"você está seguro\" teve uma sonoridade não natural, mas de resto está muito bom."
+  },
+  {
+   "n": 13,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_013.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": "\"você está seguro\" teve uma sonoridade não natural, mas de resto está muito bom."
+  },
+  {
+   "n": 14,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "arquivo": "voz2_014.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "\"a cada respiração\" e \"onde uma luz verde\" e \"você está seguro\" tiveram sons robóticos estranhos."
+  },
+  {
+   "n": 15,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_015.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "\"de vagar\" fiou robotizado e \"entro do peito\" teve uma interrupção abrupta da voz, mas as ênfases estão certas."
+  },
+  {
+   "n": 16,
+   "voz": "Chandra MacFarland",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "arquivo": "voz2_016.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "o inicio foi robotizado e a voz não parecia muito natural."
+  },
+  {
+   "n": 17,
+   "voz": "Chandra MacFarland",
+   "genero": "feminina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_017.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "tem chiado e a voz no geral é robotizada, e também tem ar de mais na voz."
+  },
+  {
+   "n": 18,
+   "voz": "Chandra MacFarland",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_018.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "estava indo bem, mas a partir \"luz verde\" fiou robotizada e com chiado, \"suave\" teve um corte abrupto da frase."
+  },
+  {
+   "n": 19,
+   "voz": "Chandra MacFarland",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "arquivo": "voz2_019.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "teve chiado, mas fora isso ela tava indo bem, porém em \"leve\", \"suave\" e \"seguro\" ficou robotizado."
+  },
+  {
+   "n": 20,
+   "voz": "Chandra MacFarland",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_020.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "teve uma interrupção abrupta em \"peito\", em \"verde\" e \"suave\" a voz ficou robotizada, teve um pouco de chiado, mas o ponto positivo em \"um pouco mais\" a voz teve mais intensidade e pareceu mais emotiva."
+  },
+  {
+   "n": 21,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "arquivo": "voz2_021.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "a voz pareceu um pouco forçada, em \"fundo\" e \"leve\" ficou robotizado."
+  },
+  {
+   "n": 22,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_022.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "uma voz com muito ar passando entre as palavras com som de assopro entre as palavras, em \"leve\" ficou robotizado."
+  },
+  {
+   "n": 23,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_023.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "O inicio é bem sonoro e emotivo o que é bom, em \"um pouco mais\" soou bem natural."
+  },
+  {
+   "n": 24,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "arquivo": "voz2_024.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "a voz não soa muito natural, em \"luz verde\" e \"você está seguro aqui\" está robotizado."
+  },
+  {
+   "n": 25,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_025.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "em \"leve\" e \"aqui e agora!\" tá robotizado, em \"suave\" soou bem natural, mas de resto ela precisa de mais naturalidade."
+  },
+  {
+   "n": 26,
+   "voz": "Szofi Granger",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "arquivo": "voz2_026.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "a voz por si só não soa natural, em \"leve\", \"suave\" e \"agora\" a voz fica duplicada."
+  },
+  {
+   "n": 27,
+   "voz": "Szofi Granger",
+   "genero": "feminina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_027.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "voz muito robotizada, em \"a cada respiração\", \"leve\" e \"aqui e agora\" a voz fica duplicada."
+  },
+  {
+   "n": 28,
+   "voz": "Szofi Granger",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_028.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "a voz está muito robótica, em \"devagar\", \"leve\" e \"seguro\" está duplicado e robotizado, em \"respire\" teve um som de chiado de entre os dentes que não soou natural."
+  },
+  {
+   "n": 29,
+   "voz": "Szofi Granger",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "arquivo": "voz2_029.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "a voz está muito robótica, em \"fundo\", \"afunda\" e \"você está seguro aqui e agora\" está duplicado e robotizado, mas em \"para o centro\" soou natural."
+  },
+  {
+   "n": 30,
+   "voz": "Szofi Granger",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_030.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "a voz parece um pouco mais natural que suas outras versões, em \"afunda\" e \"você está seguro aqui e agora\" estava robotizado."
+  },
+  {
+   "n": 31,
+   "voz": "Camilla Holmström",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "arquivo": "voz2_031.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "a voz soa natural, mas em \"olhos\", \"um pouco mais\" e \"leve\" soou robotizado."
+  },
+  {
+   "n": 32,
+   "voz": "Camilla Holmström",
+   "genero": "feminina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_032.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "A partir de \"devagar\" e \"respire fundo\" fica robotizado até o fim da voz."
+  },
+  {
+   "n": 33,
+   "voz": "Camilla Holmström",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_033.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "de inicio soa natural, mas em \"olhos\", \"leve\", \"luz verde\" e \"seguro\" fica robotizado."
+  },
+  {
+   "n": 34,
+   "voz": "Camilla Holmström",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "arquivo": "voz2_034.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "muito robotizada, em \"suave\" tem um corte abrupto da fase."
+  },
+  {
+   "n": 35,
+   "voz": "Camilla Holmström",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_035.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "a voz em si não soa natural, em \"olhos\", \"fundo\" e \"leve\" ficou robotizado, mas em \"suave\" soou muito natural."
+  },
+  {
+   "n": 36,
+   "voz": "Lilya Stainthorpe",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "arquivo": "voz2_036.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "em \"devagar\", \"afunda\" e \"luz verde\" está robotizado, no geral a voz está no linear entre uma voz natural ou não."
+  },
+  {
+   "n": 37,
+   "voz": "Lilya Stainthorpe",
+   "genero": "feminina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_037.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "em \"centro do peito\" e \"seguro aqui e agora\" soaram robotizados, mas de resto é uma vez expressiva, mas não muito natural."
+  },
+  {
+   "n": 38,
+   "voz": "Lilya Stainthorpe",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_038.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "no geral está robotizado, mas em \"luz verde\" conseguiu piorar, porém fora isso ela é bem expressiva."
+  },
+  {
+   "n": 39,
+   "voz": "Lilya Stainthorpe",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "arquivo": "voz2_039.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "estava indo bem até chegar em \"a cada respiração\" a partir dai ela seguiu robotizada, em \"suave\" teve uma acentuação vocal não natural."
+  },
+  {
+   "n": 40,
+   "voz": "Lilya Stainthorpe",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_040.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "muito robotizada, mas em \"devagar\" e \"fundo\"  conseguiu piorar e em \"peito\" teve um corte abrupto da frase, sem falar que não foi dada a ênfase nas palavras certas."
+  },
+  {
+   "n": 41,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "arquivo": "voz2_041.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": "A voz está muito boa e bem natural, mas em \"afunda\" e \"seguro aqui e agora\" ficou com som duplicado e robotizado."
+  },
+  {
+   "n": 42,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_042.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "Em \"respiração\", \"leve\" e \"verde\" soa robotizado, mas fora isso até que está bom."
+  },
+  {
+   "n": 43,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_043.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "Em \"suave\" soou robotizado, mas de resto a entonação está boa e a ênfase de palavras também;"
+  },
+  {
+   "n": 44,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "arquivo": "voz2_044.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "Em \"a cada\" soa robotizado e no final da voz fica corrido porque a voz demora muito para fala \"suave\", mas fora isso a voz é boa."
+  },
+  {
+   "n": 45,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_045.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "Em \"um pouco\", \"leve\" e \"luz verde\" está robotizado, além disso a ênfase das pausas não soa natural."
+  },
+  {
+   "n": 46,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "arquivo": "voz2_046.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "Falta refinar melhor a voz, pois em vários momentos ela não soa natural."
+  },
+  {
+   "n": 47,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_047.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "não parece natural e tá muito robotizado."
+  },
+  {
+   "n": 48,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_048.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": ""
+  },
+  {
+   "n": 49,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "arquivo": "voz2_049.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "Ela consegue ser lenta de forma consistente, mas tá muito robotizada."
+  },
+  {
+   "n": 50,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_050.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "soa um pouco mais natural que as suas outras versões *045,047,048 e 049, mas ainda permanece robotizada."
+  },
+  {
+   "n": 51,
+   "voz": "Damien Black",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "arquivo": "voz2_051.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "Não soa natural, parece forçada."
+  },
+  {
+   "n": 52,
+   "voz": "Damien Black",
+   "genero": "masculina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_052.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "entonação não natural e a voz em si soa forçada."
+  },
+  {
+   "n": 53,
+   "voz": "Damien Black",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_053.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "Em comparação com suas outras versões \"#049,#050, #051 e #052\" soa mais natural, mas continua forçado."
+  },
+  {
+   "n": 54,
+   "voz": "Damien Black",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "arquivo": "voz2_054.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "Em comparação com suas outras versões \"#049,#050, #051, #052 e #053\" soa mais natural e menos forçado."
+  },
+  {
+   "n": 55,
+   "voz": "Damien Black",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_055.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "O som de ar na voz soa natural, mas a voz em si soa robotizada."
+  },
+  {
+   "n": 56,
+   "voz": "Viktor Menelaos",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "arquivo": "voz2_056.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": ""
+  },
+  {
+   "n": 57,
+   "voz": "Viktor Menelaos",
+   "genero": "masculina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_057.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": ""
+  },
+  {
+   "n": 58,
+   "voz": "Viktor Menelaos",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_058.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": ""
+  },
+  {
+   "n": 59,
+   "voz": "Viktor Menelaos",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "arquivo": "voz2_059.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": ""
+  },
+  {
+   "n": 60,
+   "voz": "Viktor Menelaos",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_060.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "interrupção abrupta em \"peito\""
+  },
+  {
+   "n": 61,
+   "voz": "Gilberto Mathias",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "arquivo": "voz2_061.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "Não soa natural e em alguns momentos até robotizada."
+  },
+  {
+   "n": 62,
+   "voz": "Gilberto Mathias",
+   "genero": "masculina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_062.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "Não soa natural e em alguns momentos até robotizada."
+  },
+  {
+   "n": 63,
+   "voz": "Gilberto Mathias",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_063.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "Não soa natural e em alguns momentos até robotizada."
+  },
+  {
+   "n": 64,
+   "voz": "Gilberto Mathias",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "arquivo": "voz2_064.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "Não soa natural e em alguns momentos até robotizada."
+  },
+  {
+   "n": 65,
+   "voz": "Gilberto Mathias",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_065.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "Não soa natural e em alguns momentos até robotizada."
+  },
+  {
+   "n": 66,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "arquivo": "voz2_066.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": "soa natural."
+  },
+  {
+   "n": 67,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_067.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "soa natural, mas é meio engasgada."
+  },
+  {
+   "n": 68,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_068.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "soa natural, mas é meio robotizada."
+  },
+  {
+   "n": 69,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "arquivo": "voz2_069.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": ""
+  },
+  {
+   "n": 70,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_070.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "soa natural e a ênfase das palavras é boa, mas é meio robotizada."
+  },
+  {
+   "n": 71,
+   "voz": "Dionisio Schuyler",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "arquivo": "voz2_071.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": "soa natural e é bem acertada."
+  },
+  {
+   "n": 72,
+   "voz": "Dionisio Schuyler",
+   "genero": "masculina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_072.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "soa natural, mas é meio robotizada."
+  },
+  {
+   "n": 73,
+   "voz": "Dionisio Schuyler",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_073.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "soa natural, mas é meio robotizada, ela não consegue fazer outras entonações de forma natural."
+  },
+  {
+   "n": 74,
+   "voz": "Dionisio Schuyler",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "arquivo": "voz2_074.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "soa natural, mas é meio robotizada."
+  },
+  {
+   "n": 75,
+   "voz": "Dionisio Schuyler",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_075.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "soa natural e acerta em vários momentos, mas é meio robotizada."
+  },
+  {
+   "n": 76,
+   "voz": "Marcos Rudaski",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "arquivo": "voz2_076.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "soa natural, mas é meio robotizada."
+  },
+  {
+   "n": 77,
+   "voz": "Marcos Rudaski",
+   "genero": "masculina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_077.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "soa natural, mas é meio robotizada e tem momentos nos quais fica muito acentuado o tom robotizado."
+  },
+  {
+   "n": 78,
+   "voz": "Marcos Rudaski",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_078.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "soa natural e expressiva, mas é meio robotizada, em \"suave\" tem um corte abrupto da fala \"aqui e agora\" está muito robotizado."
+  },
+  {
+   "n": 79,
+   "voz": "Marcos Rudaski",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "arquivo": "voz2_079.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "soa natural, mas é muito robotizada."
+  },
+  {
+   "n": 80,
+   "voz": "Marcos Rudaski",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_080.wav",
+   "marca": "mais ou menos",
+   "nota": 0.4,
+   "comentario": "soa natural, mas é meio robotizada."
+  },
+  {
+   "n": 81,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "arquivo": "voz2_081.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": ""
+  },
+  {
+   "n": 82,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_082.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": ""
+  },
+  {
+   "n": 83,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_083.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": ""
+  },
+  {
+   "n": 84,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "arquivo": "voz2_084.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "soa natural, mas é meio robotizada."
+  },
+  {
+   "n": 85,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_085.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "O inicio está meio atropelado no ritmo da fala."
+  },
+  {
+   "n": 86,
+   "voz": "Craig Gutsy",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "arquivo": "voz2_086.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "essa voz não soa natural e parece muito robotizada."
+  },
+  {
+   "n": 87,
+   "voz": "Craig Gutsy",
+   "genero": "masculina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_087.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "essa voz não soa natural e parece muito robotizada."
+  },
+  {
+   "n": 88,
+   "voz": "Craig Gutsy",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_088.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "essa voz não soa natural e parece muito robotizada, mas é a melhor entre suas versões da \"#086 e #087\"."
+  },
+  {
+   "n": 89,
+   "voz": "Craig Gutsy",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "arquivo": "voz2_089.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "essa voz não soa natural e parece muito robotizada."
+  },
+  {
+   "n": 90,
+   "voz": "Craig Gutsy",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_090.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "essa voz não soa natural e parece muito robotizada."
+  },
+  {
+   "n": 91,
+   "voz": "Torcull Diarmuid",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "arquivo": "voz2_091.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "essa voz não soa natural e parece muito robotizada."
+  },
+  {
+   "n": 92,
+   "voz": "Torcull Diarmuid",
+   "genero": "masculina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_092.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "essa voz não soa natural e parece muito robotizada."
+  },
+  {
+   "n": 93,
+   "voz": "Torcull Diarmuid",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_093.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "essa voz não soa natural e parece muito robotizada."
+  },
+  {
+   "n": 94,
+   "voz": "Torcull Diarmuid",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "arquivo": "voz2_094.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "essa voz não soa natural e parece muito robotizada."
+  },
+  {
+   "n": 95,
+   "voz": "Torcull Diarmuid",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_095.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": "essa voz não soa natural e parece muito robotizada."
+  },
+  {
+   "n": 96,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "arquivo": "voz2_096.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": "soa bem natural, mas é meio robotizada e tem muito ar passando na fala."
+  },
+  {
+   "n": 97,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_097.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "soa bem natural, mas é meio robotizada e tem muito ar passando na fala."
+  },
+  {
+   "n": 98,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_098.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": "soa bem natural, mas é meio robotizada e tem muito ar passando na fala."
+  },
+  {
+   "n": 99,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "arquivo": "voz2_099.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "No início a voz tá duplicada e soa bem natural, mas é meio robotizada e tem muito ar passando na fala."
+  },
+  {
+   "n": 100,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "arquivo": "voz2_100.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": "essa voz soa natural e parece um pouco robotizada."
+  }
+ ]
+}
+----- FIM DOS DADOS -----

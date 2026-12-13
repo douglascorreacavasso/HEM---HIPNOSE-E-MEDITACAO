@@ -1,0 +1,57 @@
+﻿HIPNO-LAB · avaliação das vozes · rodada 3
+Avaliador: Beta Teste Ção
+Data: 27/11/2026, 17:06:27
+Avaliados: 3 de 24
+
+#001 Tammy Grit (expressiva): melhor
+#002 Tammy Grit (expressiva pausada): boa — gostei, mas um pouco rápida
+#003 Tammy Grit (natural pausada): ruim
+
+Comentário geral: teste automático do pacote
+
+(fim da avaliação HIPNO-LAB rodada 3)
+
+----- DADOS PARA O PROGRAMA DO DOUGLAS (nao apague) -----
+{
+ "formato": "HIPNOLAB_AVALIACAO_V1",
+ "programa": "HIPNO-LAB",
+ "rodada": 3,
+ "avaliador": "Beta Teste Ção",
+ "quando": "2026-11-27T20:06:27.895Z",
+ "navegador": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36",
+ "geral": "teste automático do pacote",
+ "total": 24,
+ "itens": [
+  {
+   "n": 1,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz3_001.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": ""
+  },
+  {
+   "n": 2,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "expressiva pausada",
+   "arquivo": "voz3_002.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "gostei, mas um pouco rápida"
+  },
+  {
+   "n": 3,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "natural pausada",
+   "arquivo": "voz3_003.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": ""
+  }
+ ]
+}
+----- FIM DOS DADOS -----

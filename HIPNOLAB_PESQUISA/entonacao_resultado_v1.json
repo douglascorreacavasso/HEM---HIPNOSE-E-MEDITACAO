@@ -1,0 +1,128 @@
+{
+ "frases": 1874,
+ "audios": 242,
+ "padroes": [
+  {
+   "n": 0,
+   "frases": 224,
+   "descricao": "começa alto, termina subindo (jeito de pergunta), melodia média",
+   "nota_doug": 0.744,
+   "avaliadas": 155,
+   "marcas": {
+    "rodada2_melhor": 36,
+    "rodada2_boa": 33,
+    "rodada2_ruim": 22,
+    "erra_ponto": 19,
+    "das_melhores": 9,
+    "pouco_robotica": 8
+   }
+  },
+  {
+   "n": 1,
+   "frases": 266,
+   "descricao": "começa alto, afunda no meio, termina reto, melodia contida",
+   "nota_doug": 0.704,
+   "avaliadas": 204,
+   "marcas": {
+    "rodada2_melhor": 70,
+    "rodada2_boa": 57,
+    "rodada2_ruim": 42,
+    "erra_ponto": 13,
+    "das_melhores": 6,
+    "robotica": 5
+   }
+  },
+  {
+   "n": 2,
+   "frases": 275,
+   "descricao": "começa alto, termina reto, melodia média",
+   "nota_doug": 0.789,
+   "avaliadas": 192,
+   "marcas": {
+    "erra_ponto": 42,
+    "rodada2_melhor": 38,
+    "rodada2_boa": 34,
+    "das_melhores": 23,
+    "rodada2_ruim": 14,
+    "pouco_robotica": 12
+   }
+  },
+  {
+   "n": 3,
+   "frases": 224,
+   "descricao": "começa alto, termina caindo (jeito de fim/calma), melodia ampla",
+   "nota_doug": 0.835,
+   "avaliadas": 160,
+   "marcas": {
+    "rodada2_melhor": 41,
+    "erra_ponto": 33,
+    "rodada2_boa": 33,
+    "pouco_robotica": 14,
+    "entonacao_boa": 13,
+    "das_melhores": 12
+   }
+  },
+  {
+   "n": 4,
+   "frases": 179,
+   "descricao": "começa no meio, termina caindo (jeito de fim/calma), melodia média",
+   "nota_doug": 0.763,
+   "avaliadas": 134,
+   "marcas": {
+    "rodada2_boa": 42,
+    "rodada2_melhor": 31,
+    "erra_ponto": 25,
+    "rodada2_ruim": 11,
+    "entonacao_boa": 8,
+    "acerta": 6
+   }
+  },
+  {
+   "n": 5,
+   "frases": 297,
+   "descricao": "começa no meio, termina reto, melodia contida",
+   "nota_doug": 0.709,
+   "avaliadas": 213,
+   "marcas": {
+    "rodada2_melhor": 60,
+    "rodada2_boa": 51,
+    "rodada2_ruim": 39,
+    "erra_ponto": 29,
+    "entonacao_boa": 10,
+    "das_melhores": 10
+   }
+  },
+  {
+   "n": 6,
+   "frases": 258,
+   "descricao": "começa no meio, termina caindo (jeito de fim/calma), melodia ampla",
+   "nota_doug": 0.807,
+   "avaliadas": 187,
+   "marcas": {
+    "rodada2_boa": 44,
+    "erra_ponto": 42,
+    "rodada2_melhor": 42,
+    "erra_ponto_2x": 12,
+    "das_melhores": 12,
+    "entonacao_boa": 11
+   }
+  },
+  {
+   "n": 7,
+   "frases": 151,
+   "descricao": "começa baixo, termina subindo (jeito de pergunta), melodia média",
+   "nota_doug": 0.605,
+   "avaliadas": 119,
+   "marcas": {
+    "rodada2_ruim": 36,
+    "rodada2_melhor": 35,
+    "rodada2_boa": 32,
+    "erra_ponto": 4,
+    "robotica": 3,
+    "das_melhores": 3
+   }
+  }
+ ],
+ "reconhecimento_so_do_grafo": 0.994,
+ "voz_do_doug": false
+}

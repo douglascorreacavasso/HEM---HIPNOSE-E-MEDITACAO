@@ -1,0 +1,2453 @@
+{
+ "fonte": "feedback do doug no site vozes_100 (15/11/2026 20:30)",
+ "frase": "Feche os olhos devagar, e respire fundo. Sinta o seu corpo ficando leve, cada vez mais leve. Uma luz dourada desce sobre você, e tudo o que pesa vai embora. Você está seguro, aqui, agora.",
+ "escala": "melhor 1,0 · boa 0,75 · ruim 0,0 · sem marca = não avaliado; nota_ajustada soma o efeito das marcas do comentário",
+ "achado_ponto": "O texto não tem a palavra 'ponto'. Em 23 áudios o XTTS leu o PONTO FINAL das frases em voz alta ('ponto', 'ponto-i', 'ponto-com'). É o jeito de gerar, não a voz: o HIPNO·LAB já tira a pontuação final e fala frase por frase (xtts_worker.py).",
+ "marcas": {
+  "erra_ponto": 23,
+  "das_melhores": 9,
+  "entonacao_boa": 7,
+  "pouco_robotica": 6,
+  "erra_ponto_2x": 4,
+  "robotica": 4,
+  "acerta": 3,
+  "enfase_certa": 2,
+  "natural": 2,
+  "calma": 2,
+  "melhor_lenta": 2,
+  "quase_melhor": 2,
+  "vocal": 1,
+  "brava": 1,
+  "zumbido": 1,
+  "mediana": 1,
+  "encorpada": 1,
+  "enfase_errada": 1,
+  "bebada": 1,
+  "chiado": 1,
+  "psicologa": 1,
+  "nao_natural": 1,
+  "vocal_estranho": 1,
+  "relaxada": 1,
+  "partes_roboticas": 1,
+  "fim_de_pergunta": 1,
+  "duplicada": 1,
+  "sem_ponto": 1,
+  "muito_boa": 1,
+  "seria": 1,
+  "silencio_grande": 1,
+  "respiracao": 1,
+  "corte_abrupto": 1,
+  "enfase_diferente": 1,
+  "sem_ar": 1,
+  "muito_robotica": 1,
+  "firme": 1,
+  "fanho": 1,
+  "alegre": 1,
+  "preocupada_no_fim": 1,
+  "serena": 1
+ },
+ "por_voz": [
+  {
+   "nome": "Nova Hogarth",
+   "media": 0.926,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Henriette Usha",
+   "media": 0.88,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Asya Anara",
+   "media": 0.854,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Chandra MacFarland",
+   "media": 0.8,
+   "avaliados": 4,
+   "de": 5
+  },
+  {
+   "nome": "Tammy Grit",
+   "media": 0.688,
+   "avaliados": 4,
+   "de": 5
+  },
+  {
+   "nome": "Maja Ruoho",
+   "media": 0.656,
+   "avaliados": 4,
+   "de": 5
+  },
+  {
+   "nome": "Annmarie Nele",
+   "media": 0.63,
+   "avaliados": 4,
+   "de": 5
+  },
+  {
+   "nome": "Tammie Ema",
+   "media": 0.62,
+   "avaliados": 4,
+   "de": 5
+  },
+  {
+   "nome": "Alison Dietlinde",
+   "media": 0.5,
+   "avaliados": 3,
+   "de": 5
+  },
+  {
+   "nome": "Daisy Studious",
+   "media": 0.472,
+   "avaliados": 3,
+   "de": 5
+  },
+  {
+   "nome": "Tanja Adelina",
+   "media": 0.438,
+   "avaliados": 3,
+   "de": 5
+  },
+  {
+   "nome": "Lidiya Szekeres",
+   "media": 0.388,
+   "avaliados": 2,
+   "de": 5
+  },
+  {
+   "nome": "Ana Florence",
+   "media": 0.35,
+   "avaliados": 2,
+   "de": 5
+  },
+  {
+   "nome": "Gitta Nikolina",
+   "media": 0.326,
+   "avaliados": 2,
+   "de": 5
+  },
+  {
+   "nome": "Claribel Dervla",
+   "media": 0.31,
+   "avaliados": 2,
+   "de": 5
+  },
+  {
+   "nome": "Uta Obando",
+   "media": 0.288,
+   "avaliados": 2,
+   "de": 5
+  },
+  {
+   "nome": "Sofia Hellen",
+   "media": 0.158,
+   "avaliados": 1,
+   "de": 5
+  },
+  {
+   "nome": "Vjollca Johnnie",
+   "media": 0.158,
+   "avaliados": 1,
+   "de": 5
+  },
+  {
+   "nome": "Gracie Wise",
+   "media": 0.154,
+   "avaliados": 1,
+   "de": 5
+  },
+  {
+   "nome": "Brenda Stern",
+   "media": 0.126,
+   "avaliados": 2,
+   "de": 5
+  }
+ ],
+ "por_ajuste": [
+  {
+   "nome": "natural",
+   "media": 0.708,
+   "avaliados": 17,
+   "de": 20
+  },
+  {
+   "nome": "natural_expressiva",
+   "media": 0.613,
+   "avaliados": 15,
+   "de": 20
+  },
+  {
+   "nome": "lenta",
+   "media": 0.385,
+   "avaliados": 10,
+   "de": 20
+  },
+  {
+   "nome": "calma",
+   "media": 0.381,
+   "avaliados": 9,
+   "de": 20
+  },
+  {
+   "nome": "bem_lenta_como_hipnolab",
+   "media": 0.344,
+   "avaliados": 8,
+   "de": 20
+  }
+ ],
+ "itens": [
+  {
+   "n": 1,
+   "voz": "Ana Florence",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_001.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.75,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 135.6,
+    "f0_variacao_semitons": 8.8,
+    "centroide_hz": 571,
+    "graves_sobre_agudos_db": 15.1,
+    "faixa_dinamica_db": 19.4,
+    "proporcao_silencio": 0.34
+   }
+  },
+  {
+   "n": 2,
+   "voz": "Ana Florence",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_002.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 136.8,
+    "f0_variacao_semitons": 9.0,
+    "centroide_hz": 522,
+    "graves_sobre_agudos_db": 15.5,
+    "faixa_dinamica_db": 17.8,
+    "proporcao_silencio": 0.36
+   }
+  },
+  {
+   "n": 3,
+   "voz": "Ana Florence",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_003.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 132.2,
+    "f0_variacao_semitons": 8.6,
+    "centroide_hz": 492,
+    "graves_sobre_agudos_db": 15.8,
+    "faixa_dinamica_db": 18.6,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 4,
+   "voz": "Ana Florence",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_004.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 128.0,
+    "f0_variacao_semitons": 8.7,
+    "centroide_hz": 533,
+    "graves_sobre_agudos_db": 15.1,
+    "faixa_dinamica_db": 17.7,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 5,
+   "voz": "Ana Florence",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_005.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 134.5,
+    "f0_variacao_semitons": 9.8,
+    "centroide_hz": 585,
+    "graves_sobre_agudos_db": 14.2,
+    "faixa_dinamica_db": 18.0,
+    "proporcao_silencio": 0.33
+   }
+  },
+  {
+   "n": 6,
+   "voz": "Claribel Dervla",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_006.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 0.92,
+   "marcas": [
+    "vocal",
+    "brava"
+   ],
+   "comentario_doug": "é bem vocal, em alguns momentos meio brava ou afrontando",
+   "medidas": {
+    "f0_mediana_hz": 135.6,
+    "f0_variacao_semitons": 8.8,
+    "centroide_hz": 442,
+    "graves_sobre_agudos_db": 15.0,
+    "faixa_dinamica_db": 16.6,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 7,
+   "voz": "Claribel Dervla",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_007.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.63,
+   "marcas": [
+    "zumbido"
+   ],
+   "comentario_doug": "no início tem um leve zumbido que estraga a imersão",
+   "medidas": {
+    "f0_mediana_hz": 135.6,
+    "f0_variacao_semitons": 8.0,
+    "centroide_hz": 450,
+    "graves_sobre_agudos_db": 14.5,
+    "faixa_dinamica_db": 19.6,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 8,
+   "voz": "Claribel Dervla",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_008.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 135.6,
+    "f0_variacao_semitons": 9.7,
+    "centroide_hz": 391,
+    "graves_sobre_agudos_db": 18.0,
+    "faixa_dinamica_db": 17.9,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 9,
+   "voz": "Claribel Dervla",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_009.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 125.0,
+    "f0_variacao_semitons": 6.4,
+    "centroide_hz": 404,
+    "graves_sobre_agudos_db": 16.5,
+    "faixa_dinamica_db": 18.6,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 10,
+   "voz": "Claribel Dervla",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_010.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 122.6,
+    "f0_variacao_semitons": 6.4,
+    "centroide_hz": 447,
+    "graves_sobre_agudos_db": 15.1,
+    "faixa_dinamica_db": 18.6,
+    "proporcao_silencio": 0.32
+   }
+  },
+  {
+   "n": 11,
+   "voz": "Daisy Studious",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_011.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.64,
+   "marcas": [
+    "mediana",
+    "pouco_robotica"
+   ],
+   "comentario_doug": "muito mediana, ela se salva, mas é um pouco robótica",
+   "medidas": {
+    "f0_mediana_hz": 210.5,
+    "f0_variacao_semitons": 5.3,
+    "centroide_hz": 557,
+    "graves_sobre_agudos_db": 12.8,
+    "faixa_dinamica_db": 20.4,
+    "proporcao_silencio": 0.33
+   }
+  },
+  {
+   "n": 12,
+   "voz": "Daisy Studious",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_012.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "entonacao_boa"
+   ],
+   "comentario_doug": "acertou bastante na entonação das palavras",
+   "medidas": {
+    "f0_mediana_hz": 213.3,
+    "f0_variacao_semitons": 5.2,
+    "centroide_hz": 482,
+    "graves_sobre_agudos_db": 16.3,
+    "faixa_dinamica_db": 19.0,
+    "proporcao_silencio": 0.34
+   }
+  },
+  {
+   "n": 13,
+   "voz": "Daisy Studious",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_013.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 216.2,
+    "f0_variacao_semitons": 5.5,
+    "centroide_hz": 514,
+    "graves_sobre_agudos_db": 14.5,
+    "faixa_dinamica_db": 19.9,
+    "proporcao_silencio": 0.32
+   }
+  },
+  {
+   "n": 14,
+   "voz": "Daisy Studious",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_014.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.72,
+   "marcas": [
+    "acerta",
+    "pouco_robotica"
+   ],
+   "comentario_doug": "acertou muito, porém ficou um pouco robótica",
+   "medidas": {
+    "f0_mediana_hz": 216.2,
+    "f0_variacao_semitons": 5.3,
+    "centroide_hz": 483,
+    "graves_sobre_agudos_db": 15.8,
+    "faixa_dinamica_db": 20.7,
+    "proporcao_silencio": 0.33
+   }
+  },
+  {
+   "n": 15,
+   "voz": "Daisy Studious",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_015.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 222.2,
+    "f0_variacao_semitons": 5.7,
+    "centroide_hz": 489,
+    "graves_sobre_agudos_db": 15.8,
+    "faixa_dinamica_db": 21.1,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 16,
+   "voz": "Gracie Wise",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_016.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.77,
+   "marcas": [
+    "encorpada"
+   ],
+   "comentario_doug": "é bem encorpada",
+   "medidas": {
+    "f0_mediana_hz": 195.1,
+    "f0_variacao_semitons": 10.9,
+    "centroide_hz": 586,
+    "graves_sobre_agudos_db": 12.8,
+    "faixa_dinamica_db": 20.1,
+    "proporcao_silencio": 0.33
+   }
+  },
+  {
+   "n": 17,
+   "voz": "Gracie Wise",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_017.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 197.5,
+    "f0_variacao_semitons": 8.1,
+    "centroide_hz": 578,
+    "graves_sobre_agudos_db": 13.1,
+    "faixa_dinamica_db": 20.4,
+    "proporcao_silencio": 0.33
+   }
+  },
+  {
+   "n": 18,
+   "voz": "Gracie Wise",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_018.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 183.9,
+    "f0_variacao_semitons": 10.5,
+    "centroide_hz": 542,
+    "graves_sobre_agudos_db": 14.9,
+    "faixa_dinamica_db": 20.3,
+    "proporcao_silencio": 0.33
+   }
+  },
+  {
+   "n": 19,
+   "voz": "Gracie Wise",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_019.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 179.8,
+    "f0_variacao_semitons": 9.7,
+    "centroide_hz": 541,
+    "graves_sobre_agudos_db": 13.9,
+    "faixa_dinamica_db": 20.7,
+    "proporcao_silencio": 0.32
+   }
+  },
+  {
+   "n": 20,
+   "voz": "Gracie Wise",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_020.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 192.8,
+    "f0_variacao_semitons": 9.0,
+    "centroide_hz": 581,
+    "graves_sobre_agudos_db": 12.9,
+    "faixa_dinamica_db": 21.0,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 21,
+   "voz": "Tammie Ema",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_021.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.75,
+   "marcas": [
+    "erra_ponto",
+    "enfase_errada"
+   ],
+   "comentario_doug": "dá ênfase de forma errada no \"ponto\"",
+   "medidas": {
+    "f0_mediana_hz": 179.8,
+    "f0_variacao_semitons": 8.0,
+    "centroide_hz": 592,
+    "graves_sobre_agudos_db": 11.5,
+    "faixa_dinamica_db": 18.9,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 22,
+   "voz": "Tammie Ema",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_022.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 183.9,
+    "f0_variacao_semitons": 7.4,
+    "centroide_hz": 542,
+    "graves_sobre_agudos_db": 13.1,
+    "faixa_dinamica_db": 19.6,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 23,
+   "voz": "Tammie Ema",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_023.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "acerta",
+    "enfase_certa",
+    "erra_ponto"
+   ],
+   "comentario_doug": "acerta muito e dá ênfase de forma certa, porém erra ao falar \"ponto\", ela diz \"ponto-i\"",
+   "medidas": {
+    "f0_mediana_hz": 175.8,
+    "f0_variacao_semitons": 8.4,
+    "centroide_hz": 615,
+    "graves_sobre_agudos_db": 11.3,
+    "faixa_dinamica_db": 18.1,
+    "proporcao_silencio": 0.27
+   }
+  },
+  {
+   "n": 24,
+   "voz": "Tammie Ema",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_024.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.75,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 177.8,
+    "f0_variacao_semitons": 7.3,
+    "centroide_hz": 558,
+    "graves_sobre_agudos_db": 12.2,
+    "faixa_dinamica_db": 20.3,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 25,
+   "voz": "Tammie Ema",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_025.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.6,
+   "marcas": [
+    "bebada"
+   ],
+   "comentario_doug": "tem uma entonação de uma pessoa bêbada",
+   "medidas": {
+    "f0_mediana_hz": 168.4,
+    "f0_variacao_semitons": 7.2,
+    "centroide_hz": 604,
+    "graves_sobre_agudos_db": 11.8,
+    "faixa_dinamica_db": 17.4,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 26,
+   "voz": "Alison Dietlinde",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_026.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 197.5,
+    "f0_variacao_semitons": 8.5,
+    "centroide_hz": 447,
+    "graves_sobre_agudos_db": 17.6,
+    "faixa_dinamica_db": 21.6,
+    "proporcao_silencio": 0.34
+   }
+  },
+  {
+   "n": 27,
+   "voz": "Alison Dietlinde",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_027.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.75,
+   "marcas": [
+    "erra_ponto"
+   ],
+   "comentario_doug": "é boa, mas ela diz \"ponto-o\" e \"ponto-que pesa\"",
+   "medidas": {
+    "f0_mediana_hz": 200.0,
+    "f0_variacao_semitons": 8.8,
+    "centroide_hz": 466,
+    "graves_sobre_agudos_db": 16.5,
+    "faixa_dinamica_db": 21.9,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 28,
+   "voz": "Alison Dietlinde",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_028.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "erra_ponto"
+   ],
+   "comentario_doug": "adiciona vogais e letras na palavra \"ponto\"",
+   "medidas": {
+    "f0_mediana_hz": 195.1,
+    "f0_variacao_semitons": 7.3,
+    "centroide_hz": 464,
+    "graves_sobre_agudos_db": 16.4,
+    "faixa_dinamica_db": 20.5,
+    "proporcao_silencio": 0.26
+   }
+  },
+  {
+   "n": 29,
+   "voz": "Alison Dietlinde",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_029.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.75,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 200.0,
+    "f0_variacao_semitons": 8.1,
+    "centroide_hz": 434,
+    "graves_sobre_agudos_db": 17.7,
+    "faixa_dinamica_db": 21.2,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 30,
+   "voz": "Alison Dietlinde",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_030.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 195.1,
+    "f0_variacao_semitons": 7.9,
+    "centroide_hz": 475,
+    "graves_sobre_agudos_db": 15.7,
+    "faixa_dinamica_db": 21.3,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 31,
+   "voz": "Annmarie Nele",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_031.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.75,
+   "marcas": [
+    "erra_ponto",
+    "erra_ponto_2x"
+   ],
+   "comentario_doug": "é boa, mas ela fala \"ponto-o\" duas vezes",
+   "medidas": {
+    "f0_mediana_hz": 179.8,
+    "f0_variacao_semitons": 4.8,
+    "centroide_hz": 397,
+    "graves_sobre_agudos_db": 19.6,
+    "faixa_dinamica_db": 16.7,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 32,
+   "voz": "Annmarie Nele",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_032.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "entonacao_boa",
+    "erra_ponto"
+   ],
+   "comentario_doug": "tem uma entonação boa, mas ela fala \"ponto-com\"",
+   "medidas": {
+    "f0_mediana_hz": 179.8,
+    "f0_variacao_semitons": 6.9,
+    "centroide_hz": 409,
+    "graves_sobre_agudos_db": 19.1,
+    "faixa_dinamica_db": 18.3,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 33,
+   "voz": "Annmarie Nele",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_033.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.75,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 179.8,
+    "f0_variacao_semitons": 5.9,
+    "centroide_hz": 408,
+    "graves_sobre_agudos_db": 19.1,
+    "faixa_dinamica_db": 17.6,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 34,
+   "voz": "Annmarie Nele",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_034.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 179.8,
+    "f0_variacao_semitons": 6.5,
+    "centroide_hz": 392,
+    "graves_sobre_agudos_db": 20.0,
+    "faixa_dinamica_db": 17.0,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 35,
+   "voz": "Annmarie Nele",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_035.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.65,
+   "marcas": [
+    "chiado",
+    "erra_ponto"
+   ],
+   "comentario_doug": "tem um chiado estranho no meio e \"ponto-com\"",
+   "medidas": {
+    "f0_mediana_hz": 181.8,
+    "f0_variacao_semitons": 5.6,
+    "centroide_hz": 408,
+    "graves_sobre_agudos_db": 18.8,
+    "faixa_dinamica_db": 16.6,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 36,
+   "voz": "Asya Anara",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_036.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "psicologa"
+   ],
+   "comentario_doug": "soa como uma psicóloga",
+   "medidas": {
+    "f0_mediana_hz": 155.3,
+    "f0_variacao_semitons": 9.8,
+    "centroide_hz": 533,
+    "graves_sobre_agudos_db": 16.0,
+    "faixa_dinamica_db": 17.8,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 37,
+   "voz": "Asya Anara",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_037.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.75,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 168.4,
+    "f0_variacao_semitons": 9.4,
+    "centroide_hz": 483,
+    "graves_sobre_agudos_db": 16.4,
+    "faixa_dinamica_db": 18.5,
+    "proporcao_silencio": 0.32
+   }
+  },
+  {
+   "n": 38,
+   "voz": "Asya Anara",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_038.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.52,
+   "marcas": [
+    "nao_natural",
+    "vocal_estranho"
+   ],
+   "comentario_doug": "não parece natural, tem um vocal estranho",
+   "medidas": {
+    "f0_mediana_hz": 172.0,
+    "f0_variacao_semitons": 6.9,
+    "centroide_hz": 500,
+    "graves_sobre_agudos_db": 16.0,
+    "faixa_dinamica_db": 18.6,
+    "proporcao_silencio": 0.26
+   }
+  },
+  {
+   "n": 39,
+   "voz": "Asya Anara",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_039.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "acerta",
+    "natural",
+    "erra_ponto"
+   ],
+   "comentario_doug": "acerta quase tudo, é bem natural, mas não sabe falar \"ponto\"",
+   "medidas": {
+    "f0_mediana_hz": 161.6,
+    "f0_variacao_semitons": 7.2,
+    "centroide_hz": 508,
+    "graves_sobre_agudos_db": 15.8,
+    "faixa_dinamica_db": 18.7,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 40,
+   "voz": "Asya Anara",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_040.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "calma",
+    "relaxada"
+   ],
+   "comentario_doug": "parece uma pessoa super calma e relaxada",
+   "medidas": {
+    "f0_mediana_hz": 166.7,
+    "f0_variacao_semitons": 9.1,
+    "centroide_hz": 547,
+    "graves_sobre_agudos_db": 15.4,
+    "faixa_dinamica_db": 18.7,
+    "proporcao_silencio": 0.27
+   }
+  },
+  {
+   "n": 41,
+   "voz": "Brenda Stern",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_041.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 200.0,
+    "f0_variacao_semitons": 7.5,
+    "centroide_hz": 595,
+    "graves_sobre_agudos_db": 12.1,
+    "faixa_dinamica_db": 20.7,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 42,
+   "voz": "Brenda Stern",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_042.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "nota_ajustada": 0.0,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 195.1,
+    "f0_variacao_semitons": 7.5,
+    "centroide_hz": 659,
+    "graves_sobre_agudos_db": 10.9,
+    "faixa_dinamica_db": 21.1,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 43,
+   "voz": "Brenda Stern",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_043.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 191.6,
+    "f0_variacao_semitons": 7.6,
+    "centroide_hz": 606,
+    "graves_sobre_agudos_db": 11.7,
+    "faixa_dinamica_db": 19.3,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 44,
+   "voz": "Brenda Stern",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_044.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.63,
+   "marcas": [
+    "robotica"
+   ],
+   "comentario_doug": "é meio robótica",
+   "medidas": {
+    "f0_mediana_hz": 195.1,
+    "f0_variacao_semitons": 6.2,
+    "centroide_hz": 615,
+    "graves_sobre_agudos_db": 11.8,
+    "faixa_dinamica_db": 20.1,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 45,
+   "voz": "Brenda Stern",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_045.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 192.8,
+    "f0_variacao_semitons": 7.4,
+    "centroide_hz": 686,
+    "graves_sobre_agudos_db": 10.1,
+    "faixa_dinamica_db": 19.2,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 46,
+   "voz": "Gitta Nikolina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_046.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "das_melhores"
+   ],
+   "comentario_doug": "é uma das melhores vozes",
+   "medidas": {
+    "f0_mediana_hz": 168.4,
+    "f0_variacao_semitons": 6.9,
+    "centroide_hz": 684,
+    "graves_sobre_agudos_db": 11.2,
+    "faixa_dinamica_db": 18.1,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 47,
+   "voz": "Gitta Nikolina",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_047.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 173.9,
+    "f0_variacao_semitons": 7.4,
+    "centroide_hz": 573,
+    "graves_sobre_agudos_db": 12.5,
+    "faixa_dinamica_db": 20.0,
+    "proporcao_silencio": 0.34
+   }
+  },
+  {
+   "n": 48,
+   "voz": "Gitta Nikolina",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_048.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 175.8,
+    "f0_variacao_semitons": 6.5,
+    "centroide_hz": 543,
+    "graves_sobre_agudos_db": 13.6,
+    "faixa_dinamica_db": 20.0,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 49,
+   "voz": "Gitta Nikolina",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_049.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 179.8,
+    "f0_variacao_semitons": 7.0,
+    "centroide_hz": 517,
+    "graves_sobre_agudos_db": 13.9,
+    "faixa_dinamica_db": 19.4,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 50,
+   "voz": "Gitta Nikolina",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_050.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.63,
+   "marcas": [
+    "erra_ponto",
+    "robotica"
+   ],
+   "comentario_doug": "fala \"ponto\" errado e é meio robótica",
+   "medidas": {
+    "f0_mediana_hz": 177.8,
+    "f0_variacao_semitons": 7.3,
+    "centroide_hz": 559,
+    "graves_sobre_agudos_db": 13.2,
+    "faixa_dinamica_db": 18.8,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 51,
+   "voz": "Henriette Usha",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_051.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.67,
+   "marcas": [
+    "partes_roboticas"
+   ],
+   "comentario_doug": "acerta em umas partes, porém fica meio robótica em outras",
+   "medidas": {
+    "f0_mediana_hz": 164.9,
+    "f0_variacao_semitons": 8.6,
+    "centroide_hz": 524,
+    "graves_sobre_agudos_db": 15.7,
+    "faixa_dinamica_db": 17.1,
+    "proporcao_silencio": 0.26
+   }
+  },
+  {
+   "n": 52,
+   "voz": "Henriette Usha",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_052.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 0.97,
+   "marcas": [
+    "erra_ponto",
+    "fim_de_pergunta"
+   ],
+   "comentario_doug": "erra a palavra \"ponto\", mas é boa e no final da frase fica com cara de pergunta",
+   "medidas": {
+    "f0_mediana_hz": 162.4,
+    "f0_variacao_semitons": 9.8,
+    "centroide_hz": 521,
+    "graves_sobre_agudos_db": 16.1,
+    "faixa_dinamica_db": 16.0,
+    "proporcao_silencio": 0.26
+   }
+  },
+  {
+   "n": 53,
+   "voz": "Henriette Usha",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_053.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "erra_ponto",
+    "entonacao_boa"
+   ],
+   "comentario_doug": "erra a palavra \"ponto\", mas com boa entonação",
+   "medidas": {
+    "f0_mediana_hz": 166.7,
+    "f0_variacao_semitons": 8.2,
+    "centroide_hz": 513,
+    "graves_sobre_agudos_db": 16.4,
+    "faixa_dinamica_db": 16.3,
+    "proporcao_silencio": 0.27
+   }
+  },
+  {
+   "n": 54,
+   "voz": "Henriette Usha",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_054.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 0.76,
+   "marcas": [
+    "duplicada",
+    "robotica"
+   ],
+   "comentario_doug": "no meio fica duplicada e meio robótica",
+   "medidas": {
+    "f0_mediana_hz": 155.3,
+    "f0_variacao_semitons": 8.8,
+    "centroide_hz": 549,
+    "graves_sobre_agudos_db": 15.4,
+    "faixa_dinamica_db": 16.5,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 55,
+   "voz": "Henriette Usha",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_055.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "erra_ponto",
+    "melhor_lenta"
+   ],
+   "comentario_doug": "erra a palavra \"ponto\", mas é uma das melhores vozes lentas",
+   "medidas": {
+    "f0_mediana_hz": 163.3,
+    "f0_variacao_semitons": 9.3,
+    "centroide_hz": 559,
+    "graves_sobre_agudos_db": 15.1,
+    "faixa_dinamica_db": 16.7,
+    "proporcao_silencio": 0.25
+   }
+  },
+  {
+   "n": 56,
+   "voz": "Sofia Hellen",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_056.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.79,
+   "marcas": [
+    "entonacao_boa",
+    "erra_ponto"
+   ],
+   "comentario_doug": "tem boa entonação, mas erra no \"ponto\"",
+   "medidas": {
+    "f0_mediana_hz": 166.7,
+    "f0_variacao_semitons": 9.5,
+    "centroide_hz": 500,
+    "graves_sobre_agudos_db": 15.1,
+    "faixa_dinamica_db": 19.8,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 57,
+   "voz": "Sofia Hellen",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_057.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 166.7,
+    "f0_variacao_semitons": 8.4,
+    "centroide_hz": 530,
+    "graves_sobre_agudos_db": 13.6,
+    "faixa_dinamica_db": 19.2,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 58,
+   "voz": "Sofia Hellen",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_058.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 163.3,
+    "f0_variacao_semitons": 8.9,
+    "centroide_hz": 511,
+    "graves_sobre_agudos_db": 14.8,
+    "faixa_dinamica_db": 18.7,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 59,
+   "voz": "Sofia Hellen",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_059.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 149.5,
+    "f0_variacao_semitons": 8.4,
+    "centroide_hz": 484,
+    "graves_sobre_agudos_db": 16.6,
+    "faixa_dinamica_db": 18.8,
+    "proporcao_silencio": 0.27
+   }
+  },
+  {
+   "n": 60,
+   "voz": "Sofia Hellen",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_060.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 163.3,
+    "f0_variacao_semitons": 10.5,
+    "centroide_hz": 501,
+    "graves_sobre_agudos_db": 15.7,
+    "faixa_dinamica_db": 19.8,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 61,
+   "voz": "Tammy Grit",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_061.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "das_melhores"
+   ],
+   "comentario_doug": "uma das melhores",
+   "medidas": {
+    "f0_mediana_hz": 140.4,
+    "f0_variacao_semitons": 7.4,
+    "centroide_hz": 511,
+    "graves_sobre_agudos_db": 14.5,
+    "faixa_dinamica_db": 19.0,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 62,
+   "voz": "Tammy Grit",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_062.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "das_melhores",
+    "sem_ponto"
+   ],
+   "comentario_doug": "uma das melhores, mas esquece de falar \"ponto\"",
+   "medidas": {
+    "f0_mediana_hz": 135.6,
+    "f0_variacao_semitons": 7.5,
+    "centroide_hz": 510,
+    "graves_sobre_agudos_db": 14.2,
+    "faixa_dinamica_db": 18.4,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 63,
+   "voz": "Tammy Grit",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_063.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.71,
+   "marcas": [
+    "quase_melhor",
+    "pouco_robotica"
+   ],
+   "comentario_doug": "quase é uma das melhores, mas é um pouco robótica",
+   "medidas": {
+    "f0_mediana_hz": 144.1,
+    "f0_variacao_semitons": 7.1,
+    "centroide_hz": 442,
+    "graves_sobre_agudos_db": 16.3,
+    "faixa_dinamica_db": 18.7,
+    "proporcao_silencio": 0.27
+   }
+  },
+  {
+   "n": 64,
+   "voz": "Tammy Grit",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_064.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.73,
+   "marcas": [
+    "muito_boa",
+    "pouco_robotica"
+   ],
+   "comentario_doug": "é muito boa, mas um pouco robótica",
+   "medidas": {
+    "f0_mediana_hz": 135.6,
+    "f0_variacao_semitons": 7.8,
+    "centroide_hz": 510,
+    "graves_sobre_agudos_db": 14.2,
+    "faixa_dinamica_db": 18.8,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 65,
+   "voz": "Tammy Grit",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_065.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 148.1,
+    "f0_variacao_semitons": 8.1,
+    "centroide_hz": 530,
+    "graves_sobre_agudos_db": 13.8,
+    "faixa_dinamica_db": 19.8,
+    "proporcao_silencio": 0.35
+   }
+  },
+  {
+   "n": 66,
+   "voz": "Tanja Adelina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_066.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.71,
+   "marcas": [
+    "erra_ponto",
+    "seria"
+   ],
+   "comentario_doug": "erra \"ponto\" e é muito séria",
+   "medidas": {
+    "f0_mediana_hz": 163.3,
+    "f0_variacao_semitons": 7.0,
+    "centroide_hz": 452,
+    "graves_sobre_agudos_db": 14.8,
+    "faixa_dinamica_db": 18.4,
+    "proporcao_silencio": 0.34
+   }
+  },
+  {
+   "n": 67,
+   "voz": "Tanja Adelina",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_067.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.69,
+   "marcas": [
+    "silencio_grande"
+   ],
+   "comentario_doug": "é boa, mas no meio tem um silêncio muito grande",
+   "medidas": {
+    "f0_mediana_hz": 170.2,
+    "f0_variacao_semitons": 6.4,
+    "centroide_hz": 404,
+    "graves_sobre_agudos_db": 15.6,
+    "faixa_dinamica_db": 17.9,
+    "proporcao_silencio": 0.43
+   }
+  },
+  {
+   "n": 68,
+   "voz": "Tanja Adelina",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_068.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 172.0,
+    "f0_variacao_semitons": 7.0,
+    "centroide_hz": 410,
+    "graves_sobre_agudos_db": 15.9,
+    "faixa_dinamica_db": 16.4,
+    "proporcao_silencio": 0.33
+   }
+  },
+  {
+   "n": 69,
+   "voz": "Tanja Adelina",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_069.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.79,
+   "marcas": [
+    "entonacao_boa",
+    "erra_ponto"
+   ],
+   "comentario_doug": "tem uma entonação interessante, mas erra \"ponto\"",
+   "medidas": {
+    "f0_mediana_hz": 166.7,
+    "f0_variacao_semitons": 6.3,
+    "centroide_hz": 393,
+    "graves_sobre_agudos_db": 16.7,
+    "faixa_dinamica_db": 16.9,
+    "proporcao_silencio": 0.35
+   }
+  },
+  {
+   "n": 70,
+   "voz": "Tanja Adelina",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_070.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 170.2,
+    "f0_variacao_semitons": 6.1,
+    "centroide_hz": 398,
+    "graves_sobre_agudos_db": 16.1,
+    "faixa_dinamica_db": 18.4,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 71,
+   "voz": "Vjollca Johnnie",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_071.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 145.5,
+    "f0_variacao_semitons": 7.6,
+    "centroide_hz": 487,
+    "graves_sobre_agudos_db": 15.2,
+    "faixa_dinamica_db": 19.3,
+    "proporcao_silencio": 0.33
+   }
+  },
+  {
+   "n": 72,
+   "voz": "Vjollca Johnnie",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_072.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.79,
+   "marcas": [
+    "entonacao_boa",
+    "erra_ponto"
+   ],
+   "comentario_doug": "tem uma entonação muito boa, mas erra no \"ponto\"",
+   "medidas": {
+    "f0_mediana_hz": 163.3,
+    "f0_variacao_semitons": 8.9,
+    "centroide_hz": 462,
+    "graves_sobre_agudos_db": 15.9,
+    "faixa_dinamica_db": 18.0,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 73,
+   "voz": "Vjollca Johnnie",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_073.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 152.4,
+    "f0_variacao_semitons": 8.3,
+    "centroide_hz": 467,
+    "graves_sobre_agudos_db": 16.7,
+    "faixa_dinamica_db": 17.2,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 74,
+   "voz": "Vjollca Johnnie",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_074.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 156.9,
+    "f0_variacao_semitons": 7.7,
+    "centroide_hz": 458,
+    "graves_sobre_agudos_db": 16.3,
+    "faixa_dinamica_db": 18.0,
+    "proporcao_silencio": 0.32
+   }
+  },
+  {
+   "n": 75,
+   "voz": "Vjollca Johnnie",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_075.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 152.4,
+    "f0_variacao_semitons": 9.3,
+    "centroide_hz": 461,
+    "graves_sobre_agudos_db": 16.6,
+    "faixa_dinamica_db": 17.9,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 76,
+   "voz": "Nova Hogarth",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_076.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "das_melhores",
+    "natural"
+   ],
+   "comentario_doug": "é uma das melhores vozes naturais",
+   "medidas": {
+    "f0_mediana_hz": 146.8,
+    "f0_variacao_semitons": 6.8,
+    "centroide_hz": 505,
+    "graves_sobre_agudos_db": 14.9,
+    "faixa_dinamica_db": 19.3,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 77,
+   "voz": "Nova Hogarth",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_077.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "entonacao_boa",
+    "erra_ponto"
+   ],
+   "comentario_doug": "tem boa entonação, mas erra \"ponto\"",
+   "medidas": {
+    "f0_mediana_hz": 173.9,
+    "f0_variacao_semitons": 6.3,
+    "centroide_hz": 382,
+    "graves_sobre_agudos_db": 18.1,
+    "faixa_dinamica_db": 19.7,
+    "proporcao_silencio": 0.35
+   }
+  },
+  {
+   "n": 78,
+   "voz": "Nova Hogarth",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_078.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.63,
+   "marcas": [
+    "robotica",
+    "erra_ponto"
+   ],
+   "comentario_doug": "meio robótica e fala \"ponto\" de forma abrupta",
+   "medidas": {
+    "f0_mediana_hz": 163.3,
+    "f0_variacao_semitons": 7.9,
+    "centroide_hz": 410,
+    "graves_sobre_agudos_db": 17.2,
+    "faixa_dinamica_db": 18.0,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 79,
+   "voz": "Nova Hogarth",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_079.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "melhor_lenta",
+    "respiracao"
+   ],
+   "comentario_doug": "uma das melhores vozes lentas, tem foco na respiração",
+   "medidas": {
+    "f0_mediana_hz": 149.5,
+    "f0_variacao_semitons": 6.0,
+    "centroide_hz": 479,
+    "graves_sobre_agudos_db": 15.5,
+    "faixa_dinamica_db": 18.1,
+    "proporcao_silencio": 0.36
+   }
+  },
+  {
+   "n": 80,
+   "voz": "Nova Hogarth",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_080.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "das_melhores",
+    "corte_abrupto"
+   ],
+   "comentario_doug": "uma das melhores vozes, mas tem um corte abrupto no meio",
+   "medidas": {
+    "f0_mediana_hz": 161.6,
+    "f0_variacao_semitons": 6.9,
+    "centroide_hz": 408,
+    "graves_sobre_agudos_db": 17.1,
+    "faixa_dinamica_db": 18.9,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 81,
+   "voz": "Maja Ruoho",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_081.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.71,
+   "marcas": [
+    "pouco_robotica",
+    "quase_melhor"
+   ],
+   "comentario_doug": "é um pouco robótica, mas poderia ser uma das melhores",
+   "medidas": {
+    "f0_mediana_hz": 195.1,
+    "f0_variacao_semitons": 5.7,
+    "centroide_hz": 539,
+    "graves_sobre_agudos_db": 15.9,
+    "faixa_dinamica_db": 22.7,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 82,
+   "voz": "Maja Ruoho",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_082.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "erra_ponto",
+    "erra_ponto_2x",
+    "enfase_diferente"
+   ],
+   "comentario_doug": "erra \"ponto\" duas vezes, mas tem a ênfase e a entonação bem diferentes das outras",
+   "medidas": {
+    "f0_mediana_hz": 192.8,
+    "f0_variacao_semitons": 6.9,
+    "centroide_hz": 503,
+    "graves_sobre_agudos_db": 16.5,
+    "faixa_dinamica_db": 20.8,
+    "proporcao_silencio": 0.35
+   }
+  },
+  {
+   "n": 83,
+   "voz": "Maja Ruoho",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_083.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "das_melhores",
+    "sem_ar"
+   ],
+   "comentario_doug": "é uma das melhores, mas no meio parece sem ar",
+   "medidas": {
+    "f0_mediana_hz": 195.1,
+    "f0_variacao_semitons": 5.6,
+    "centroide_hz": 514,
+    "graves_sobre_agudos_db": 15.9,
+    "faixa_dinamica_db": 22.3,
+    "proporcao_silencio": 0.27
+   }
+  },
+  {
+   "n": 84,
+   "voz": "Maja Ruoho",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_084.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.57,
+   "marcas": [
+    "muito_robotica"
+   ],
+   "comentario_doug": "é boa, porém muito robótica",
+   "medidas": {
+    "f0_mediana_hz": 190.5,
+    "f0_variacao_semitons": 5.6,
+    "centroide_hz": 491,
+    "graves_sobre_agudos_db": 16.3,
+    "faixa_dinamica_db": 22.0,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 85,
+   "voz": "Maja Ruoho",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_085.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 192.8,
+    "f0_variacao_semitons": 6.3,
+    "centroide_hz": 510,
+    "graves_sobre_agudos_db": 16.1,
+    "faixa_dinamica_db": 21.7,
+    "proporcao_silencio": 0.35
+   }
+  },
+  {
+   "n": 86,
+   "voz": "Uta Obando",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_086.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.69,
+   "marcas": [
+    "pouco_robotica"
+   ],
+   "comentario_doug": "um pouco robótica",
+   "medidas": {
+    "f0_mediana_hz": 205.1,
+    "f0_variacao_semitons": 7.6,
+    "centroide_hz": 420,
+    "graves_sobre_agudos_db": 18.3,
+    "faixa_dinamica_db": 18.9,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 87,
+   "voz": "Uta Obando",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_087.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "nota_ajustada": 0.75,
+   "marcas": [
+    "erra_ponto",
+    "erra_ponto_2x"
+   ],
+   "comentario_doug": "erra \"ponto\" duas vezes",
+   "medidas": {
+    "f0_mediana_hz": 202.5,
+    "f0_variacao_semitons": 6.8,
+    "centroide_hz": 401,
+    "graves_sobre_agudos_db": 18.4,
+    "faixa_dinamica_db": 18.2,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 88,
+   "voz": "Uta Obando",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_088.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 210.5,
+    "f0_variacao_semitons": 7.6,
+    "centroide_hz": 439,
+    "graves_sobre_agudos_db": 18.1,
+    "faixa_dinamica_db": 18.2,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 89,
+   "voz": "Uta Obando",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_089.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 200.0,
+    "f0_variacao_semitons": 7.5,
+    "centroide_hz": 424,
+    "graves_sobre_agudos_db": 18.0,
+    "faixa_dinamica_db": 17.2,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 90,
+   "voz": "Uta Obando",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_090.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 188.2,
+    "f0_variacao_semitons": 7.4,
+    "centroide_hz": 429,
+    "graves_sobre_agudos_db": 17.8,
+    "faixa_dinamica_db": 16.9,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 91,
+   "voz": "Lidiya Szekeres",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_091.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "erra_ponto",
+    "erra_ponto_2x",
+    "firme"
+   ],
+   "comentario_doug": "erra \"ponto\" duas vezes, mas é uma voz firme",
+   "medidas": {
+    "f0_mediana_hz": 192.8,
+    "f0_variacao_semitons": 7.8,
+    "centroide_hz": 713,
+    "graves_sobre_agudos_db": 10.0,
+    "faixa_dinamica_db": 17.7,
+    "proporcao_silencio": 0.32
+   }
+  },
+  {
+   "n": 92,
+   "voz": "Lidiya Szekeres",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_092.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 0.94,
+   "marcas": [
+    "fanho"
+   ],
+   "comentario_doug": "é boa, mas em algumas sílabas parece uma pessoa falando fanho",
+   "medidas": {
+    "f0_mediana_hz": 192.8,
+    "f0_variacao_semitons": 9.3,
+    "centroide_hz": 661,
+    "graves_sobre_agudos_db": 11.4,
+    "faixa_dinamica_db": 20.7,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 93,
+   "voz": "Lidiya Szekeres",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_093.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 192.8,
+    "f0_variacao_semitons": 9.7,
+    "centroide_hz": 678,
+    "graves_sobre_agudos_db": 10.5,
+    "faixa_dinamica_db": 20.0,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 94,
+   "voz": "Lidiya Szekeres",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_094.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 188.2,
+    "f0_variacao_semitons": 8.2,
+    "centroide_hz": 686,
+    "graves_sobre_agudos_db": 10.6,
+    "faixa_dinamica_db": 19.2,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 95,
+   "voz": "Lidiya Szekeres",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_095.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 190.5,
+    "f0_variacao_semitons": 10.5,
+    "centroide_hz": 702,
+    "graves_sobre_agudos_db": 10.7,
+    "faixa_dinamica_db": 19.2,
+    "proporcao_silencio": 0.28
+   }
+  },
+  {
+   "n": 96,
+   "voz": "Chandra MacFarland",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_096.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "das_melhores",
+    "alegre"
+   ],
+   "comentario_doug": "uma das melhores, parece uma pessoa felizinha",
+   "medidas": {
+    "f0_mediana_hz": 186.0,
+    "f0_variacao_semitons": 7.4,
+    "centroide_hz": 512,
+    "graves_sobre_agudos_db": 15.1,
+    "faixa_dinamica_db": 15.8,
+    "proporcao_silencio": 0.3
+   }
+  },
+  {
+   "n": 97,
+   "voz": "Chandra MacFarland",
+   "ajuste": "natural_expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.85,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_097.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "das_melhores",
+    "erra_ponto",
+    "preocupada_no_fim"
+   ],
+   "comentario_doug": "uma das melhores, mas erra \"ponto\"; fala incisiva no início e termina com voz de preocupação",
+   "medidas": {
+    "f0_mediana_hz": 197.5,
+    "f0_variacao_semitons": 6.0,
+    "centroide_hz": 453,
+    "graves_sobre_agudos_db": 16.5,
+    "faixa_dinamica_db": 17.9,
+    "proporcao_silencio": 0.31
+   }
+  },
+  {
+   "n": 98,
+   "voz": "Chandra MacFarland",
+   "ajuste": "calma",
+   "velocidade": 0.92,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_098.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "das_melhores",
+    "enfase_certa"
+   ],
+   "comentario_doug": "uma das melhores e com ótima ênfase das palavras",
+   "medidas": {
+    "f0_mediana_hz": 183.9,
+    "f0_variacao_semitons": 6.7,
+    "centroide_hz": 495,
+    "graves_sobre_agudos_db": 15.3,
+    "faixa_dinamica_db": 18.0,
+    "proporcao_silencio": 0.29
+   }
+  },
+  {
+   "n": 99,
+   "voz": "Chandra MacFarland",
+   "ajuste": "lenta",
+   "velocidade": 0.85,
+   "temperatura": 0.7,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_099.wav",
+   "categoria": null,
+   "nota": null,
+   "nota_ajustada": null,
+   "marcas": [],
+   "comentario_doug": "",
+   "medidas": {
+    "f0_mediana_hz": 190.5,
+    "f0_variacao_semitons": 5.6,
+    "centroide_hz": 473,
+    "graves_sobre_agudos_db": 15.5,
+    "faixa_dinamica_db": 18.1,
+    "proporcao_silencio": 0.32
+   }
+  },
+  {
+   "n": 100,
+   "voz": "Chandra MacFarland",
+   "ajuste": "bem_lenta_como_hipnolab",
+   "velocidade": 0.78,
+   "temperatura": 0.75,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100\\xtts_100.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "nota_ajustada": 1.0,
+   "marcas": [
+    "erra_ponto",
+    "serena",
+    "calma"
+   ],
+   "comentario_doug": "fala \"ponto\" errado no final, mas é uma das vozes mais serenas e calmas",
+   "medidas": {
+    "f0_mediana_hz": 188.2,
+    "f0_variacao_semitons": 6.8,
+    "centroide_hz": 479,
+    "graves_sobre_agudos_db": 15.8,
+    "faixa_dinamica_db": 16.7,
+    "proporcao_silencio": 0.35
+   }
+  }
+ ],
+ "grafo": "E:\\NERAEL_GEP\\hipnolab.gep.sqlite"
+}

@@ -1,0 +1,1387 @@
+{
+ "fonte": "E:\\ORFEU_TRABALHO\\musicas_meditacao_para_HIPNOLAB.txt",
+ "obs": "só medidas; nenhum arquivo copiado",
+ "musicas": [
+  {
+   "arquivo": "D:\\músicas fone\\10000 Hz Restauração Completa⎪2675 Hz Ressonância⎪528 Hz Tom do Milagre⎪Ondas Alpha⎪Batida Xamânica.mp3",
+   "nome": "10000 Hz Restauração Completa⎪2675 Hz Ressonância⎪528 Hz Tom do Milagre⎪Ondas Alpha⎪Batida Xamânica",
+   "minutos": 60.0,
+   "tipos": [
+    "mar",
+    "binaural"
+   ],
+   "medidas": {
+    "volume_db": -14.4,
+    "faixa_dinamica_db": 4.3,
+    "brilho_hz": 31.0,
+    "graves_sobre_agudos_db": 34.7,
+    "tons_hz": [
+     40.0,
+     528.3,
+     83.0,
+     98.6,
+     68.4
+    ],
+    "pico_esq_hz": 40.0,
+    "pico_dir_hz": 40.0,
+    "binaural_hz": 0.0,
+    "estereo_correlacao": 0.76,
+    "pulso_bpm": 30.05,
+    "modulacao_fala": 0.34
+   },
+   "janelas": [
+    {
+     "volume_db": -14.4,
+     "faixa_dinamica_db": 3.7,
+     "brilho_hz": 29,
+     "graves_sobre_agudos_db": 34.7,
+     "tons_hz": [
+      40.0,
+      72.3,
+      528.3,
+      51.8,
+      98.6
+     ],
+     "pico_esq_hz": 40.0,
+     "pico_dir_hz": 40.0,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.759,
+     "pulso_bpm": 30.8,
+     "modulacao_fala": 0.105
+    },
+    {
+     "volume_db": -14.4,
+     "faixa_dinamica_db": 4.6,
+     "brilho_hz": 31,
+     "graves_sobre_agudos_db": 43.7,
+     "tons_hz": [
+      40.0,
+      528.3,
+      83.0,
+      98.6,
+      68.4
+     ],
+     "pico_esq_hz": 40.0,
+     "pico_dir_hz": 40.0,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.803,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.468
+    },
+    {
+     "volume_db": -15.4,
+     "faixa_dinamica_db": 4.3,
+     "brilho_hz": 33,
+     "graves_sobre_agudos_db": 34.5,
+     "tons_hz": [
+      40.0,
+      528.3,
+      58.6,
+      98.6,
+      71.3
+     ],
+     "pico_esq_hz": 40.0,
+     "pico_dir_hz": 40.0,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.687,
+     "pulso_bpm": 29.3,
+     "modulacao_fala": 0.342
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\músicas fone\\Cuencos Tibetanos de Cristal☯️ Baño de Sonido ULTRA RELAJANTE(MP3_160K).mp3",
+   "nome": "Cuencos Tibetanos de Cristal☯️ Baño de Sonido ULTRA RELAJANTE(MP3_160K)",
+   "minutos": 492.2,
+   "tipos": [
+    "tacas"
+   ],
+   "medidas": {
+    "volume_db": -23.3,
+    "faixa_dinamica_db": 6.7,
+    "brilho_hz": 267.0,
+    "graves_sobre_agudos_db": 51.6,
+    "tons_hz": [
+     344.7,
+     258.8,
+     128.9,
+     171.9,
+     325.2
+    ],
+    "pico_esq_hz": 144.5,
+    "pico_dir_hz": 258.8,
+    "binaural_hz": 0.0,
+    "estereo_correlacao": 0.1,
+    "pulso_bpm": 171.4,
+    "modulacao_fala": 0.25
+   },
+   "janelas": [
+    {
+     "volume_db": -23.8,
+     "faixa_dinamica_db": 6.7,
+     "brilho_hz": 267,
+     "graves_sobre_agudos_db": 48.5,
+     "tons_hz": [
+      258.8,
+      325.2,
+      128.9,
+      344.7,
+      385.7
+     ],
+     "pico_esq_hz": 128.9,
+     "pico_dir_hz": 258.8,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.332,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.254
+    },
+    {
+     "volume_db": -23.3,
+     "faixa_dinamica_db": 8.2,
+     "brilho_hz": 296,
+     "graves_sobre_agudos_db": 51.6,
+     "tons_hz": [
+      344.7,
+      258.8,
+      128.9,
+      171.9,
+      325.2
+     ],
+     "pico_esq_hz": 344.7,
+     "pico_dir_hz": 258.8,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": -0.121,
+     "pulso_bpm": 171.4,
+     "modulacao_fala": 0.258
+    },
+    {
+     "volume_db": -21.6,
+     "faixa_dinamica_db": 6.5,
+     "brilho_hz": 235,
+     "graves_sobre_agudos_db": 54.2,
+     "tons_hz": [
+      290.0,
+      144.5,
+      344.7,
+      171.9,
+      432.6
+     ],
+     "pico_esq_hz": 144.5,
+     "pico_dir_hz": 290.0,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.103,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.2
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\músicas fone\\MUSICAS\\6 Hour Tibetan Music Singing Bowl Music Meditation Music Soothing Music Healing Music  ☯2155.mp3",
+   "nome": "6 Hour Tibetan Music Singing Bowl Music Meditation Music Soothing Music Healing Music  ☯2155",
+   "minutos": 360.3,
+   "tipos": [
+    "tacas"
+   ],
+   "medidas": {
+    "volume_db": -22.7,
+    "faixa_dinamica_db": 7.8,
+    "brilho_hz": 316.0,
+    "graves_sobre_agudos_db": 39.7,
+    "tons_hz": [
+     197.3,
+     174.8,
+     261.7,
+     147.5,
+     130.9
+    ],
+    "pico_esq_hz": 174.8,
+    "pico_dir_hz": 197.3,
+    "binaural_hz": 22.5,
+    "estereo_correlacao": 0.01,
+    "pulso_bpm": null,
+    "modulacao_fala": 0.31
+   },
+   "janelas": [
+    {
+     "volume_db": -22.7,
+     "faixa_dinamica_db": 7.8,
+     "brilho_hz": 317,
+     "graves_sobre_agudos_db": 39.7,
+     "tons_hz": [
+      196.3,
+      174.8,
+      261.7,
+      391.6,
+      130.9
+     ],
+     "pico_esq_hz": 174.8,
+     "pico_dir_hz": 197.3,
+     "binaural_hz": 22.5,
+     "estereo_correlacao": 0.005,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.313
+    },
+    {
+     "volume_db": -23.5,
+     "faixa_dinamica_db": 8.5,
+     "brilho_hz": 291,
+     "graves_sobre_agudos_db": 39.3,
+     "tons_hz": [
+      197.3,
+      174.8,
+      261.7,
+      147.5,
+      130.9
+     ],
+     "pico_esq_hz": 174.8,
+     "pico_dir_hz": 197.3,
+     "binaural_hz": 22.5,
+     "estereo_correlacao": 0.128,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.265
+    },
+    {
+     "volume_db": -22.7,
+     "faixa_dinamica_db": 6.7,
+     "brilho_hz": 316,
+     "graves_sobre_agudos_db": 40.2,
+     "tons_hz": [
+      391.6,
+      197.3,
+      261.7,
+      130.9,
+      174.8
+     ],
+     "pico_esq_hz": 391.6,
+     "pico_dir_hz": 197.3,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.013,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.31
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\músicas fone\\MUSICAS\\O melhor som de Chuva e Trovoadas Para Dormir e Relaxar 1.mp3",
+   "nome": "O melhor som de Chuva e Trovoadas Para Dormir e Relaxar 1",
+   "minutos": 577.5,
+   "tipos": [
+    "chuva"
+   ],
+   "medidas": {
+    "volume_db": -21.3,
+    "faixa_dinamica_db": 10.3,
+    "brilho_hz": 741.0,
+    "graves_sobre_agudos_db": 8.3,
+    "tons_hz": [
+     138.7,
+     117.2,
+     129.9,
+     150.4,
+     107.4
+    ],
+    "pico_esq_hz": 121.1,
+    "pico_dir_hz": 121.1,
+    "binaural_hz": 0.0,
+    "estereo_correlacao": 0.8,
+    "pulso_bpm": null,
+    "modulacao_fala": 0.3
+   },
+   "janelas": [
+    {
+     "volume_db": -20.9,
+     "faixa_dinamica_db": 10.3,
+     "brilho_hz": 741,
+     "graves_sobre_agudos_db": 8.3,
+     "tons_hz": [
+      93.8,
+      114.3,
+      67.4,
+      167.0,
+      78.1
+     ],
+     "pico_esq_hz": 93.8,
+     "pico_dir_hz": 93.8,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.802,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.312
+    },
+    {
+     "volume_db": -21.3,
+     "faixa_dinamica_db": 13.6,
+     "brilho_hz": 685,
+     "graves_sobre_agudos_db": 9.6,
+     "tons_hz": [
+      138.7,
+      117.2,
+      129.9,
+      150.4,
+      107.4
+     ],
+     "pico_esq_hz": 138.7,
+     "pico_dir_hz": 138.7,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.862,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.272
+    },
+    {
+     "volume_db": -23.5,
+     "faixa_dinamica_db": 8.8,
+     "brilho_hz": 1326,
+     "graves_sobre_agudos_db": 3.8,
+     "tons_hz": [
+      121.1,
+      49.8,
+      129.9,
+      41.0,
+      59.6
+     ],
+     "pico_esq_hz": 121.1,
+     "pico_dir_hz": 121.1,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.672,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.297
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\músicas fone\\MUSICAS\\Rain and Thunderstorm Sounds  BLACK SCREEN  Sleep Study Focus Meditate Relax.mp3",
+   "nome": "Rain and Thunderstorm Sounds  BLACK SCREEN  Sleep Study Focus Meditate Relax",
+   "minutos": 600.0,
+   "tipos": [
+    "chuva"
+   ],
+   "medidas": {
+    "volume_db": -27.7,
+    "faixa_dinamica_db": 11.6,
+    "brilho_hz": 708.0,
+    "graves_sobre_agudos_db": 9.2,
+    "tons_hz": [
+     81.1,
+     53.7,
+     62.5,
+     100.6,
+     90.8
+    ],
+    "pico_esq_hz": 81.1,
+    "pico_dir_hz": 81.1,
+    "binaural_hz": 0.0,
+    "estereo_correlacao": 0.83,
+    "pulso_bpm": null,
+    "modulacao_fala": 0.27
+   },
+   "janelas": [
+    {
+     "volume_db": -28.3,
+     "faixa_dinamica_db": 9.7,
+     "brilho_hz": 1078,
+     "graves_sobre_agudos_db": 6.5,
+     "tons_hz": [
+      74.2,
+      83.0,
+      63.5,
+      99.6,
+      146.5
+     ],
+     "pico_esq_hz": 74.2,
+     "pico_dir_hz": 78.1,
+     "binaural_hz": 3.9,
+     "estereo_correlacao": 0.904,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.221
+    },
+    {
+     "volume_db": -27.4,
+     "faixa_dinamica_db": 11.6,
+     "brilho_hz": 674,
+     "graves_sobre_agudos_db": 9.5,
+     "tons_hz": [
+      81.1,
+      53.7,
+      62.5,
+      100.6,
+      90.8
+     ],
+     "pico_esq_hz": 81.1,
+     "pico_dir_hz": 81.1,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.805,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.283
+    },
+    {
+     "volume_db": -27.7,
+     "faixa_dinamica_db": 12.1,
+     "brilho_hz": 708,
+     "graves_sobre_agudos_db": 9.2,
+     "tons_hz": [
+      82.0,
+      55.7,
+      73.2,
+      97.7,
+      64.5
+     ],
+     "pico_esq_hz": 82.0,
+     "pico_dir_hz": 82.0,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.832,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.267
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\músicas fone\\MUSICAS\\Relaxar - Som do Mar e Praia Linda - Para Relaxar.mp3",
+   "nome": "Relaxar - Som do Mar e Praia Linda - Para Relaxar",
+   "minutos": 128.2,
+   "tipos": [
+    "mar"
+   ],
+   "medidas": {
+    "volume_db": -33.8,
+    "faixa_dinamica_db": 14.1,
+    "brilho_hz": 1304.0,
+    "graves_sobre_agudos_db": 0.3,
+    "tons_hz": [
+     80.1,
+     54.7,
+     159.2,
+     658.2,
+     391.6
+    ],
+    "pico_esq_hz": 79.1,
+    "pico_dir_hz": 79.1,
+    "binaural_hz": 1.0,
+    "estereo_correlacao": 0.83,
+    "pulso_bpm": null,
+    "modulacao_fala": 0.21
+   },
+   "janelas": [
+    {
+     "volume_db": -34.2,
+     "faixa_dinamica_db": 11.7,
+     "brilho_hz": 1321,
+     "graves_sobre_agudos_db": 0.3,
+     "tons_hz": [
+      79.1,
+      89.8,
+      159.2,
+      54.7,
+      356.4
+     ],
+     "pico_esq_hz": 79.1,
+     "pico_dir_hz": 79.1,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.729,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.192
+    },
+    {
+     "volume_db": -33.8,
+     "faixa_dinamica_db": 14.1,
+     "brilho_hz": 1304,
+     "graves_sobre_agudos_db": 0.5,
+     "tons_hz": [
+      80.1,
+      54.7,
+      159.2,
+      658.2,
+      391.6
+     ],
+     "pico_esq_hz": 79.1,
+     "pico_dir_hz": 80.1,
+     "binaural_hz": 1.0,
+     "estereo_correlacao": 0.828,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.211
+    },
+    {
+     "volume_db": -33.1,
+     "faixa_dinamica_db": 14.5,
+     "brilho_hz": 1103,
+     "graves_sobre_agudos_db": -0.0,
+     "tons_hz": [
+      80.1,
+      54.7,
+      417.0,
+      380.9,
+      565.4
+     ],
+     "pico_esq_hz": 80.1,
+     "pico_dir_hz": 79.1,
+     "binaural_hz": 1.0,
+     "estereo_correlacao": 0.923,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.235
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\músicas fone\\MUSICAS\\Relaxar Som da Chuva Ondas do Mar e Floresta - DORMIR com Som da Natureza.mp3",
+   "nome": "Relaxar Som da Chuva Ondas do Mar e Floresta - DORMIR com Som da Natureza",
+   "minutos": 373.9,
+   "tipos": [
+    "chuva",
+    "mar",
+    "floresta"
+   ],
+   "medidas": {
+    "volume_db": -33.3,
+    "faixa_dinamica_db": 9.0,
+    "brilho_hz": 508.0,
+    "graves_sobre_agudos_db": 12.2,
+    "tons_hz": [
+     279.3,
+     199.2,
+     110.4,
+     257.8,
+     242.2
+    ],
+    "pico_esq_hz": 279.3,
+    "pico_dir_hz": 145.5,
+    "binaural_hz": 0.0,
+    "estereo_correlacao": 0.64,
+    "pulso_bpm": null,
+    "modulacao_fala": 0.27
+   },
+   "janelas": [
+    {
+     "volume_db": -26.3,
+     "faixa_dinamica_db": 21.0,
+     "brilho_hz": 164,
+     "graves_sobre_agudos_db": 22.4,
+     "tons_hz": [
+      73.2,
+      55.7,
+      84.0,
+      94.7,
+      40.0
+     ],
+     "pico_esq_hz": 73.2,
+     "pico_dir_hz": 73.2,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.643,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.273
+    },
+    {
+     "volume_db": -33.5,
+     "faixa_dinamica_db": 9.0,
+     "brilho_hz": 572,
+     "graves_sobre_agudos_db": 11.0,
+     "tons_hz": [
+      279.3,
+      199.2,
+      110.4,
+      257.8,
+      242.2
+     ],
+     "pico_esq_hz": 279.3,
+     "pico_dir_hz": 260.7,
+     "binaural_hz": 18.6,
+     "estereo_correlacao": 0.597,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.246
+    },
+    {
+     "volume_db": -33.3,
+     "faixa_dinamica_db": 6.8,
+     "brilho_hz": 508,
+     "graves_sobre_agudos_db": 12.2,
+     "tons_hz": [
+      44.9,
+      145.5,
+      158.2,
+      311.5,
+      211.9
+     ],
+     "pico_esq_hz": 311.5,
+     "pico_dir_hz": 145.5,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.685,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.298
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\músicas fone\\MUSICAS\\Relaxar Som do Mar e Sons da Floresta - Dormir e Meditar - Natureza Relaxante.mp3",
+   "nome": "Relaxar Som do Mar e Sons da Floresta - Dormir e Meditar - Natureza Relaxante",
+   "minutos": 490.6,
+   "tipos": [
+    "mar",
+    "floresta"
+   ],
+   "medidas": {
+    "volume_db": -35.5,
+    "faixa_dinamica_db": 9.2,
+    "brilho_hz": 504.0,
+    "graves_sobre_agudos_db": 12.3,
+    "tons_hz": [
+     145.5,
+     158.2,
+     311.5,
+     245.1,
+     260.7
+    ],
+    "pico_esq_hz": 311.5,
+    "pico_dir_hz": 145.5,
+    "binaural_hz": 0.0,
+    "estereo_correlacao": 0.6,
+    "pulso_bpm": null,
+    "modulacao_fala": 0.29
+   },
+   "janelas": [
+    {
+     "volume_db": -36.9,
+     "faixa_dinamica_db": 4.9,
+     "brilho_hz": 504,
+     "graves_sobre_agudos_db": 12.3,
+     "tons_hz": [
+      145.5,
+      311.5,
+      212.9,
+      339.8,
+      328.1
+     ],
+     "pico_esq_hz": 311.5,
+     "pico_dir_hz": 145.5,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.598,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.348
+    },
+    {
+     "volume_db": -35.1,
+     "faixa_dinamica_db": 9.2,
+     "brilho_hz": 527,
+     "graves_sobre_agudos_db": 11.9,
+     "tons_hz": [
+      145.5,
+      158.2,
+      311.5,
+      245.1,
+      260.7
+     ],
+     "pico_esq_hz": 311.5,
+     "pico_dir_hz": 145.5,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.603,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.29
+    },
+    {
+     "volume_db": -35.5,
+     "faixa_dinamica_db": 9.5,
+     "brilho_hz": 490,
+     "graves_sobre_agudos_db": 13.3,
+     "tons_hz": [
+      173.8,
+      230.5,
+      200.2,
+      191.4,
+      243.2
+     ],
+     "pico_esq_hz": 254.9,
+     "pico_dir_hz": 173.8,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.489,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.292
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\músicas fone\\MUSICAS\\Sino Tibetano para meditação  Tibetan Bowl for meditation.mp3",
+   "nome": "Sino Tibetano para meditação  Tibetan Bowl for meditation",
+   "minutos": 29.8,
+   "tipos": [
+    "tacas"
+   ],
+   "medidas": {
+    "volume_db": -25.0,
+    "faixa_dinamica_db": 18.5,
+    "brilho_hz": 1180.0,
+    "graves_sobre_agudos_db": -2.6,
+    "tons_hz": [
+     1097.7,
+     588.9,
+     793.9,
+     350.6,
+     925.8
+    ],
+    "pico_esq_hz": 467.8,
+    "pico_dir_hz": 467.8,
+    "binaural_hz": 0.0,
+    "estereo_correlacao": -0.26,
+    "pulso_bpm": null,
+    "modulacao_fala": 0.46
+   },
+   "janelas": [
+    {
+     "volume_db": -25.0,
+     "faixa_dinamica_db": 18.4,
+     "brilho_hz": 1180,
+     "graves_sobre_agudos_db": -2.6,
+     "tons_hz": [
+      1097.7,
+      793.9,
+      467.8,
+      1036.1,
+      423.8
+     ],
+     "pico_esq_hz": 467.8,
+     "pico_dir_hz": 467.8,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": -0.263,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.461
+    },
+    {
+     "volume_db": -20.0,
+     "faixa_dinamica_db": 22.1,
+     "brilho_hz": 987,
+     "graves_sobre_agudos_db": 0.5,
+     "tons_hz": [
+      1097.7,
+      588.9,
+      793.9,
+      350.6,
+      925.8
+     ],
+     "pico_esq_hz": 588.9,
+     "pico_dir_hz": 588.9,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.07,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.338
+    },
+    {
+     "volume_db": -25.3,
+     "faixa_dinamica_db": 18.5,
+     "brilho_hz": 1180,
+     "graves_sobre_agudos_db": -2.9,
+     "tons_hz": [
+      1097.7,
+      793.9,
+      467.8,
+      1035.2,
+      423.8
+     ],
+     "pico_esq_hz": 467.8,
+     "pico_dir_hz": 467.8,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": -0.28,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.462
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\músicas fone\\MUSICAS\\Sinos Tibetanos para Meditação Relaxamento e Meditação com Taças Tibetanas.mp3",
+   "nome": "Sinos Tibetanos para Meditação Relaxamento e Meditação com Taças Tibetanas",
+   "minutos": 184.1,
+   "tipos": [
+    "tacas"
+   ],
+   "medidas": {
+    "volume_db": -24.5,
+    "faixa_dinamica_db": 15.0,
+    "brilho_hz": 1107.0,
+    "graves_sobre_agudos_db": -0.1,
+    "tons_hz": [
+     1247.1,
+     1111.3,
+     1049.8,
+     833.0,
+     1400.4
+    ],
+    "pico_esq_hz": 417.0,
+    "pico_dir_hz": 625.0,
+    "binaural_hz": 0.0,
+    "estereo_correlacao": 0.26,
+    "pulso_bpm": 133.3,
+    "modulacao_fala": 0.3
+   },
+   "janelas": [
+    {
+     "volume_db": -24.5,
+     "faixa_dinamica_db": 13.4,
+     "brilho_hz": 392,
+     "graves_sobre_agudos_db": 18.4,
+     "tons_hz": [
+      311.5,
+      371.1,
+      277.3,
+      248.0,
+      417.0
+     ],
+     "pico_esq_hz": 312.5,
+     "pico_dir_hz": 371.1,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.264,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.08
+    },
+    {
+     "volume_db": -25.2,
+     "faixa_dinamica_db": 17.9,
+     "brilho_hz": 1192,
+     "graves_sobre_agudos_db": -0.8,
+     "tons_hz": [
+      1247.1,
+      1111.3,
+      1049.8,
+      833.0,
+      1400.4
+     ],
+     "pico_esq_hz": 417.0,
+     "pico_dir_hz": 625.0,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.647,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.304
+    },
+    {
+     "volume_db": -23.3,
+     "faixa_dinamica_db": 15.0,
+     "brilho_hz": 1107,
+     "graves_sobre_agudos_db": -0.1,
+     "tons_hz": [
+      1247.1,
+      1049.8,
+      833.0,
+      881.8,
+      990.2
+     ],
+     "pico_esq_hz": 625.0,
+     "pico_dir_hz": 625.0,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.108,
+     "pulso_bpm": 133.3,
+     "modulacao_fala": 0.334
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\músicas fone\\MUSICAS\\Som de Chuva e das Ondas do Mar - 4K Ultra HD - Relaxar Meditar e Dormir.mp3",
+   "nome": "Som de Chuva e das Ondas do Mar - 4K Ultra HD - Relaxar Meditar e Dormir",
+   "minutos": 256.1,
+   "tipos": [
+    "chuva",
+    "mar"
+   ],
+   "medidas": {
+    "volume_db": -28.3,
+    "faixa_dinamica_db": 20.7,
+    "brilho_hz": 179.0,
+    "graves_sobre_agudos_db": 22.2,
+    "tons_hz": [
+     93.8,
+     40.0,
+     83.0,
+     73.2,
+     62.5
+    ],
+    "pico_esq_hz": 93.8,
+    "pico_dir_hz": 66.4,
+    "binaural_hz": 0.0,
+    "estereo_correlacao": 0.75,
+    "pulso_bpm": null,
+    "modulacao_fala": 0.25
+   },
+   "janelas": [
+    {
+     "volume_db": -34.3,
+     "faixa_dinamica_db": 10.5,
+     "brilho_hz": 448,
+     "graves_sobre_agudos_db": 14.1,
+     "tons_hz": [
+      42.0,
+      235.4,
+      138.7,
+      176.8,
+      100.6
+     ],
+     "pico_esq_hz": 42.0,
+     "pico_dir_hz": 235.4,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.752,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.199
+    },
+    {
+     "volume_db": -28.3,
+     "faixa_dinamica_db": 20.7,
+     "brilho_hz": 179,
+     "graves_sobre_agudos_db": 22.2,
+     "tons_hz": [
+      93.8,
+      40.0,
+      83.0,
+      73.2,
+      62.5
+     ],
+     "pico_esq_hz": 93.8,
+     "pico_dir_hz": 40.0,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.678,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.251
+    },
+    {
+     "volume_db": -26.8,
+     "faixa_dinamica_db": 21.6,
+     "brilho_hz": 156,
+     "graves_sobre_agudos_db": 24.6,
+     "tons_hz": [
+      66.4,
+      93.8,
+      40.0,
+      83.0,
+      49.8
+     ],
+     "pico_esq_hz": 93.8,
+     "pico_dir_hz": 66.4,
+     "binaural_hz": 27.3,
+     "estereo_correlacao": 0.787,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.291
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\músicas fone\\MUSICAS\\meditar\\Stay the Course.mp3",
+   "nome": "Stay the Course",
+   "minutos": 4.5,
+   "tipos": [
+    "musica"
+   ],
+   "medidas": {
+    "volume_db": -24.6,
+    "faixa_dinamica_db": 9.1,
+    "brilho_hz": 104.0,
+    "graves_sobre_agudos_db": 32.0,
+    "tons_hz": [
+     65.4,
+     129.9,
+     195.3,
+     261.7,
+     96.7
+    ],
+    "pico_esq_hz": 65.4,
+    "pico_dir_hz": 64.5,
+    "binaural_hz": 1.0,
+    "estereo_correlacao": 0.35,
+    "pulso_bpm": 120.0,
+    "modulacao_fala": 0.22
+   },
+   "janelas": [
+    {
+     "volume_db": -24.6,
+     "faixa_dinamica_db": 8.9,
+     "brilho_hz": 105,
+     "graves_sobre_agudos_db": 31.1,
+     "tons_hz": [
+      65.4,
+      129.9,
+      195.3,
+      261.7,
+      97.7
+     ],
+     "pico_esq_hz": 65.4,
+     "pico_dir_hz": 64.5,
+     "binaural_hz": 1.0,
+     "estereo_correlacao": 0.36,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.224
+    },
+    {
+     "volume_db": -24.6,
+     "faixa_dinamica_db": 9.1,
+     "brilho_hz": 104,
+     "graves_sobre_agudos_db": 33.1,
+     "tons_hz": [
+      65.4,
+      129.9,
+      195.3,
+      261.7,
+      96.7
+     ],
+     "pico_esq_hz": 65.4,
+     "pico_dir_hz": 64.5,
+     "binaural_hz": 1.0,
+     "estereo_correlacao": 0.349,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.232
+    },
+    {
+     "volume_db": -32.1,
+     "faixa_dinamica_db": 38.7,
+     "brilho_hz": 104,
+     "graves_sobre_agudos_db": 32.0,
+     "tons_hz": [
+      65.4,
+      129.9,
+      261.7,
+      194.3,
+      98.6
+     ],
+     "pico_esq_hz": 65.4,
+     "pico_dir_hz": 64.5,
+     "binaural_hz": 1.0,
+     "estereo_correlacao": 0.312,
+     "pulso_bpm": 120.0,
+     "modulacao_fala": 0.217
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\LIVROS  DE   A - Z\\Livros de RELIGIAO\\Áudios\\Auto-Hipnose    Realização de  Objetivo.mp3",
+   "nome": "Auto-Hipnose    Realização de  Objetivo",
+   "minutos": 15.9,
+   "tipos": [
+    "voz_hipnose"
+   ],
+   "medidas": {
+    "volume_db": -26.1,
+    "faixa_dinamica_db": 34.8,
+    "brilho_hz": 523.0,
+    "graves_sobre_agudos_db": 12.6,
+    "tons_hz": [
+     224.6,
+     235.4,
+     116.2,
+     213.9,
+     244.1
+    ],
+    "pico_esq_hz": 224.6,
+    "pico_dir_hz": 224.6,
+    "binaural_hz": 0.0,
+    "estereo_correlacao": 1.0,
+    "pulso_bpm": null,
+    "modulacao_fala": 0.28
+   },
+   "janelas": [
+    {
+     "volume_db": -26.1,
+     "faixa_dinamica_db": 40.6,
+     "brilho_hz": 523,
+     "graves_sobre_agudos_db": 12.6,
+     "tons_hz": [
+      206.1,
+      101.6,
+      218.8,
+      197.3,
+      110.4
+     ],
+     "pico_esq_hz": 206.1,
+     "pico_dir_hz": 206.1,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.999,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.282
+    },
+    {
+     "volume_db": -19.4,
+     "faixa_dinamica_db": 34.8,
+     "brilho_hz": 541,
+     "graves_sobre_agudos_db": 12.6,
+     "tons_hz": [
+      224.6,
+      235.4,
+      116.2,
+      213.9,
+      244.1
+     ],
+     "pico_esq_hz": 224.6,
+     "pico_dir_hz": 224.6,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.999,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.315
+    },
+    {
+     "volume_db": -37.7,
+     "faixa_dinamica_db": 34.0,
+     "brilho_hz": 473,
+     "graves_sobre_agudos_db": 12.3,
+     "tons_hz": [
+      232.4,
+      219.7,
+      115.2,
+      106.4,
+      202.1
+     ],
+     "pico_esq_hz": 232.4,
+     "pico_dir_hz": 232.4,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 1.0,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.242
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\LIVROS  DE   A - Z\\Livros de RELIGIAO\\Áudios\\Binaural Hertz - Frequência da Iluminação - Criado por  Elainne Ourives.mp3",
+   "nome": "Binaural Hertz - Frequência da Iluminação - Criado por  Elainne Ourives",
+   "minutos": 3.8,
+   "tipos": [
+    "binaural"
+   ],
+   "medidas": {
+    "volume_db": -21.8,
+    "faixa_dinamica_db": 6.7,
+    "brilho_hz": 530.0,
+    "graves_sobre_agudos_db": 12.0,
+    "tons_hz": [
+     727.5,
+     73.2,
+     97.7,
+     195.3,
+     293.0
+    ],
+    "pico_esq_hz": 103.5,
+    "pico_dir_hz": 97.7,
+    "binaural_hz": 5.9,
+    "estereo_correlacao": 0.3,
+    "pulso_bpm": null,
+    "modulacao_fala": 0.25
+   },
+   "janelas": [
+    {
+     "volume_db": -21.3,
+     "faixa_dinamica_db": 6.7,
+     "brilho_hz": 542,
+     "graves_sobre_agudos_db": 12.0,
+     "tons_hz": [
+      727.5,
+      97.7,
+      196.3,
+      522.5,
+      392.6
+     ],
+     "pico_esq_hz": 98.6,
+     "pico_dir_hz": 97.7,
+     "binaural_hz": 1.0,
+     "estereo_correlacao": 0.266,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.3
+    },
+    {
+     "volume_db": -21.8,
+     "faixa_dinamica_db": 6.6,
+     "brilho_hz": 530,
+     "graves_sobre_agudos_db": 11.9,
+     "tons_hz": [
+      727.5,
+      73.2,
+      97.7,
+      195.3,
+      293.0
+     ],
+     "pico_esq_hz": 103.5,
+     "pico_dir_hz": 73.2,
+     "binaural_hz": 30.3,
+     "estereo_correlacao": 0.302,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.254
+    },
+    {
+     "volume_db": -23.0,
+     "faixa_dinamica_db": 25.0,
+     "brilho_hz": 449,
+     "graves_sobre_agudos_db": 13.4,
+     "tons_hz": [
+      103.5,
+      727.5,
+      195.3,
+      208.0,
+      293.0
+     ],
+     "pico_esq_hz": 103.5,
+     "pico_dir_hz": 97.7,
+     "binaural_hz": 5.9,
+     "estereo_correlacao": 0.298,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.235
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\LIVROS  DE   A - Z\\Livros de RELIGIAO\\Áudios\\Binaural Hertz - Frequência da Paz - Criado por  Elainne Ourives.mp3",
+   "nome": "Binaural Hertz - Frequência da Paz - Criado por  Elainne Ourives",
+   "minutos": 5.8,
+   "tipos": [
+    "binaural"
+   ],
+   "medidas": {
+    "volume_db": -22.4,
+    "faixa_dinamica_db": 9.5,
+    "brilho_hz": 682.0,
+    "graves_sobre_agudos_db": 9.4,
+    "tons_hz": [
+     648.4,
+     393.6,
+     262.7,
+     788.1,
+     294.9
+    ],
+    "pico_esq_hz": 648.4,
+    "pico_dir_hz": 641.6,
+    "binaural_hz": 6.8,
+    "estereo_correlacao": 0.07,
+    "pulso_bpm": null,
+    "modulacao_fala": 0.27
+   },
+   "janelas": [
+    {
+     "volume_db": -22.4,
+     "faixa_dinamica_db": 9.5,
+     "brilho_hz": 690,
+     "graves_sobre_agudos_db": 9.3,
+     "tons_hz": [
+      648.4,
+      393.6,
+      262.7,
+      87.9,
+      58.6
+     ],
+     "pico_esq_hz": 648.4,
+     "pico_dir_hz": 641.6,
+     "binaural_hz": 6.8,
+     "estereo_correlacao": 0.123,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.257
+    },
+    {
+     "volume_db": -20.6,
+     "faixa_dinamica_db": 6.6,
+     "brilho_hz": 647,
+     "graves_sobre_agudos_db": 10.9,
+     "tons_hz": [
+      648.4,
+      393.6,
+      262.7,
+      788.1,
+      294.9
+     ],
+     "pico_esq_hz": 648.4,
+     "pico_dir_hz": 393.6,
+     "binaural_hz": 0.0,
+     "estereo_correlacao": 0.071,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.274
+    },
+    {
+     "volume_db": -22.7,
+     "faixa_dinamica_db": 11.6,
+     "brilho_hz": 682,
+     "graves_sobre_agudos_db": 9.4,
+     "tons_hz": [
+      262.7,
+      648.4,
+      58.6,
+      788.1,
+      233.4
+     ],
+     "pico_esq_hz": 648.4,
+     "pico_dir_hz": 641.6,
+     "binaural_hz": 6.8,
+     "estereo_correlacao": 0.056,
+     "pulso_bpm": null,
+     "modulacao_fala": 0.276
+    }
+   ]
+  },
+  {
+   "arquivo": "D:\\LIVROS  DE   A - Z\\Livros de RELIGIAO\\Áudios\\Binaural Hertz - Frequência do Amor.mp3",
+   "nome": "Binaural Hertz - Frequência do Amor",
+   "minutos": 8.0,
+   "tipos": [
+    "binaural"
+   ],
+   "medidas": {
+    "volume_db": -20.5,
+    "faixa_dinamica_db": 8.2,
+    "brilho_hz": 409.0,
+    "graves_sobre_agudos_db": 17.6,
+    "tons_hz": [
+     528.3,
+     517.6,
+     165.0,
+     72.3,
+     82.0
+    ],
+    "pico_esq_hz": 528.3,
+    "pico_dir_hz": 517.6,
+    "binaural_hz": 10.7,
+    "estereo_correlacao": 0.3,
+    "pulso_bpm": 60.0,
+    "modulacao_fala": 0.33
+   },
+   "janelas": [
+    {
+     "volume_db": -20.6,
+     "faixa_dinamica_db": 7.9,
+     "brilho_hz": 409,
+     "graves_sobre_agudos_db": 17.7,
+     "tons_hz": [
+      528.3,
+      517.6,
+      165.0,
+      75.2,
+      85.0
+     ],
+     "pico_esq_hz": 528.3,
+     "pico_dir_hz": 517.6,
+     "binaural_hz": 10.7,
+     "estereo_correlacao": 0.434,
+     "pulso_bpm": 60.0,
+     "modulacao_fala": 0.35
+    },
+    {
+     "volume_db": -20.5,
+     "faixa_dinamica_db": 8.9,
+     "brilho_hz": 401,
+     "graves_sobre_agudos_db": 17.6,
+     "tons_hz": [
+      528.3,
+      517.6,
+      165.0,
+      72.3,
+      82.0
+     ],
+     "pico_esq_hz": 528.3,
+     "pico_dir_hz": 517.6,
+     "binaural_hz": 10.7,
+     "estereo_correlacao": 0.085,
+     "pulso_bpm": 60.0,
+     "modulacao_fala": 0.329
+    },
+    {
+     "volume_db": -20.4,
+     "faixa_dinamica_db": 8.2,
+     "brilho_hz": 411,
+     "graves_sobre_agudos_db": 17.5,
+     "tons_hz": [
+      528.3,
+      517.6,
+      72.3,
+      82.0,
+      130.9
+     ],
+     "pico_esq_hz": 528.3,
+     "pico_dir_hz": 517.6,
+     "binaural_hz": 10.7,
+     "estereo_correlacao": 0.305,
+     "pulso_bpm": 60.0,
+     "modulacao_fala": 0.321
+    }
+   ]
+  }
+ ]
+}

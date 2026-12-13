@@ -1,0 +1,701 @@
+{
+ "pacote": {
+  "HIPNO-LAB_vozes_COMPLETO.zip": {
+   "ok": true,
+   "erros": [],
+   "avisos": [
+    "33.2 MB: grande para mandar como midia no WhatsApp (faca tambem uma versao LEVE)"
+   ],
+   "tamanho_mb": 33.2,
+   "arquivos": 128
+  },
+  "HIPNO-LAB_vozes_LEVE.zip": {
+   "ok": true,
+   "erros": [],
+   "avisos": [],
+   "tamanho_mb": 8.5,
+   "arquivos": 4
+  }
+ },
+ "feedbacks": {
+  "01 - CIS (460 sites)": {
+   "atalhos": [],
+   "caminhos_absolutos": [
+    "ABRIR A TELA DE AVAL DO CIS.bat: caminho absoluto \"...k embaixo).\r cd /d \"E:\\PROJETOS\\CIS\\CIS_TESTE_DESAFIOS\"\r set PO...\"",
+    "ABRIR A TELA DE AVAL DO CIS.bat: caminho absoluto \"..._aval/index.html\"\r \"C:\\Users\\Douglas\\Downloads\\CIS - Clone Imag...\""
+   ],
+   "n_abs": 2,
+   "tamanho_mb": 31.0
+  },
+  "01 - CIS marca d'agua (treino massivo)": {
+   "atalhos": [
+    [
+     "CIS marca d'agua - galeria de aval.lnk",
+     ""
+    ],
+    [
+     "CIS marca d'agua - progresso do treino.lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [],
+   "n_abs": 0,
+   "tamanho_mb": 0.0
+  },
+  "02 - IMAGINE (galerias de imagem)": {
+   "atalhos": [
+    [
+     "IMAGINE 201 imagens - CELULAR.lnk",
+     ""
+    ],
+    [
+     "IMAGINE 201 imagens - PC.lnk",
+     ""
+    ],
+    [
+     "IMAGINE 43 - FEEDBACK DO CLAUDE das alternativas (22.11).lnk",
+     ""
+    ],
+    [
+     "IMAGINE 43 imagens - CELULAR.lnk",
+     ""
+    ],
+    [
+     "IMAGINE 43 imagens - PC.lnk",
+     ""
+    ],
+    [
+     "IMAGINE e VID&A lado a lado (validacao 19-20.11).lnk",
+     ""
+    ],
+    [
+     "IMAGINE girassol - modelo x IMAGINE (22.11).lnk",
+     ""
+    ],
+    [
+     "IMAGINE plano do gerador hibrido (22.11).lnk",
+     ""
+    ],
+    [
+     "IMAGINE sites imagine.art - CELULAR.lnk",
+     ""
+    ],
+    [
+     "IMAGINE sites imagine.art - PC.lnk",
+     ""
+    ],
+    [
+     "IMAGINE teste de aprendizado 20.11 - A rodada 3.lnk",
+     ""
+    ],
+    [
+     "IMAGINE teste de aprendizado 20.11 - C rodada 3.lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [],
+   "n_abs": 0,
+   "tamanho_mb": 0.0
+  },
+  "03 - HIPNO-LAB (vozes de hipnose)": {
+   "atalhos": [
+    [
+     "FEEDBACK DO CLAUDE - HIPNO-LAB (22.11).lnk",
+     ""
+    ],
+    [
+     "HIPNO-LAB vozes rodada 2 (100 audios) - PC.lnk",
+     ""
+    ],
+    [
+     "HIPNO-LAB vozes rodada 2 - CELULAR.lnk",
+     ""
+    ],
+    [
+     "HIPNO-LAB vozes rodada 3 (24 audios) - PC.lnk",
+     ""
+    ],
+    [
+     "HIPNO-LAB vozes rodada 3 - CELULAR.lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [
+    "FEEDBACK DO CLAUDE - HIPNO-LAB (22.11).md: caminho absoluto \"...*  Onde está tudo: `E:\\PROJETOS\\HEM - HIPNOSE E MEDITACAO\\HIPNO...\""
+   ],
+   "n_abs": 1,
+   "tamanho_mb": 41.7
+  },
+  "04 - ORFEU (musicas e vozes)": {
+   "atalhos": [
+    [
+     "FEEDBACK DO CLAUDE - ORFEU (22.11).lnk",
+     ""
+    ],
+    [
+     "ORFEU exercicios por musica (galeria).lnk",
+     ""
+    ],
+    [
+     "ORFEU pasta dos exercicios.lnk",
+     ""
+    ],
+    [
+     "ORFEU vozes do HIPNO-LAB catalogadas (pasta).lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [
+    "FEEDBACK DO CLAUDE - ORFEU (22.11).md: caminho absoluto \"...Onde está: galeria `E:\\ORFEU_TRABALHO\\GALERIA_EXERCICIOS\\index....\"",
+    "FEEDBACK DO CLAUDE - ORFEU (22.11).md: caminho absoluto \"...ado das músicas em `E:\\ORFEU_TRABALHO\\aprender_musicas_progress...\""
+   ],
+   "n_abs": 2,
+   "tamanho_mb": 0.0
+  },
+  "05 - Videos do Facebook (110 reproducoes)": {
+   "atalhos": [
+    [
+     "FEEDBACK DO CLAUDE - Videos do Facebook (25.11).lnk",
+     ""
+    ],
+    [
+     "Videos do Facebook - galeria numerada.lnk",
+     ""
+    ],
+    [
+     "Videos do Facebook - pasta das 110 paginas.lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [],
+   "n_abs": 0,
+   "tamanho_mb": 0.0
+  },
+  "06 - VID&A (videos e Animar 3D)": {
+   "atalhos": [
+    [
+     "VID&A 25.11 - figura medida, pa e rosto + decisao do hibrido.lnk",
+     ""
+    ],
+    [
+     "VID&A 26.11 - movimento de verdade (Wan2.2) - crianca, girassol e foto.lnk",
+     ""
+    ],
+    [
+     "VID&A Animar 3D - galeria CELULAR.lnk",
+     ""
+    ],
+    [
+     "VID&A Animar 3D - galeria PC.lnk",
+     ""
+    ],
+    [
+     "VID&A do zero com acao (21.11, pasta).lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [],
+   "n_abs": 0,
+   "tamanho_mb": 0.0
+  },
+  "07 - Origami": {
+   "atalhos": [
+    [
+     "Origami - avaliar (PC).lnk",
+     ""
+    ],
+    [
+     "Origami - BARQUINHO passos 20 e 21 novos (22.11).lnk",
+     ""
+    ],
+    [
+     "Origami - BOTAO Conferir este modelo na aba Dobras (26.11).lnk",
+     ""
+    ],
+    [
+     "Origami - DOBRA ESMAGADA nova, quadro a quadro (25.11).lnk",
+     ""
+    ],
+    [
+     "Origami - galeria CELULAR.lnk",
+     ""
+    ],
+    [
+     "Origami - NUMEROS DOS PASSOS nos manuais, antes e depois (25.11).lnk",
+     ""
+    ],
+    [
+     "Origami - PEDACO CORTADO nas dobras, antes e depois (25.11).lnk",
+     ""
+    ],
+    [
+     "Origami - TSURU completo, abrindo as asas (26.11).lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [],
+   "n_abs": 0,
+   "tamanho_mb": 0.0
+  },
+  "08 - Programas e jogos para testar": {
+   "atalhos": [
+    [
+     "ASTRAL - exemplo do cartao Meu Mapa Astral (HTML, corrigido 22.11).lnk",
+     ""
+    ],
+    [
+     "ASTRAL - mapa detalhado de cada sorteio da Mega (meta).lnk",
+     ""
+    ],
+    [
+     "ASTRAL - pesquisa de modelos e dados (22.11).lnk",
+     ""
+    ],
+    [
+     "ASTRAL V1 (mapa astral).lnk",
+     ""
+    ],
+    [
+     "CIS - Clone Imagem Site (programa, reabrir).lnk",
+     ""
+    ],
+    [
+     "FEEDBACK DO CLAUDE - ASTRAL e Tarô (22.11 noite).lnk",
+     ""
+    ],
+    [
+     "FEEDBACK DO CLAUDE - Jogo Amor Explosivo (22.11).lnk",
+     ""
+    ],
+    [
+     "FEEDBACK DO CLAUDE - Jogo das Esferas (22.11).lnk",
+     ""
+    ],
+    [
+     "FEEDBACK DO CLAUDE - Neurobica (22.11).lnk",
+     ""
+    ],
+    [
+     "FEEDBACK DO CLAUDE - ROBOFICINA (22.11).lnk",
+     ""
+    ],
+    [
+     "FEEDBACK DO CLAUDE - SCAN3D (25.11).lnk",
+     ""
+    ],
+    [
+     "FEEDBACK DO CLAUDE - XODO (22.11).lnk",
+     ""
+    ],
+    [
+     "Jogo Amor Explosivo (testar no celular).lnk",
+     ""
+    ],
+    [
+     "Jogo das Esferas.lnk",
+     ""
+    ],
+    [
+     "Neurobica.lnk",
+     ""
+    ],
+    [
+     "ROBOFICINA - original x replica (galeria).lnk",
+     ""
+    ],
+    [
+     "ROBOFICINA v2.lnk",
+     ""
+    ],
+    [
+     "SCAN3D (janela tipo Paint 3D modelar, fotovídeo para 3D, linhas).lnk",
+     ""
+    ],
+    [
+     "SCAN3D - relatório completo.lnk",
+     ""
+    ],
+    [
+     "SCAN3D - réplicas 3D dos robôs (itens 453 a 459 da tela de aval do CIS).lnk",
+     ""
+    ],
+    [
+     "Tarô - treino de leitura (programa).lnk",
+     ""
+    ],
+    [
+     "XODO v2.lnk",
+     ""
+    ],
+    [
+     "Neurobica - MARATONA (27.11, testar)\\Abrir a Neurobica (botão Maratona no Início).lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [
+    "FEEDBACK DO CLAUDE - Jogo Amor Explosivo (22.11).md: caminho absoluto \"... seu.*  Onde está: `C:\\Users\\Douglas\\Documents\\GitHub\\JOGO Amor...\"",
+    "FEEDBACK DO CLAUDE - Jogo das Esferas (22.11).md: caminho absoluto \"... seu.*  Onde está: `C:\\Users\\Douglas\\Documents\\GitHub\\nerael-jo...\"",
+    "FEEDBACK DO CLAUDE - Neurobica (22.11).md: caminho absoluto \"...2 s.)*  Onde está: `E:\\PROJETOS\\NEUROBICA\\PROGRAMA` (`Neurobica...\"",
+    "FEEDBACK DO CLAUDE - ROBOFICINA (22.11).md: caminho absoluto \"... seu.*  Onde está: `E:\\PROJETOS\\ROBOFICINA\\PROGRAMA` (`ROBOFICI...\"",
+    "FEEDBACK DO CLAUDE - ROBOFICINA (22.11).md: caminho absoluto \"...INA.bat`); galeria `E:\\PROJETOS\\ROBOFICINA\\REFERENCIAS\\GALERIA_...\"",
+    "FEEDBACK DO CLAUDE - ROBOFICINA (22.11).md: caminho absoluto \"...rael)  | Teste (em `E:\\PROJETOS\\_COMUM\\_NUCLEO_ROBOS\\testes`) |...\"",
+    "FEEDBACK DO CLAUDE - SCAN3D (25.11).md: caminho absoluto \"...al\".*\r \r Programa: `E:\\PROJETOS\\SCAN3D` · abrir: atalho **SCAN3...\"",
+    "FEEDBACK DO CLAUDE - XODO (22.11).md: caminho absoluto \"... seu.*  Onde está: `E:\\PROJETOS\\XODO\\PROGRAMA` (`XODO.bat`; por...\"",
+    "FEEDBACK DO CLAUDE - XODO (22.11).md: caminho absoluto \"...senho do programa: `E:\\PROJETOS\\XODO\\DESENHO.md`.  ## O que rod...\""
+   ],
+   "n_abs": 9,
+   "tamanho_mb": 0.7
+  },
+  "09 - Antigas (09 a 17.11)": {
+   "atalhos": [
+    [
+     "Animar objetos com nos - galeria.lnk",
+     ""
+    ],
+    [
+     "CIS desafios - galeria antiga (16.11).lnk",
+     ""
+    ],
+    [
+     "Desafio visual - revisao 43.lnk",
+     ""
+    ],
+    [
+     "Desafio visual - revisao dificil.lnk",
+     ""
+    ],
+    [
+     "Desafio visual - site das galerias (43 + 200).lnk",
+     ""
+    ],
+    [
+     "HIPNO-LAB vozes rodada 1.lnk",
+     ""
+    ],
+    [
+     "Imagem para site - revisao v1.lnk",
+     ""
+    ],
+    [
+     "Imagem para site - revisao v2.lnk",
+     ""
+    ],
+    [
+     "IMAGINE atelie - clone cr2.lnk",
+     ""
+    ],
+    [
+     "IMAGINE atelie - lote 5 (17.11).lnk",
+     ""
+    ],
+    [
+     "IMAGINE atelie - modos.lnk",
+     ""
+    ],
+    [
+     "IMAGINE atelie - olhar 1.lnk",
+     ""
+    ],
+    [
+     "IMAGINE atelie - ui2.lnk",
+     ""
+    ],
+    [
+     "Jogo Amor Explosivo - galeria.lnk",
+     ""
+    ],
+    [
+     "Jogo das Esferas - galeria.lnk",
+     ""
+    ],
+    [
+     "Origami - maos dobrando o barco.lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [],
+   "n_abs": 0,
+   "tamanho_mb": 0.0
+  },
+  "10 - MCR (padroes da Mega)": {
+   "atalhos": [
+    [
+     "ABRIR PRIMEIRO - uniao dos grupos, meta 50% e SAIDA_FINAL (26.11).lnk",
+     ""
+    ],
+    [
+     "FEEDBACK DO CLAUDE - MCR fantasmas pelas formulas (25.11).lnk",
+     ""
+    ],
+    [
+     "FEEDBACK DO CLAUDE - uniao dos grupos (26.11).lnk",
+     ""
+    ],
+    [
+     "MCR fantasmas pelas formulas - RELATORIO (25.11).lnk",
+     ""
+    ],
+    [
+     "MCR Mega - agrupamentos (resultado completo).lnk",
+     ""
+    ],
+    [
+     "MCR Mega - equacao fantasma (resultado completo).lnk",
+     ""
+    ],
+    [
+     "MCR Mega - RELATORIO (22.11).lnk",
+     ""
+    ],
+    [
+     "MCR padrao-base - GRAFICOS (22.11 noite).lnk",
+     ""
+    ],
+    [
+     "MCR padrao-base - RELATORIO (22.11 noite).lnk",
+     ""
+    ],
+    [
+     "MCR padrao-base - resultados da rodada (pasta).lnk",
+     ""
+    ],
+    [
+     "MCR v6 ferramentas de padrao - RELATORIO (25.11).lnk",
+     ""
+    ],
+    [
+     "RECONHECER CONCURSOS - agrupamento nas abas MegaFormula (25.11).lnk",
+     ""
+    ],
+    [
+     "SAIDA_FINAL (arrumado 26.11).lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [],
+   "n_abs": 0,
+   "tamanho_mb": 0.2
+  },
+  "11 - BIM (o Jarvis)": {
+   "atalhos": [
+    [
+     "BIM - AVALIAR (7 itens).lnk",
+     ""
+    ],
+    [
+     "BIM - feedback do Claude (para comparar depois).lnk",
+     ""
+    ],
+    [
+     "BIM - revisao da arquitetura x videos (22.11).lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [
+    "DECISAO_MODELOS_26NOV.md: caminho absoluto \"... antes da mudança: `D:\\PROGRAMAS\\MY_AI\\07_APLICATIVOS_PROTOTIPO...\""
+   ],
+   "n_abs": 1,
+   "tamanho_mb": 0.0
+  },
+  "12 - Telas dos programas (desenho de 16.11, para aprovar)": {
+   "atalhos": [
+    [
+     "Telas - Artezão.lnk",
+     ""
+    ],
+    [
+     "Telas - ASTRAL.lnk",
+     ""
+    ],
+    [
+     "Telas - CMP Conexão Multiplataformas.lnk",
+     ""
+    ],
+    [
+     "Telas - Cria Chatbot.lnk",
+     ""
+    ],
+    [
+     "Telas - EMOTION.lnk",
+     ""
+    ],
+    [
+     "Telas - Escriba.lnk",
+     ""
+    ],
+    [
+     "Telas - Feitiço Guiado.lnk",
+     ""
+    ],
+    [
+     "Telas - FORJADIGITAL.lnk",
+     ""
+    ],
+    [
+     "Telas - Impressora 3D.lnk",
+     ""
+    ],
+    [
+     "Telas - MCR.lnk",
+     ""
+    ],
+    [
+     "Telas - MCRF  SUTIL.lnk",
+     ""
+    ],
+    [
+     "Telas - OS Olha Sonar.lnk",
+     ""
+    ],
+    [
+     "Telas - Pesquisador.lnk",
+     ""
+    ],
+    [
+     "Telas - PLAYER criar jogos.lnk",
+     ""
+    ],
+    [
+     "Telas - RIP réplica de programas.lnk",
+     ""
+    ],
+    [
+     "Telas - S3D Simula 3D.lnk",
+     ""
+    ],
+    [
+     "Telas - SQL JSON Perspectiva.lnk",
+     ""
+    ],
+    [
+     "Telas - Tarô.lnk",
+     ""
+    ],
+    [
+     "Telas - VA Vendedor Assistente.lnk",
+     ""
+    ],
+    [
+     "Telas - VID&A.lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [],
+   "n_abs": 0,
+   "tamanho_mb": 0.0
+  },
+  "13 - Outros programas e documentos para o seu aval": {
+   "atalhos": [
+    [
+     "Documento de Domingo (o documento único, para o seu feedback).lnk",
+     ""
+    ],
+    [
+     "FEEDBACK DO CLAUDE - ÓRBITA (25.11).lnk",
+     ""
+    ],
+    [
+     "Feitiço Guiado (programa).lnk",
+     ""
+    ],
+    [
+     "LAB Arch-Neural v15 (laboratório).lnk",
+     ""
+    ],
+    [
+     "Nerael - pasta de relatórios.lnk",
+     ""
+    ],
+    [
+     "Ocrota (leia primeiro).lnk",
+     ""
+    ],
+    [
+     "Pesquisador V3 (ampliação, texto).lnk",
+     ""
+    ],
+    [
+     "Super Trunfo (jogo offline).lnk",
+     ""
+    ],
+    [
+     "Super Trunfo - imagens que faltam (82).lnk",
+     ""
+    ],
+    [
+     "Triângulo - passagem de conversa e números.lnk",
+     ""
+    ],
+    [
+     "Triângulo - propostas de conserto em programas seus.lnk",
+     ""
+    ],
+    [
+     "ÓRBITA (programa).lnk",
+     ""
+    ],
+    [
+     "ÓRBITA - estratégia do Nerael, passo 3 (resultado).lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [],
+   "n_abs": 0,
+   "tamanho_mb": 0.0
+  },
+  "CIS - marca d'agua (treino massivo)": {
+   "atalhos": [],
+   "caminhos_absolutos": [],
+   "n_abs": 0,
+   "tamanho_mb": 22.9
+  },
+  "IMAGINE - girassol modelo x imagine": {
+   "atalhos": [],
+   "caminhos_absolutos": [],
+   "n_abs": 0,
+   "tamanho_mb": 9.4
+  },
+  "IMAGINE - professor banco de fotos (22.11)": {
+   "atalhos": [],
+   "caminhos_absolutos": [
+    "GALERIA_AVAL.html: caminho absoluto \"...ard orig\"><img src=\"file:///C:/Users/Douglas/Downloads/DESAFIO IMAGE...\"",
+    "GALERIA_AVAL.html: caminho absoluto \"...\"><img src=\"file:///C:/Users/Douglas/Downloads/DESAFIO IMAGENS/...\"",
+    "GALERIA_AVAL.html: caminho absoluto \"...ard orig\"><img src=\"file:///C:/Users/Douglas/Downloads/DESAFIO IMAGE...\""
+   ],
+   "n_abs": 3,
+   "tamanho_mb": 42.2
+  },
+  "_ANTIGOS_SUBSTITUIDOS": {
+   "atalhos": [
+    [
+     "FEEDBACK DO CLAUDE - Videos do Facebook (22.11).lnk",
+     ""
+    ],
+    [
+     "25NOV\\FEEDBACK DO CLAUDE - MCR padrao-base (22.11 noite).lnk",
+     ""
+    ]
+   ],
+   "caminhos_absolutos": [
+    "FEEDBACK DO CLAUDE - Videos do Facebook (22.11).md: caminho absoluto \"... seu.*  Onde está: `C:\\Users\\Douglas\\Downloads\\RELATORIOS_SAIDA...\"",
+    "25NOV/FEEDBACK DO CLAUDE - MCR padrao-base (22.11 noite).md: caminho absoluto \"...o | **Aprovado** | `E:\\NERAEL_GEP\\mcr.gep.sqlite`, validador PA...\""
+   ],
+   "n_abs": 2,
+   "tamanho_mb": 0.0
+  },
+  "_montar": {
+   "atalhos": [],
+   "caminhos_absolutos": [
+    "conferir_padrao.py: caminho absoluto \"...) alvos.insert(0, r\"E:\\PROJETOS\\CIS\\CIS_TESTE_DESAFIOS\\saidas\\_...\"",
+    "montar_feedbacks.py: caminho absoluto \"...(__file__)))\r R = r\"C:\\Users\\Douglas\\Downloads\\RELATORIOS_SAIDA...\"",
+    "montar_feedbacks.py: caminho absoluto \"...s.cavasso\"\r IMG = r\"E:\\PROJETOS\\IMAGINE – criar imagens\\IMAGINE...\"",
+    "montar_feedbacks.py: caminho absoluto \"...E_DESAFIO\"\r HIP = r\"E:\\PROJETOS\\HEM - HIPNOSE E MEDITACAO\\HIPNO...\"",
+    "padronizar.py: caminho absoluto \"...h(__file__))\r R = r\"C:\\Users\\Douglas\\Downloads\\RELATORIOS_SAIDA...\"",
+    "padronizar.py: caminho absoluto \"...s.cavasso\"\r HIP = r\"E:\\PROJETOS\\HEM - HIPNOSE E MEDITACAO\\HIPNO...\"",
+    "padronizar.py: caminho absoluto \"...)\r ALVOS = {\r     r\"E:\\ORFEU_TRABALHO\\GALERIA_EXERCICIOS\\index....\""
+   ],
+   "n_abs": 7,
+   "tamanho_mb": 0.5
+  }
+ }
+}

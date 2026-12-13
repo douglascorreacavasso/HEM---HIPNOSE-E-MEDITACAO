@@ -1,0 +1,1983 @@
+{
+ "fonte": "marcas do doug na rodada 2 (resumo colado 16/11 22:01 UTC) · anotações AINDA NÃO RECEBIDAS",
+ "escala": "melhor 1,0 · boa 0,75 · ruim 0,0 · sem marca = não avaliado",
+ "por_voz": [
+  {
+   "nome": "Tammy Grit",
+   "media": 1.0,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Aaron Dreschner",
+   "media": 1.0,
+   "avaliados": 4,
+   "de": 5
+  },
+  {
+   "nome": "Asya Anara",
+   "media": 0.95,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Zofija Kendrick",
+   "media": 0.95,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Baldur Sanjin",
+   "media": 0.95,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Nova Hogarth",
+   "media": 0.9,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Narelle Moon",
+   "media": 0.9,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Luis Moray",
+   "media": 0.85,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Chandra MacFarland",
+   "media": 0.8,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Szofi Granger",
+   "media": 0.8,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Camilla Holmström",
+   "media": 0.8,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Lilya Stainthorpe",
+   "media": 0.75,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Marcos Rudaski",
+   "media": 0.75,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Henriette Usha",
+   "media": 0.7,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Viktor Menelaos",
+   "media": 0.7,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Dionisio Schuyler",
+   "media": 0.65,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Gilberto Mathias",
+   "media": 0.35,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Damien Black",
+   "media": 0.3,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Craig Gutsy",
+   "media": 0.0,
+   "avaliados": 5,
+   "de": 5
+  },
+  {
+   "nome": "Torcull Diarmuid",
+   "media": 0.0,
+   "avaliados": 5,
+   "de": 5
+  }
+ ],
+ "por_ajuste": [
+  {
+   "nome": "expressiva",
+   "media": 0.825,
+   "avaliados": 20,
+   "de": 20
+  },
+  {
+   "nome": "natural",
+   "media": 0.725,
+   "avaliados": 20,
+   "de": 20
+  },
+  {
+   "nome": "natural_quente",
+   "media": 0.725,
+   "avaliados": 20,
+   "de": 20
+  },
+  {
+   "nome": "pausada",
+   "media": 0.697,
+   "avaliados": 19,
+   "de": 20
+  },
+  {
+   "nome": "calma",
+   "media": 0.537,
+   "avaliados": 20,
+   "de": 20
+  }
+ ],
+ "por_genero": [
+  {
+   "nome": "feminina",
+   "media": 0.855,
+   "avaliados": 50,
+   "de": 50
+  },
+  {
+   "nome": "masculina",
+   "media": 0.546,
+   "avaliados": 49,
+   "de": 50
+  }
+ ],
+ "anotacoes_recebidas": 0,
+ "itens": [
+  {
+   "n": 1,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_001.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 2,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_002.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 3,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_003.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 4,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_004.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 31
+   }
+  },
+  {
+   "n": 5,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_005.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 6,
+   "voz": "Henriette Usha",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_006.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 7,
+   "voz": "Henriette Usha",
+   "genero": "feminina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_007.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 8,
+   "voz": "Henriette Usha",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_008.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  },
+  {
+   "n": 9,
+   "voz": "Henriette Usha",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_009.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 10,
+   "voz": "Henriette Usha",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_010.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 11,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_011.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 12,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_012.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 13,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_013.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 14,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_014.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 31
+   }
+  },
+  {
+   "n": 15,
+   "voz": "Asya Anara",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_015.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 16,
+   "voz": "Chandra MacFarland",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_016.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 17,
+   "voz": "Chandra MacFarland",
+   "genero": "feminina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_017.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 18,
+   "voz": "Chandra MacFarland",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_018.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 19,
+   "voz": "Chandra MacFarland",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_019.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 20,
+   "voz": "Chandra MacFarland",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_020.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 21,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_021.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 22,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_022.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 23,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_023.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 24,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_024.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 25,
+   "voz": "Tammy Grit",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_025.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 26,
+   "voz": "Szofi Granger",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_026.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 27,
+   "voz": "Szofi Granger",
+   "genero": "feminina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_027.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 28,
+   "voz": "Szofi Granger",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_028.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 29,
+   "voz": "Szofi Granger",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_029.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  },
+  {
+   "n": 30,
+   "voz": "Szofi Granger",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_030.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 31,
+   "voz": "Camilla Holmström",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_031.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 32,
+   "voz": "Camilla Holmström",
+   "genero": "feminina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_032.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 33,
+   "voz": "Camilla Holmström",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_033.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [
+     "aqui"
+    ],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 34,
+   "voz": "Camilla Holmström",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_034.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 35,
+   "voz": "Camilla Holmström",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_035.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  },
+  {
+   "n": 36,
+   "voz": "Lilya Stainthorpe",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_036.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 37,
+   "voz": "Lilya Stainthorpe",
+   "genero": "feminina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_037.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 38,
+   "voz": "Lilya Stainthorpe",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_038.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 39,
+   "voz": "Lilya Stainthorpe",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_039.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 40,
+   "voz": "Lilya Stainthorpe",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_040.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 41,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_041.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 42,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_042.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 43,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_043.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 44,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_044.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 45,
+   "voz": "Zofija Kendrick",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_045.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 46,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_046.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 47,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_047.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 48,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_048.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 49,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_049.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 50,
+   "voz": "Narelle Moon",
+   "genero": "feminina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_050.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 51,
+   "voz": "Damien Black",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_051.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 24
+   }
+  },
+  {
+   "n": 52,
+   "voz": "Damien Black",
+   "genero": "masculina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_052.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 53,
+   "voz": "Damien Black",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_053.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  },
+  {
+   "n": 54,
+   "voz": "Damien Black",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_054.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 55,
+   "voz": "Damien Black",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_055.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [
+     "leve"
+    ],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  },
+  {
+   "n": 56,
+   "voz": "Viktor Menelaos",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_056.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 57,
+   "voz": "Viktor Menelaos",
+   "genero": "masculina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_057.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 58,
+   "voz": "Viktor Menelaos",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_058.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 59,
+   "voz": "Viktor Menelaos",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_059.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 60,
+   "voz": "Viktor Menelaos",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_060.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 61,
+   "voz": "Gilberto Mathias",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_061.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 62,
+   "voz": "Gilberto Mathias",
+   "genero": "masculina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_062.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  },
+  {
+   "n": 63,
+   "voz": "Gilberto Mathias",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_063.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 64,
+   "voz": "Gilberto Mathias",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_064.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 65,
+   "voz": "Gilberto Mathias",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_065.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 66,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_066.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  },
+  {
+   "n": 67,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_067.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 68,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_068.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 69,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_069.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 70,
+   "voz": "Luis Moray",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_070.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  },
+  {
+   "n": 71,
+   "voz": "Dionisio Schuyler",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_071.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 24
+   }
+  },
+  {
+   "n": 72,
+   "voz": "Dionisio Schuyler",
+   "genero": "masculina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_072.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 73,
+   "voz": "Dionisio Schuyler",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_073.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  },
+  {
+   "n": 74,
+   "voz": "Dionisio Schuyler",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_074.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 75,
+   "voz": "Dionisio Schuyler",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_075.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [
+     "leve"
+    ],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  },
+  {
+   "n": 76,
+   "voz": "Marcos Rudaski",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_076.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  },
+  {
+   "n": 77,
+   "voz": "Marcos Rudaski",
+   "genero": "masculina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_077.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 78,
+   "voz": "Marcos Rudaski",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_078.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 79,
+   "voz": "Marcos Rudaski",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_079.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 80,
+   "voz": "Marcos Rudaski",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_080.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 81,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_081.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 82,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_082.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 83,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_083.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 84,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_084.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 85,
+   "voz": "Aaron Dreschner",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_085.wav",
+   "categoria": null,
+   "nota": null,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 86,
+   "voz": "Craig Gutsy",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_086.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 87,
+   "voz": "Craig Gutsy",
+   "genero": "masculina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_087.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 88,
+   "voz": "Craig Gutsy",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_088.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 29
+   }
+  },
+  {
+   "n": 89,
+   "voz": "Craig Gutsy",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_089.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 90,
+   "voz": "Craig Gutsy",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_090.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 91,
+   "voz": "Torcull Diarmuid",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_091.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 92,
+   "voz": "Torcull Diarmuid",
+   "genero": "masculina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_092.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 25
+   }
+  },
+  {
+   "n": 93,
+   "voz": "Torcull Diarmuid",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_093.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 94,
+   "voz": "Torcull Diarmuid",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_094.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 30
+   }
+  },
+  {
+   "n": 95,
+   "voz": "Torcull Diarmuid",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_095.wav",
+   "categoria": "ruim",
+   "nota": 0.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 31
+   }
+  },
+  {
+   "n": 96,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "natural",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_096.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 97,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "natural_quente",
+   "velocidade": 0.97,
+   "temperatura": 0.55,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_097.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 28
+   }
+  },
+  {
+   "n": 98,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "expressiva",
+   "velocidade": 1.0,
+   "temperatura": 0.8,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_098.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 27
+   }
+  },
+  {
+   "n": 99,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "calma",
+   "velocidade": 0.93,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_099.wav",
+   "categoria": "boa",
+   "nota": 0.75,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  },
+  {
+   "n": 100,
+   "voz": "Baldur Sanjin",
+   "genero": "masculina",
+   "ajuste": "pausada",
+   "velocidade": 1.0,
+   "temperatura": 0.65,
+   "arquivo": "E:\\HIPNOLAB_PESQUISA\\vozes_100_rodada2\\voz2_100.wav",
+   "categoria": "melhor",
+   "nota": 1.0,
+   "anotacao_doug": "",
+   "escuta": {
+    "nao_ouvidas": [],
+    "falou_ponto": false,
+    "fonemas_erro_pct": 26
+   }
+  }
+ ],
+ "grafo": "E:\\NERAEL_GEP\\hipnolab.gep.sqlite",
+ "no_grafo": {
+  "1": "71dad0c4cac1",
+  "2": "71dad0c4cac1",
+  "3": "71dad0c4cac1",
+  "4": "3ae7f732d6ba",
+  "5": "3ae7f732d6ba",
+  "6": "7cbbafc73434",
+  "7": "3ae7f732d6ba",
+  "8": "71dad0c4cac1",
+  "9": "71dad0c4cac1",
+  "10": "3ae7f732d6ba",
+  "11": "71dad0c4cac1",
+  "12": "71dad0c4cac1",
+  "13": "71dad0c4cac1",
+  "14": "3ae7f732d6ba",
+  "15": "71dad0c4cac1",
+  "16": "3ae7f732d6ba",
+  "17": "3ae7f732d6ba",
+  "18": "3ae7f732d6ba",
+  "19": "71dad0c4cac1",
+  "20": "3ae7f732d6ba",
+  "21": "71dad0c4cac1",
+  "22": "71dad0c4cac1",
+  "23": "71dad0c4cac1",
+  "24": "71dad0c4cac1",
+  "25": "71dad0c4cac1",
+  "26": "3ae7f732d6ba",
+  "27": "3ae7f732d6ba",
+  "28": "71dad0c4cac1",
+  "29": "3ae7f732d6ba",
+  "30": "3ae7f732d6ba",
+  "31": "3ae7f732d6ba",
+  "32": "3ae7f732d6ba",
+  "33": "71dad0c4cac1",
+  "34": "3ae7f732d6ba",
+  "35": "3ae7f732d6ba",
+  "36": "71dad0c4cac1",
+  "37": "71dad0c4cac1",
+  "38": "71dad0c4cac1",
+  "39": "7cbbafc73434",
+  "40": "3ae7f732d6ba",
+  "41": "71dad0c4cac1",
+  "42": "71dad0c4cac1",
+  "43": "71dad0c4cac1",
+  "44": "3ae7f732d6ba",
+  "45": "71dad0c4cac1",
+  "46": "71dad0c4cac1",
+  "47": "3ae7f732d6ba",
+  "48": "71dad0c4cac1",
+  "49": "3ae7f732d6ba",
+  "50": "71dad0c4cac1",
+  "51": "7cbbafc73434",
+  "52": "3ae7f732d6ba",
+  "53": "3ae7f732d6ba",
+  "54": "7cbbafc73434",
+  "55": "7cbbafc73434",
+  "56": "71dad0c4cac1",
+  "57": "3ae7f732d6ba",
+  "58": "3ae7f732d6ba",
+  "59": "7cbbafc73434",
+  "60": "71dad0c4cac1",
+  "61": "3ae7f732d6ba",
+  "62": "7cbbafc73434",
+  "63": "71dad0c4cac1",
+  "64": "7cbbafc73434",
+  "65": "7cbbafc73434",
+  "66": "71dad0c4cac1",
+  "67": "3ae7f732d6ba",
+  "68": "3ae7f732d6ba",
+  "69": "3ae7f732d6ba",
+  "70": "71dad0c4cac1",
+  "71": "3ae7f732d6ba",
+  "72": "3ae7f732d6ba",
+  "73": "3ae7f732d6ba",
+  "74": "7cbbafc73434",
+  "75": "71dad0c4cac1",
+  "76": "3ae7f732d6ba",
+  "77": "3ae7f732d6ba",
+  "78": "3ae7f732d6ba",
+  "79": "3ae7f732d6ba",
+  "80": "3ae7f732d6ba",
+  "81": "71dad0c4cac1",
+  "82": "71dad0c4cac1",
+  "83": "71dad0c4cac1",
+  "84": "71dad0c4cac1",
+  "86": "7cbbafc73434",
+  "87": "7cbbafc73434",
+  "88": "7cbbafc73434",
+  "89": "7cbbafc73434",
+  "90": "7cbbafc73434",
+  "91": "7cbbafc73434",
+  "92": "7cbbafc73434",
+  "93": "7cbbafc73434",
+  "94": "7cbbafc73434",
+  "95": "7cbbafc73434",
+  "96": "71dad0c4cac1",
+  "97": "71dad0c4cac1",
+  "98": "71dad0c4cac1",
+  "99": "3ae7f732d6ba",
+  "100": "71dad0c4cac1"
+ }
+}

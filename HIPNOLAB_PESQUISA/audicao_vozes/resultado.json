@@ -1,0 +1,286 @@
+{
+ "Ana Florence": {
+  "genero": "feminina",
+  "erros": [
+   {
+    "k": 2,
+    "erradas": [
+     "devagar"
+    ],
+    "ouvido": "Leve a atenção para o centro do peito e perceba uma luz verde, suave, se abrindo devagará."
+   }
+  ],
+  "media": {
+   "f0_mediana_hz": 152.1,
+   "f0_variacao_semitons": 10.7,
+   "centroide_hz": 593.7,
+   "graves_sobre_agudos_db": 15.5,
+   "faixa_dinamica_db": 20.2,
+   "proporcao_silencio": 0.3,
+   "ppm": 139.8
+  },
+  "n_erros": 1
+ },
+ "Claribel Dervla": {
+  "genero": "feminina",
+  "erros": [
+   {
+    "k": 2,
+    "erradas": [
+     "devagar"
+    ],
+    "ouvido": "Leve a atenção para o centro do peito e perceba uma luz verde, suave, se abrindo devagará."
+   }
+  ],
+  "media": {
+   "f0_mediana_hz": 130.9,
+   "f0_variacao_semitons": 7.2,
+   "centroide_hz": 402.0,
+   "graves_sobre_agudos_db": 18.4,
+   "faixa_dinamica_db": 20.1,
+   "proporcao_silencio": 0.3,
+   "ppm": 137.1
+  },
+  "n_erros": 1
+ },
+ "Sofia Hellen": {
+  "genero": "feminina",
+  "erros": [],
+  "media": {
+   "f0_mediana_hz": 172.9,
+   "f0_variacao_semitons": 7.9,
+   "centroide_hz": 495.0,
+   "graves_sobre_agudos_db": 16.2,
+   "faixa_dinamica_db": 19.5,
+   "proporcao_silencio": 0.2,
+   "ppm": 146.3
+  },
+  "n_erros": 0
+ },
+ "Alma María": {
+  "genero": "feminina",
+  "erros": [
+   {
+    "k": 2,
+    "erradas": [
+     "atencao"
+    ],
+    "ouvido": "Leve a tensão para o centro do peito e perceba uma luz verde suave se abrindo devagar a."
+   }
+  ],
+  "media": {
+   "f0_mediana_hz": 194.8,
+   "f0_variacao_semitons": 8.6,
+   "centroide_hz": 636.7,
+   "graves_sobre_agudos_db": 13.7,
+   "faixa_dinamica_db": 18.9,
+   "proporcao_silencio": 0.3,
+   "ppm": 146.2
+  },
+  "n_erros": 1
+ },
+ "Gracie Wise": {
+  "genero": "feminina",
+  "erros": [
+   {
+    "k": 2,
+    "erradas": [
+     "devagar"
+    ],
+    "ouvido": "Leve a atenção para o centro do peito e perceba uma luz verde, suave, se abrindo devagará."
+   }
+  ],
+  "media": {
+   "f0_mediana_hz": 195.2,
+   "f0_variacao_semitons": 9.1,
+   "centroide_hz": 611.3,
+   "graves_sobre_agudos_db": 12.9,
+   "faixa_dinamica_db": 21.0,
+   "proporcao_silencio": 0.3,
+   "ppm": 120.1
+  },
+  "n_erros": 1
+ },
+ "Daisy Studious": {
+  "genero": "feminina",
+  "erros": [
+   {
+    "k": 2,
+    "erradas": [
+     "devagar"
+    ],
+    "ouvido": "Leve atenção para o centro do peito e perceba uma luz verde, suave, se abrindo devagarar."
+   }
+  ],
+  "media": {
+   "f0_mediana_hz": 213.4,
+   "f0_variacao_semitons": 5.2,
+   "centroide_hz": 442.3,
+   "graves_sobre_agudos_db": 16.4,
+   "faixa_dinamica_db": 22.9,
+   "proporcao_silencio": 0.3,
+   "ppm": 138.1
+  },
+  "n_erros": 1
+ },
+ "Damien Black": {
+  "genero": "masculina",
+  "erros": [],
+  "media": {
+   "f0_mediana_hz": 84.7,
+   "f0_variacao_semitons": 6.7,
+   "centroide_hz": 526.3,
+   "graves_sobre_agudos_db": 14.3,
+   "faixa_dinamica_db": 17.9,
+   "proporcao_silencio": 0.2,
+   "ppm": 126.9
+  },
+  "n_erros": 0
+ },
+ "Gilberto Mathias": {
+  "genero": "masculina",
+  "erros": [
+   {
+    "k": 2,
+    "erradas": [
+     "devagar"
+    ],
+    "ouvido": "Leve a atenção para o centro do peito e perceba uma luz verde, suave, se abrindo devagarar."
+   }
+  ],
+  "media": {
+   "f0_mediana_hz": 107.0,
+   "f0_variacao_semitons": 8.2,
+   "centroide_hz": 751.7,
+   "graves_sobre_agudos_db": 10.6,
+   "faixa_dinamica_db": 18.2,
+   "proporcao_silencio": 0.3,
+   "ppm": 126.5
+  },
+  "n_erros": 1
+ },
+ "Luis Moray": {
+  "genero": "masculina",
+  "erros": [
+   {
+    "k": 2,
+    "erradas": [
+     "devagar"
+    ],
+    "ouvido": "Leve a atenção para o centro do peito e perceba uma luz verde, suave, se abrindo devagarar."
+   }
+  ],
+  "media": {
+   "f0_mediana_hz": 106.6,
+   "f0_variacao_semitons": 11.7,
+   "centroide_hz": 589.3,
+   "graves_sobre_agudos_db": 11.0,
+   "faixa_dinamica_db": 19.7,
+   "proporcao_silencio": 0.2,
+   "ppm": 123.5
+  },
+  "n_erros": 1
+ },
+ "Marcos Rudaski": {
+  "genero": "masculina",
+  "erros": [
+   {
+    "k": 2,
+    "erradas": [
+     "devagar"
+    ],
+    "ouvido": "Leve a atenção para o centro do peito e perceba uma luz verde suave se abrindo devagará."
+   }
+  ],
+  "media": {
+   "f0_mediana_hz": 137.3,
+   "f0_variacao_semitons": 9.8,
+   "centroide_hz": 626.3,
+   "graves_sobre_agudos_db": 10.9,
+   "faixa_dinamica_db": 18.2,
+   "proporcao_silencio": 0.3,
+   "ppm": 150.0
+  },
+  "n_erros": 1
+ },
+ "Dionisio Schuyler": {
+  "genero": "masculina",
+  "erros": [
+   {
+    "k": 2,
+    "erradas": [
+     "devagar"
+    ],
+    "ouvido": "Leve a atenção para o centro do peito e perceba uma luz verde, suave, se abrindo devagarar."
+   }
+  ],
+  "media": {
+   "f0_mediana_hz": 83.2,
+   "f0_variacao_semitons": 7.9,
+   "centroide_hz": 657.3,
+   "graves_sobre_agudos_db": 10.8,
+   "faixa_dinamica_db": 18.7,
+   "proporcao_silencio": 0.3,
+   "ppm": 122.5
+  },
+  "n_erros": 1
+ },
+ "Aaron Dreschner": {
+  "genero": "masculina",
+  "erros": [
+   {
+    "k": 2,
+    "erradas": [
+     "devagar"
+    ],
+    "ouvido": "Leve a atenção para o centro do peito e perceba uma luz verde, suave, se abrindo devagará."
+   }
+  ],
+  "media": {
+   "f0_mediana_hz": 107.3,
+   "f0_variacao_semitons": 10.7,
+   "centroide_hz": 904.3,
+   "graves_sobre_agudos_db": 9.3,
+   "faixa_dinamica_db": 19.7,
+   "proporcao_silencio": 0.3,
+   "ppm": 133.5
+  },
+  "n_erros": 1
+ },
+ "Craig Gutsy": {
+  "genero": "masculina",
+  "erros": [
+   {
+    "k": 2,
+    "erradas": [
+     "devagar"
+    ],
+    "ouvido": "Leve a atenção para o centro do peito e perceba uma luz verde, suave, se abrindo devagará."
+   }
+  ],
+  "media": {
+   "f0_mediana_hz": 161.6,
+   "f0_variacao_semitons": 9.0,
+   "centroide_hz": 876.7,
+   "graves_sobre_agudos_db": 8.3,
+   "faixa_dinamica_db": 18.9,
+   "proporcao_silencio": 0.3,
+   "ppm": 133.1
+  },
+  "n_erros": 1
+ },
+ "Viktor Menelaos": {
+  "genero": "masculina",
+  "erros": [],
+  "media": {
+   "f0_mediana_hz": 126.1,
+   "f0_variacao_semitons": 10.3,
+   "centroide_hz": 683.7,
+   "graves_sobre_agudos_db": 11.0,
+   "faixa_dinamica_db": 20.0,
+   "proporcao_silencio": 0.2,
+   "ppm": 135.4
+  },
+  "n_erros": 0
+ }
+}

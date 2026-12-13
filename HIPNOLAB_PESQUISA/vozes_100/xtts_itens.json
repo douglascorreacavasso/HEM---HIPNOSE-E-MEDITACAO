@@ -1,0 +1,902 @@
+[
+ {
+  "n": 1,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Ana Florence",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_001.wav"
+ },
+ {
+  "n": 2,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Ana Florence",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_002.wav"
+ },
+ {
+  "n": 3,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Ana Florence",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_003.wav"
+ },
+ {
+  "n": 4,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Ana Florence",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_004.wav"
+ },
+ {
+  "n": 5,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Ana Florence",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_005.wav"
+ },
+ {
+  "n": 6,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Claribel Dervla",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_006.wav"
+ },
+ {
+  "n": 7,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Claribel Dervla",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_007.wav"
+ },
+ {
+  "n": 8,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Claribel Dervla",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_008.wav"
+ },
+ {
+  "n": 9,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Claribel Dervla",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_009.wav"
+ },
+ {
+  "n": 10,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Claribel Dervla",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_010.wav"
+ },
+ {
+  "n": 11,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Daisy Studious",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_011.wav"
+ },
+ {
+  "n": 12,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Daisy Studious",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_012.wav"
+ },
+ {
+  "n": 13,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Daisy Studious",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_013.wav"
+ },
+ {
+  "n": 14,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Daisy Studious",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_014.wav"
+ },
+ {
+  "n": 15,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Daisy Studious",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_015.wav"
+ },
+ {
+  "n": 16,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Gracie Wise",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_016.wav"
+ },
+ {
+  "n": 17,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Gracie Wise",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_017.wav"
+ },
+ {
+  "n": 18,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Gracie Wise",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_018.wav"
+ },
+ {
+  "n": 19,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Gracie Wise",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_019.wav"
+ },
+ {
+  "n": 20,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Gracie Wise",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_020.wav"
+ },
+ {
+  "n": 21,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tammie Ema",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_021.wav"
+ },
+ {
+  "n": 22,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tammie Ema",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_022.wav"
+ },
+ {
+  "n": 23,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tammie Ema",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_023.wav"
+ },
+ {
+  "n": 24,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tammie Ema",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_024.wav"
+ },
+ {
+  "n": 25,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tammie Ema",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_025.wav"
+ },
+ {
+  "n": 26,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Alison Dietlinde",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_026.wav"
+ },
+ {
+  "n": 27,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Alison Dietlinde",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_027.wav"
+ },
+ {
+  "n": 28,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Alison Dietlinde",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_028.wav"
+ },
+ {
+  "n": 29,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Alison Dietlinde",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_029.wav"
+ },
+ {
+  "n": 30,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Alison Dietlinde",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_030.wav"
+ },
+ {
+  "n": 31,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Annmarie Nele",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_031.wav"
+ },
+ {
+  "n": 32,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Annmarie Nele",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_032.wav"
+ },
+ {
+  "n": 33,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Annmarie Nele",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_033.wav"
+ },
+ {
+  "n": 34,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Annmarie Nele",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_034.wav"
+ },
+ {
+  "n": 35,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Annmarie Nele",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_035.wav"
+ },
+ {
+  "n": 36,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Asya Anara",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_036.wav"
+ },
+ {
+  "n": 37,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Asya Anara",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_037.wav"
+ },
+ {
+  "n": 38,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Asya Anara",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_038.wav"
+ },
+ {
+  "n": 39,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Asya Anara",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_039.wav"
+ },
+ {
+  "n": 40,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Asya Anara",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_040.wav"
+ },
+ {
+  "n": 41,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Brenda Stern",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_041.wav"
+ },
+ {
+  "n": 42,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Brenda Stern",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_042.wav"
+ },
+ {
+  "n": 43,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Brenda Stern",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_043.wav"
+ },
+ {
+  "n": 44,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Brenda Stern",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_044.wav"
+ },
+ {
+  "n": 45,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Brenda Stern",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_045.wav"
+ },
+ {
+  "n": 46,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Gitta Nikolina",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_046.wav"
+ },
+ {
+  "n": 47,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Gitta Nikolina",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_047.wav"
+ },
+ {
+  "n": 48,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Gitta Nikolina",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_048.wav"
+ },
+ {
+  "n": 49,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Gitta Nikolina",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_049.wav"
+ },
+ {
+  "n": 50,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Gitta Nikolina",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_050.wav"
+ },
+ {
+  "n": 51,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Henriette Usha",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_051.wav"
+ },
+ {
+  "n": 52,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Henriette Usha",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_052.wav"
+ },
+ {
+  "n": 53,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Henriette Usha",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_053.wav"
+ },
+ {
+  "n": 54,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Henriette Usha",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_054.wav"
+ },
+ {
+  "n": 55,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Henriette Usha",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_055.wav"
+ },
+ {
+  "n": 56,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Sofia Hellen",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_056.wav"
+ },
+ {
+  "n": 57,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Sofia Hellen",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_057.wav"
+ },
+ {
+  "n": 58,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Sofia Hellen",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_058.wav"
+ },
+ {
+  "n": 59,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Sofia Hellen",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_059.wav"
+ },
+ {
+  "n": 60,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Sofia Hellen",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_060.wav"
+ },
+ {
+  "n": 61,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tammy Grit",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_061.wav"
+ },
+ {
+  "n": 62,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tammy Grit",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_062.wav"
+ },
+ {
+  "n": 63,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tammy Grit",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_063.wav"
+ },
+ {
+  "n": 64,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tammy Grit",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_064.wav"
+ },
+ {
+  "n": 65,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tammy Grit",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_065.wav"
+ },
+ {
+  "n": 66,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tanja Adelina",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_066.wav"
+ },
+ {
+  "n": 67,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tanja Adelina",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_067.wav"
+ },
+ {
+  "n": 68,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tanja Adelina",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_068.wav"
+ },
+ {
+  "n": 69,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tanja Adelina",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_069.wav"
+ },
+ {
+  "n": 70,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Tanja Adelina",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_070.wav"
+ },
+ {
+  "n": 71,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Vjollca Johnnie",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_071.wav"
+ },
+ {
+  "n": 72,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Vjollca Johnnie",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_072.wav"
+ },
+ {
+  "n": 73,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Vjollca Johnnie",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_073.wav"
+ },
+ {
+  "n": 74,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Vjollca Johnnie",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_074.wav"
+ },
+ {
+  "n": 75,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Vjollca Johnnie",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_075.wav"
+ },
+ {
+  "n": 76,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Nova Hogarth",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_076.wav"
+ },
+ {
+  "n": 77,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Nova Hogarth",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_077.wav"
+ },
+ {
+  "n": 78,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Nova Hogarth",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_078.wav"
+ },
+ {
+  "n": 79,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Nova Hogarth",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_079.wav"
+ },
+ {
+  "n": 80,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Nova Hogarth",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_080.wav"
+ },
+ {
+  "n": 81,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Maja Ruoho",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_081.wav"
+ },
+ {
+  "n": 82,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Maja Ruoho",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_082.wav"
+ },
+ {
+  "n": 83,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Maja Ruoho",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_083.wav"
+ },
+ {
+  "n": 84,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Maja Ruoho",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_084.wav"
+ },
+ {
+  "n": 85,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Maja Ruoho",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_085.wav"
+ },
+ {
+  "n": 86,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Uta Obando",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_086.wav"
+ },
+ {
+  "n": 87,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Uta Obando",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_087.wav"
+ },
+ {
+  "n": 88,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Uta Obando",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_088.wav"
+ },
+ {
+  "n": 89,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Uta Obando",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_089.wav"
+ },
+ {
+  "n": 90,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Uta Obando",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_090.wav"
+ },
+ {
+  "n": 91,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Lidiya Szekeres",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_091.wav"
+ },
+ {
+  "n": 92,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Lidiya Szekeres",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_092.wav"
+ },
+ {
+  "n": 93,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Lidiya Szekeres",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_093.wav"
+ },
+ {
+  "n": 94,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Lidiya Szekeres",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_094.wav"
+ },
+ {
+  "n": 95,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Lidiya Szekeres",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_095.wav"
+ },
+ {
+  "n": 96,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Chandra MacFarland",
+  "ajuste": "natural",
+  "velocidade": 1.0,
+  "temperatura": 0.65,
+  "arquivo": "xtts_096.wav"
+ },
+ {
+  "n": 97,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Chandra MacFarland",
+  "ajuste": "natural_expressiva",
+  "velocidade": 1.0,
+  "temperatura": 0.85,
+  "arquivo": "xtts_097.wav"
+ },
+ {
+  "n": 98,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Chandra MacFarland",
+  "ajuste": "calma",
+  "velocidade": 0.92,
+  "temperatura": 0.7,
+  "arquivo": "xtts_098.wav"
+ },
+ {
+  "n": 99,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Chandra MacFarland",
+  "ajuste": "lenta",
+  "velocidade": 0.85,
+  "temperatura": 0.7,
+  "arquivo": "xtts_099.wav"
+ },
+ {
+  "n": 100,
+  "motor": "XTTS v2 (base do Orfeu/HIPNO-LAB)",
+  "voz": "Chandra MacFarland",
+  "ajuste": "bem_lenta_como_hipnolab",
+  "velocidade": 0.78,
+  "temperatura": 0.75,
+  "arquivo": "xtts_100.wav"
+ }
+]

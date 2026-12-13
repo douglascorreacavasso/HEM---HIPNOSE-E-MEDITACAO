@@ -1,0 +1,57 @@
+﻿HIPNO-LAB · avaliação das vozes · rodada 2
+Avaliador: Beta Teste Ção
+Data: 27/11/2026, 17:08:58
+Avaliados: 3 de 100
+
+#001 Nova Hogarth (natural): melhor
+#002 Nova Hogarth (natural quente): boa — gostei, mas um pouco rápida
+#003 Nova Hogarth (expressiva): ruim
+
+Comentário geral: teste automático do pacote
+
+(fim da avaliação HIPNO-LAB rodada 2)
+
+----- DADOS PARA O PROGRAMA DO DOUGLAS (nao apague) -----
+{
+ "formato": "HIPNOLAB_AVALIACAO_V1",
+ "programa": "HIPNO-LAB",
+ "rodada": 2,
+ "avaliador": "Beta Teste Ção",
+ "quando": "2026-11-27T20:08:58.987Z",
+ "navegador": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+ "geral": "teste automático do pacote",
+ "total": 100,
+ "itens": [
+  {
+   "n": 1,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "natural",
+   "arquivo": "voz2_001.wav",
+   "marca": "melhor",
+   "nota": 1,
+   "comentario": ""
+  },
+  {
+   "n": 2,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "natural quente",
+   "arquivo": "voz2_002.wav",
+   "marca": "boa",
+   "nota": 0.75,
+   "comentario": "gostei, mas um pouco rápida"
+  },
+  {
+   "n": 3,
+   "voz": "Nova Hogarth",
+   "genero": "feminina",
+   "ajuste": "expressiva",
+   "arquivo": "voz2_003.wav",
+   "marca": "ruim",
+   "nota": 0,
+   "comentario": ""
+  }
+ ]
+}
+----- FIM DOS DADOS -----

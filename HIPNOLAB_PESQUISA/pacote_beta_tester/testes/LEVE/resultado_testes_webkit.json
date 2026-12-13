@@ -1,0 +1,204 @@
+[
+ {
+  "navegador": "webkit",
+  "celular": false,
+  "paginas": {
+   "rodada3.html": {
+    "carregou_s": 3.4,
+    "audio": {
+     "total": 24,
+     "mp3": "probably",
+     "m4a": "probably",
+     "tocou": [
+      {
+       "i": 0,
+       "ok": false,
+       "erro": "NotSupportedError: The operation is not supported."
+      },
+      {
+       "i": 1,
+       "ok": false,
+       "erro": "play() nao respondeu em 6 s"
+      },
+      {
+       "i": -1,
+       "ok": false,
+       "erro": "play() nao respondeu em 6 s"
+      }
+     ]
+    },
+    "sai_da_tela": false,
+    "contador": "Avaliados: 3 de 24",
+    "envio_por": "botao Enviar",
+    "envio": {
+     "ok": true,
+     "arquivo": "webkit_pc_AVALIACAO_HIPNOLAB_rodada3_Beta_Teste_Cao_20261127_2007.txt",
+     "itens": 3
+    },
+    "msg_envio": "Arquivo salvo em Downloads: AVALIACAO_HIPNOLAB_rodada3_Beta_Teste_Cao_20261127_2007.txt. Mande esse arquivo para o Douglas (WhatsApp, e-mail...). Se não apareceu, use \"Copiar para o WhatsApp\".",
+    "whatsapp": {
+     "ok": true,
+     "linhas": 12,
+     "msg": "Copiado. Abra a conversa com o Douglas no WhatsApp e cole (segure o dedo > Colar, ou Ctrl+V)."
+    },
+    "reabrir": {
+     "nome": "Beta Teste Ção",
+     "m1": "melhor",
+     "c2": "gostei, mas um pouco rápida",
+     "ok": true
+    }
+   },
+   "rodada2.html": {
+    "carregou_s": 4.2,
+    "audio": {
+     "total": 100,
+     "mp3": "probably",
+     "m4a": "probably",
+     "tocou": [
+      {
+       "i": 0,
+       "ok": false,
+       "erro": "play() nao respondeu em 6 s"
+      },
+      {
+       "i": 1,
+       "ok": false,
+       "erro": "play() nao respondeu em 6 s"
+      },
+      {
+       "i": -1,
+       "ok": false,
+       "erro": "play() nao respondeu em 6 s"
+      }
+     ]
+    },
+    "sai_da_tela": false,
+    "contador": "Avaliados: 3 de 100",
+    "envio_por": "botao Enviar",
+    "envio": {
+     "ok": true,
+     "arquivo": "webkit_pc_AVALIACAO_HIPNOLAB_rodada2_Beta_Teste_Cao_20261127_2008.txt",
+     "itens": 3
+    },
+    "msg_envio": "Arquivo salvo em Downloads: AVALIACAO_HIPNOLAB_rodada2_Beta_Teste_Cao_20261127_2008.txt. Mande esse arquivo para o Douglas (WhatsApp, e-mail...). Se não apareceu, use \"Copiar para o WhatsApp\".",
+    "whatsapp": {
+     "ok": true,
+     "linhas": 12,
+     "msg": "Copiado. Abra a conversa com o Douglas no WhatsApp e cole (segure o dedo > Colar, ou Ctrl+V)."
+    },
+    "reabrir": {
+     "nome": "Beta Teste Ção",
+     "m1": "melhor",
+     "c2": "gostei, mas um pouco rápida",
+     "ok": true
+    }
+   }
+  },
+  "indice_links": [
+   "rodada2.html",
+   "rodada3.html"
+  ],
+  "erros_js": []
+ },
+ {
+  "navegador": "webkit",
+  "celular": true,
+  "paginas": {
+   "rodada3.html": {
+    "carregou_s": 3.5,
+    "audio": {
+     "total": 24,
+     "mp3": "probably",
+     "m4a": "probably",
+     "tocou": [
+      {
+       "i": 0,
+       "ok": false,
+       "erro": "NotSupportedError: The operation is not supported."
+      },
+      {
+       "i": 1,
+       "ok": false,
+       "erro": "play() nao respondeu em 6 s"
+      },
+      {
+       "i": -1,
+       "ok": false,
+       "erro": "play() nao respondeu em 6 s"
+      }
+     ]
+    },
+    "sai_da_tela": false,
+    "contador": "Avaliados: 3 de 24",
+    "envio_por": "botao Enviar",
+    "envio": {
+     "ok": true,
+     "arquivo": "webkit_cel_AVALIACAO_HIPNOLAB_rodada3_Beta_Teste_Cao_20261127_2008.txt",
+     "itens": 3
+    },
+    "msg_envio": "Arquivo salvo em Downloads: AVALIACAO_HIPNOLAB_rodada3_Beta_Teste_Cao_20261127_2008.txt. Mande esse arquivo para o Douglas (WhatsApp, e-mail...). Se não apareceu, use \"Copiar para o WhatsApp\".",
+    "whatsapp": {
+     "ok": true,
+     "linhas": 12,
+     "msg": "Copiado. Abra a conversa com o Douglas no WhatsApp e cole (segure o dedo > Colar, ou Ctrl+V)."
+    },
+    "reabrir": {
+     "nome": "Beta Teste Ção",
+     "m1": "melhor",
+     "c2": "gostei, mas um pouco rápida",
+     "ok": true
+    }
+   },
+   "rodada2.html": {
+    "carregou_s": 4.5,
+    "audio": {
+     "total": 100,
+     "mp3": "probably",
+     "m4a": "probably",
+     "tocou": [
+      {
+       "i": 0,
+       "ok": false,
+       "erro": "play() nao respondeu em 6 s"
+      },
+      {
+       "i": 1,
+       "ok": false,
+       "erro": "play() nao respondeu em 6 s"
+      },
+      {
+       "i": -1,
+       "ok": false,
+       "erro": "play() nao respondeu em 6 s"
+      }
+     ]
+    },
+    "sai_da_tela": false,
+    "contador": "Avaliados: 3 de 100",
+    "envio_por": "botao Enviar",
+    "envio": {
+     "ok": true,
+     "arquivo": "webkit_cel_AVALIACAO_HIPNOLAB_rodada2_Beta_Teste_Cao_20261127_2008.txt",
+     "itens": 3
+    },
+    "msg_envio": "Arquivo salvo em Downloads: AVALIACAO_HIPNOLAB_rodada2_Beta_Teste_Cao_20261127_2008.txt. Mande esse arquivo para o Douglas (WhatsApp, e-mail...). Se não apareceu, use \"Copiar para o WhatsApp\".",
+    "whatsapp": {
+     "ok": true,
+     "linhas": 12,
+     "msg": "Copiado. Abra a conversa com o Douglas no WhatsApp e cole (segure o dedo > Colar, ou Ctrl+V)."
+    },
+    "reabrir": {
+     "nome": "Beta Teste Ção",
+     "m1": "melhor",
+     "c2": "gostei, mas um pouco rápida",
+     "ok": true
+    }
+   }
+  },
+  "indice_links": [
+   "rodada2.html",
+   "rodada3.html"
+  ],
+  "erros_js": []
+ }
+]

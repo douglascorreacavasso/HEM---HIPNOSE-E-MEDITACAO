@@ -1,0 +1,193 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Vozes - rodada 3</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;background:#f4f1ec;color:#2f2a26;margin:0;padding:16px;font-size:17px}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.card{background:#fffdf9;border:1px solid #e3dccf;border-radius:12px;padding:10px 12px} h3{margin:2px 0 6px;font-size:17px} h3 span{font-weight:normal;color:#7a6b60;font-size:15px}
+audio{width:100%} .med{font-size:14px;color:#6b5f55;margin:6px 0} .notas label{margin-right:10px;font-size:15px} textarea{width:100%;min-height:40px;font-size:15px}
+#barra{position:sticky;top:0;background:#f4f1ec;padding:8px 0;border-bottom:1px solid #e3dccf;z-index:2} button{font-size:16px;padding:8px 14px;border-radius:8px;border:1px solid #bfb3a3;background:#fff;cursor:pointer}
+#saida{width:100%;min-height:80px;font-size:13px}</style></head><body>
+<h1>Vozes · rodada 3 (24 áudios)</h1>
+<p><b>O que mudou depois das suas notas da rodada 2:</b> só as 8 vozes com nota 0,85 ou mais; saiu o ajuste "calma" (o pior); ficaram "expressiva" (o melhor) e "natural";
+duas variantes novas <b>com pausa de gente</b> entre as frases (1,3 s; antes era 0,45 s); cada frase vai sem pontuação, para não ler "ponto"; cada áudio foi conferido e refeito se faltou palavra.
+Mesma frase da rodada 2, para comparar.</p>
+<div id="barra"><button onclick="salvar()">💾 Salvar minhas notas (arquivo em Downloads)</button> <button onclick="copiar()">📋 Copiar</button> <span id="ok"></span>
+<textarea id="saida" readonly placeholder="aqui aparece o que você marcou (copie se o arquivo não salvar)"></textarea></div>
+<div class="grade"><div class="card"><h3>001 · Tammy Grit <span>(feminina, expressiva)</span></h3>
+<audio controls preload="none" src="voz3_001.wav"></audio>
+<p class="med">pausa entre frases 0.45 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n1" value="1.0" data-n="1"> melhor</label><label><input type="radio" name="n1" value="0.75" data-n="1"> boa</label><label><input type="radio" name="n1" value="0.4" data-n="1"> mais ou menos</label><label><input type="radio" name="n1" value="0.0" data-n="1"> ruim</label></div>
+<textarea data-c="1" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>002 · Tammy Grit <span>(feminina, expressiva pausada)</span></h3>
+<audio controls preload="none" src="voz3_002.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n2" value="1.0" data-n="2"> melhor</label><label><input type="radio" name="n2" value="0.75" data-n="2"> boa</label><label><input type="radio" name="n2" value="0.4" data-n="2"> mais ou menos</label><label><input type="radio" name="n2" value="0.0" data-n="2"> ruim</label></div>
+<textarea data-c="2" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>003 · Tammy Grit <span>(feminina, natural pausada)</span></h3>
+<audio controls preload="none" src="voz3_003.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n3" value="1.0" data-n="3"> melhor</label><label><input type="radio" name="n3" value="0.75" data-n="3"> boa</label><label><input type="radio" name="n3" value="0.4" data-n="3"> mais ou menos</label><label><input type="radio" name="n3" value="0.0" data-n="3"> ruim</label></div>
+<textarea data-c="3" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>004 · Aaron Dreschner <span>(masculina, expressiva)</span></h3>
+<audio controls preload="none" src="voz3_004.wav"></audio>
+<p class="med">pausa entre frases 0.45 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n4" value="1.0" data-n="4"> melhor</label><label><input type="radio" name="n4" value="0.75" data-n="4"> boa</label><label><input type="radio" name="n4" value="0.4" data-n="4"> mais ou menos</label><label><input type="radio" name="n4" value="0.0" data-n="4"> ruim</label></div>
+<textarea data-c="4" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>005 · Aaron Dreschner <span>(masculina, expressiva pausada)</span></h3>
+<audio controls preload="none" src="voz3_005.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n5" value="1.0" data-n="5"> melhor</label><label><input type="radio" name="n5" value="0.75" data-n="5"> boa</label><label><input type="radio" name="n5" value="0.4" data-n="5"> mais ou menos</label><label><input type="radio" name="n5" value="0.0" data-n="5"> ruim</label></div>
+<textarea data-c="5" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>006 · Aaron Dreschner <span>(masculina, natural pausada)</span></h3>
+<audio controls preload="none" src="voz3_006.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n6" value="1.0" data-n="6"> melhor</label><label><input type="radio" name="n6" value="0.75" data-n="6"> boa</label><label><input type="radio" name="n6" value="0.4" data-n="6"> mais ou menos</label><label><input type="radio" name="n6" value="0.0" data-n="6"> ruim</label></div>
+<textarea data-c="6" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>007 · Asya Anara <span>(feminina, expressiva)</span></h3>
+<audio controls preload="none" src="voz3_007.wav"></audio>
+<p class="med">pausa entre frases 0.45 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n7" value="1.0" data-n="7"> melhor</label><label><input type="radio" name="n7" value="0.75" data-n="7"> boa</label><label><input type="radio" name="n7" value="0.4" data-n="7"> mais ou menos</label><label><input type="radio" name="n7" value="0.0" data-n="7"> ruim</label></div>
+<textarea data-c="7" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>008 · Asya Anara <span>(feminina, expressiva pausada)</span></h3>
+<audio controls preload="none" src="voz3_008.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n8" value="1.0" data-n="8"> melhor</label><label><input type="radio" name="n8" value="0.75" data-n="8"> boa</label><label><input type="radio" name="n8" value="0.4" data-n="8"> mais ou menos</label><label><input type="radio" name="n8" value="0.0" data-n="8"> ruim</label></div>
+<textarea data-c="8" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>009 · Asya Anara <span>(feminina, natural pausada)</span></h3>
+<audio controls preload="none" src="voz3_009.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n9" value="1.0" data-n="9"> melhor</label><label><input type="radio" name="n9" value="0.75" data-n="9"> boa</label><label><input type="radio" name="n9" value="0.4" data-n="9"> mais ou menos</label><label><input type="radio" name="n9" value="0.0" data-n="9"> ruim</label></div>
+<textarea data-c="9" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>010 · Zofija Kendrick <span>(feminina, expressiva)</span></h3>
+<audio controls preload="none" src="voz3_010.wav"></audio>
+<p class="med">pausa entre frases 0.45 s · palavras certas 98% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n10" value="1.0" data-n="10"> melhor</label><label><input type="radio" name="n10" value="0.75" data-n="10"> boa</label><label><input type="radio" name="n10" value="0.4" data-n="10"> mais ou menos</label><label><input type="radio" name="n10" value="0.0" data-n="10"> ruim</label></div>
+<textarea data-c="10" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>011 · Zofija Kendrick <span>(feminina, expressiva pausada)</span></h3>
+<audio controls preload="none" src="voz3_011.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n11" value="1.0" data-n="11"> melhor</label><label><input type="radio" name="n11" value="0.75" data-n="11"> boa</label><label><input type="radio" name="n11" value="0.4" data-n="11"> mais ou menos</label><label><input type="radio" name="n11" value="0.0" data-n="11"> ruim</label></div>
+<textarea data-c="11" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>012 · Zofija Kendrick <span>(feminina, natural pausada)</span></h3>
+<audio controls preload="none" src="voz3_012.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 98% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n12" value="1.0" data-n="12"> melhor</label><label><input type="radio" name="n12" value="0.75" data-n="12"> boa</label><label><input type="radio" name="n12" value="0.4" data-n="12"> mais ou menos</label><label><input type="radio" name="n12" value="0.0" data-n="12"> ruim</label></div>
+<textarea data-c="12" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>013 · Baldur Sanjin <span>(masculina, expressiva)</span></h3>
+<audio controls preload="none" src="voz3_013.wav"></audio>
+<p class="med">pausa entre frases 0.45 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n13" value="1.0" data-n="13"> melhor</label><label><input type="radio" name="n13" value="0.75" data-n="13"> boa</label><label><input type="radio" name="n13" value="0.4" data-n="13"> mais ou menos</label><label><input type="radio" name="n13" value="0.0" data-n="13"> ruim</label></div>
+<textarea data-c="13" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>014 · Baldur Sanjin <span>(masculina, expressiva pausada)</span></h3>
+<audio controls preload="none" src="voz3_014.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n14" value="1.0" data-n="14"> melhor</label><label><input type="radio" name="n14" value="0.75" data-n="14"> boa</label><label><input type="radio" name="n14" value="0.4" data-n="14"> mais ou menos</label><label><input type="radio" name="n14" value="0.0" data-n="14"> ruim</label></div>
+<textarea data-c="14" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>015 · Baldur Sanjin <span>(masculina, natural pausada)</span></h3>
+<audio controls preload="none" src="voz3_015.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n15" value="1.0" data-n="15"> melhor</label><label><input type="radio" name="n15" value="0.75" data-n="15"> boa</label><label><input type="radio" name="n15" value="0.4" data-n="15"> mais ou menos</label><label><input type="radio" name="n15" value="0.0" data-n="15"> ruim</label></div>
+<textarea data-c="15" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>016 · Nova Hogarth <span>(feminina, expressiva)</span></h3>
+<audio controls preload="none" src="voz3_016.wav"></audio>
+<p class="med">pausa entre frases 0.45 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n16" value="1.0" data-n="16"> melhor</label><label><input type="radio" name="n16" value="0.75" data-n="16"> boa</label><label><input type="radio" name="n16" value="0.4" data-n="16"> mais ou menos</label><label><input type="radio" name="n16" value="0.0" data-n="16"> ruim</label></div>
+<textarea data-c="16" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>017 · Nova Hogarth <span>(feminina, expressiva pausada)</span></h3>
+<audio controls preload="none" src="voz3_017.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n17" value="1.0" data-n="17"> melhor</label><label><input type="radio" name="n17" value="0.75" data-n="17"> boa</label><label><input type="radio" name="n17" value="0.4" data-n="17"> mais ou menos</label><label><input type="radio" name="n17" value="0.0" data-n="17"> ruim</label></div>
+<textarea data-c="17" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>018 · Nova Hogarth <span>(feminina, natural pausada)</span></h3>
+<audio controls preload="none" src="voz3_018.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n18" value="1.0" data-n="18"> melhor</label><label><input type="radio" name="n18" value="0.75" data-n="18"> boa</label><label><input type="radio" name="n18" value="0.4" data-n="18"> mais ou menos</label><label><input type="radio" name="n18" value="0.0" data-n="18"> ruim</label></div>
+<textarea data-c="18" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>019 · Narelle Moon <span>(feminina, expressiva)</span></h3>
+<audio controls preload="none" src="voz3_019.wav"></audio>
+<p class="med">pausa entre frases 0.45 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n19" value="1.0" data-n="19"> melhor</label><label><input type="radio" name="n19" value="0.75" data-n="19"> boa</label><label><input type="radio" name="n19" value="0.4" data-n="19"> mais ou menos</label><label><input type="radio" name="n19" value="0.0" data-n="19"> ruim</label></div>
+<textarea data-c="19" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>020 · Narelle Moon <span>(feminina, expressiva pausada)</span></h3>
+<audio controls preload="none" src="voz3_020.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n20" value="1.0" data-n="20"> melhor</label><label><input type="radio" name="n20" value="0.75" data-n="20"> boa</label><label><input type="radio" name="n20" value="0.4" data-n="20"> mais ou menos</label><label><input type="radio" name="n20" value="0.0" data-n="20"> ruim</label></div>
+<textarea data-c="20" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>021 · Narelle Moon <span>(feminina, natural pausada)</span></h3>
+<audio controls preload="none" src="voz3_021.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n21" value="1.0" data-n="21"> melhor</label><label><input type="radio" name="n21" value="0.75" data-n="21"> boa</label><label><input type="radio" name="n21" value="0.4" data-n="21"> mais ou menos</label><label><input type="radio" name="n21" value="0.0" data-n="21"> ruim</label></div>
+<textarea data-c="21" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>022 · Luis Moray <span>(masculina, expressiva)</span></h3>
+<audio controls preload="none" src="voz3_022.wav"></audio>
+<p class="med">pausa entre frases 0.45 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n22" value="1.0" data-n="22"> melhor</label><label><input type="radio" name="n22" value="0.75" data-n="22"> boa</label><label><input type="radio" name="n22" value="0.4" data-n="22"> mais ou menos</label><label><input type="radio" name="n22" value="0.0" data-n="22"> ruim</label></div>
+<textarea data-c="22" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>023 · Luis Moray <span>(masculina, expressiva pausada)</span></h3>
+<audio controls preload="none" src="voz3_023.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n23" value="1.0" data-n="23"> melhor</label><label><input type="radio" name="n23" value="0.75" data-n="23"> boa</label><label><input type="radio" name="n23" value="0.4" data-n="23"> mais ou menos</label><label><input type="radio" name="n23" value="0.0" data-n="23"> ruim</label></div>
+<textarea data-c="23" placeholder="comentário (o que errou, o que gostou)"></textarea></div><div class="card"><h3>024 · Luis Moray <span>(masculina, natural pausada)</span></h3>
+<audio controls preload="none" src="voz3_024.wav"></audio>
+<p class="med">pausa entre frases 1.3 s · palavras certas 100% · sem 'ponto'</p>
+<div class="notas"><label><input type="radio" name="n24" value="1.0" data-n="24"> melhor</label><label><input type="radio" name="n24" value="0.75" data-n="24"> boa</label><label><input type="radio" name="n24" value="0.4" data-n="24"> mais ou menos</label><label><input type="radio" name="n24" value="0.0" data-n="24"> ruim</label></div>
+<textarea data-c="24" placeholder="comentário (o que errou, o que gostou)"></textarea></div></div>
+<script>
+function notas(){const o={};document.querySelectorAll('input[type=radio]:checked').forEach(e=>{o[e.dataset.n]=o[e.dataset.n]||{};o[e.dataset.n].nota=e.value;});
+ document.querySelectorAll('textarea[data-c]').forEach(e=>{if(e.value.trim()){o[e.dataset.c]=o[e.dataset.c]||{};o[e.dataset.c].comentario=e.value;}});return o;}
+function atualizar(){document.getElementById('saida').value=JSON.stringify(notas(),null,1);}
+document.addEventListener('input',atualizar);document.addEventListener('change',atualizar);
+function salvar(){atualizar();const b=new Blob([document.getElementById('saida').value],{type:'application/json'});const a=document.createElement('a');
+ a.href=URL.createObjectURL(b);a.download='VOZES_RODADA3_NOTAS.json';document.body.appendChild(a);a.click();document.getElementById('ok').textContent='salvo: VOZES_RODADA3_NOTAS.json em Downloads';}
+function copiar(){atualizar();const t=document.getElementById('saida');t.select();try{document.execCommand('copy');document.getElementById('ok').textContent='copiado';}catch(e){}}
+</script><!-- AVAL_ADDON_INICIO -->
+<style>
+#aval-barra{position:fixed;right:12px;bottom:12px;z-index:99;background:#fffdf9;border:1px solid #d9cfc0;border-radius:12px;padding:8px 10px;
+ box-shadow:0 2px 10px rgba(0,0,0,.12);font:15px Segoe UI,Arial,sans-serif;max-width:340px}
+#aval-barra button{font-size:15px;padding:6px 10px;border-radius:8px;border:1px solid #bfb3a3;background:#fff;cursor:pointer;margin:2px}
+#aval-barra .info{font-size:13px;color:#6b5f55;margin-top:4px}
+.aval-mic{font-size:15px;padding:4px 9px;border-radius:8px;border:1px solid #bfb3a3;background:#fff;cursor:pointer;margin:4px 0}
+.aval-mic.gravando{background:#f6d5cf;border-color:#c4776a}
+.aval-voz audio{width:100%;height:32px;margin-top:4px}
+</style>
+<div id="aval-barra"><b>Suas notas</b> <span id="aval-estado">salvas neste navegador</span><br>
+ <button onclick="AVAL.salvarPagina()" title="Grava uma cópia desta página COM as suas notas e gravações dentro. É esse arquivo que você manda de volta.">📄 Salvar página com as notas</button>
+ <button onclick="AVAL.limpar()" title="Apaga as notas guardadas neste navegador">🧹</button>
+ <div class="info">🎤 em cada comentário: fale a sua opinião (opcional). O arquivo salvo vai para a pasta Downloads.</div></div>
+<script>
+const AVAL=(function(){
+ const CH='aval:'+location.pathname;
+ const campos=()=>[...document.querySelectorAll('textarea,select,input[type=radio],input[type=checkbox],input[type=number],input[type=text]')]
+   .filter(e=>!e.closest('#aval-barra')&&e.id!=='saida'&&!e.readOnly);
+ const chave=(e,i)=>e.type==='radio'?('r:'+e.name+':'+e.value):('c:'+i);
+ let vozes={};
+ function guardar(){const o={};campos().forEach((e,i)=>{const k=chave(e,i);
+   if(e.type==='radio'||e.type==='checkbox')o[k]=e.checked;else o[k]=e.value;});
+   try{localStorage.setItem(CH,JSON.stringify({campos:o,vozes}));document.getElementById('aval-estado').textContent='salvas neste navegador ✓ '+new Date().toLocaleTimeString();}
+   catch(err){document.getElementById('aval-estado').textContent='não deu para guardar no navegador: use 📄 Salvar página';}}
+ function restaurar(){let d=null;try{d=JSON.parse(localStorage.getItem(CH)||'null');}catch(e){}
+   if(!d)return; vozes=d.vozes||{};
+   campos().forEach((e,i)=>{const k=chave(e,i);if(!(k in d.campos))return;
+     if(e.type==='radio'||e.type==='checkbox')e.checked=!!d.campos[k];else if(!e.value)e.value=d.campos[k];});
+   for(const id in vozes)mostrarVoz(id,vozes[id]);
+   document.querySelectorAll('textarea,select,input').forEach(e=>e.dispatchEvent(new Event('change',{bubbles:true})));}
+ function mostrarVoz(id,url){const box=document.querySelector('[data-aval-voz="'+id+'"]');if(!box)return;
+   box.innerHTML='<audio controls src="'+url+'"></audio>';}
+ function microfones(){const tas=[...document.querySelectorAll('textarea')].filter(t=>!t.closest('#aval-barra')&&t.id!=='saida'&&!t.readOnly);
+   tas.forEach((t,i)=>{if(t.dataset.avalMic)return;t.dataset.avalMic=i;
+     const b=document.createElement('button');b.type='button';b.className='aval-mic';b.textContent='🎤 falar';
+     const box=document.createElement('div');box.className='aval-voz';box.dataset.avalVoz=i;
+     t.after(b,box);b.onclick=()=>gravar(t,b,i);});}
+ let rec=null,dit=null;
+ async function gravar(t,b,i){
+   if(rec&&rec.state==='recording'){rec.stop();if(dit)try{dit.stop();}catch(e){}return;}
+   let fluxo;try{fluxo=await navigator.mediaDevices.getUserMedia({audio:true});}
+   catch(e){alert('O navegador não deixou usar o microfone ('+e.name+'). Você pode escrever normalmente.');return;}
+   const pedacos=[];rec=new MediaRecorder(fluxo);rec.ondataavailable=ev=>pedacos.push(ev.data);
+   rec.onstop=()=>{fluxo.getTracks().forEach(x=>x.stop());b.classList.remove('gravando');b.textContent='🎤 falar';
+     const blob=new Blob(pedacos,{type:rec.mimeType||'audio/webm'});const fr=new FileReader();
+     fr.onload=()=>{vozes[i]=fr.result;mostrarVoz(i,fr.result);guardar();};fr.readAsDataURL(blob);};
+   rec.start();b.classList.add('gravando');b.textContent='⏹ parar';
+   const SR=window.SpeechRecognition||window.webkitSpeechRecognition;   // ditado: so se o navegador souber
+   if(SR){try{dit=new SR();dit.lang='pt-BR';dit.continuous=true;dit.interimResults=false;
+     dit.onresult=ev=>{for(let k=ev.resultIndex;k<ev.results.length;k++)if(ev.results[k].isFinal){
+       t.value=(t.value?t.value+' ':'')+ev.results[k][0].transcript.trim();t.dispatchEvent(new Event('input',{bubbles:true}));}};
+     dit.start();}catch(e){dit=null;}}}
+ function salvarPagina(){guardar();
+   const copia=document.documentElement.cloneNode(true);
+   const orig=campos(),cop=[...copia.querySelectorAll('textarea,select,input[type=radio],input[type=checkbox],input[type=number],input[type=text]')]
+     .filter(e=>!e.closest('#aval-barra')&&e.id!=='saida'&&!e.readOnly);
+   cop.forEach((e,i)=>{const o=orig[i];if(!o)return;
+     if(e.tagName==='TEXTAREA')e.textContent=o.value;
+     else if(e.tagName==='SELECT'){[...e.options].forEach((op,j)=>{if(j===o.selectedIndex)op.setAttribute('selected','');else op.removeAttribute('selected');});}
+     else if(e.type==='radio'||e.type==='checkbox'){if(o.checked)e.setAttribute('checked','');else e.removeAttribute('checked');}
+     else e.setAttribute('value',o.value);});
+   const s=copia.querySelector('#saida');if(s&&document.getElementById('saida'))s.textContent=document.getElementById('saida').value;
+   const html='<!doctype html>\n'+copia.outerHTML;
+   const nome=(location.pathname.split('/').pop()||'pagina.html').replace(/(_COM_NOTAS)?\.html?$/i,'')+'_COM_NOTAS.html';
+   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download=nome;document.body.appendChild(a);a.click();
+   document.getElementById('aval-estado').textContent='salvo: '+nome+' (pasta Downloads)';}
+ function limpar(){if(confirm('Apagar as notas guardadas neste navegador? (o que já está na página continua)')){localStorage.removeItem(CH);vozes={};document.getElementById('aval-estado').textContent='apagadas do navegador';}}
+ document.addEventListener('input',guardar);document.addEventListener('change',e=>{if(e.isTrusted)guardar();});
+ window.addEventListener('load',()=>{microfones();restaurar();});
+ if(document.readyState!=='loading'){microfones();restaurar();}
+ return {salvarPagina,limpar};})();
+</script>
+<!-- AVAL_ADDON_FIM -->
+</body></html>
