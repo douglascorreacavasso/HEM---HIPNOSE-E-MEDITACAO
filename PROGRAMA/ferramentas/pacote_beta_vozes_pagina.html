@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HIPNO-LAB · __TITULO__</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#f4f1ec;color:#2f2a26;margin:0;padding:16px;font-size:17px;line-height:1.4}
+main{max-width:1200px;margin:auto}
+h1{font-size:24px;margin:4px 0 8px}
+.frase{background:#fffdf9;border-left:4px solid #8a6d4b;padding:8px 12px;border-radius:8px;font-style:italic}
+#quem{background:#fffdf9;border:1px solid #e3dccf;border-radius:12px;padding:10px 12px;margin:12px 0}
+#quem input{font-size:17px;padding:8px;border:1px solid #bfb3a3;border-radius:8px;width:min(340px,100%)}
+#quem textarea{width:100%;min-height:50px;font-size:16px;margin-top:6px}
+#barra{position:sticky;top:0;background:#f4f1ec;padding:8px 0;border-bottom:1px solid #e3dccf;z-index:2;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font-size:16px;padding:9px 14px;border-radius:9px;border:1px solid #bfb3a3;background:#fff;cursor:pointer;min-height:44px}
+button.principal{background:#2f6b4f;color:#fff;border-color:#2f6b4f;font-weight:600}
+#conta{font-size:15px;color:#6b5f55}
+#msg{font-size:15px;color:#2f6b4f;width:100%}
+#msg.erro{color:#a2392b}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-top:12px}
+.card{background:#fffdf9;border:1px solid #e3dccf;border-radius:12px;padding:10px 12px}
+.card.feminina{border-left:4px solid #c46a9a}.card.masculina{border-left:4px solid #5b6bb5}
+.card.feito{box-shadow:0 0 0 2px #2f6b4f55}
+h3{margin:2px 0 6px;font-size:17px} h3 span{font-weight:normal;color:#7a6b60;font-size:14px}
+audio{width:100%;margin:4px 0}
+.marcas{display:flex;flex-wrap:wrap;gap:4px 12px;margin:4px 0}
+.marcas label{font-size:16px;padding:4px 0;cursor:pointer}
+.marcas input{width:20px;height:20px;vertical-align:-4px}
+textarea{width:100%;min-height:44px;font-size:16px;font-family:inherit;border:1px solid #d9cfc0;border-radius:8px;padding:6px}
+#caixa{display:none;width:100%;min-height:160px;font:13px ui-monospace,Consolas,monospace;margin-top:6px}
+footer{font-size:13px;color:#8a7d70;margin:24px 0 8px}
+@media (max-width:700px){body{padding:10px}.grade{grid-template-columns:1fr}h1{font-size:20px}#barra{position:static}}
+</style></head><body><main>
+<h1>HIPNO-LAB · __TITULO__</h1>
+<p>__SOBRE__</p>
+<p>Todas leem a mesma frase:</p>
+<p class="frase">__FRASE__</p>
+<p><b>Como avaliar:</b> ouça cada áudio, marque <b>melhor</b>, <b>boa</b>, <b>mais ou menos</b> ou <b>ruim</b> e, se quiser, escreva um comentário.
+Pode avaliar só alguns. As notas ficam guardadas neste navegador; pode fechar e voltar depois.
+No fim, ponha o seu nome e clique em <b>Enviar avaliação</b>.</p>
+
+<div id="quem"><label><b>Seu nome:</b> <input id="avaliador" autocomplete="name" placeholder="como o Douglas te chama"></label>
+<br><label>Comentário geral (opcional):<textarea id="geral" placeholder="o que achou do conjunto, qual voz usaria numa sessão de hipnose..."></textarea></label></div>
+
+<div id="barra">
+ <button class="principal" id="enviar" type="button">📤 Enviar avaliação</button>
+ <button id="zap" type="button">💬 Copiar para o WhatsApp</button>
+ <a id="baixarDeNovo" style="display:none;font-size:15px;padding:8px 4px" href="#">⬇ Baixar o arquivo</a>
+ <span id="conta"></span>
+ <div id="msg" role="status"></div>
+ <textarea id="caixa" readonly></textarea>
+</div>
+
+<div class="grade">
+__CARDS__
+</div>
+<footer>Pacote portátil do HIPNO-LAB, rodada __RODADA__, gerado em __GERADO__. Funciona sem internet e sem instalar nada.</footer>
+</main>
+<script>
+(function(){
+"use strict";
+var RODADA=__RODADA__, TOTAL=__TOTAL__, MARCAS=__MARCAS__, ITENS=__ITENS__;
+var CHAVE="hipnolab_beta_rodada"+RODADA;
+function $(s){return document.querySelector(s);}
+function marcaDe(n){var r=document.querySelector('input[name="m'+n+'"]:checked');return r?r.value:"";}
+function comentarioDe(n){var t=document.querySelector('textarea[data-c="'+n+'"]');return t?t.value.trim():"";}
+function coletar(){
+  var itens=[];
+  ITENS.forEach(function(it){var m=marcaDe(it.n),c=comentarioDe(it.n);
+    if(m||c)itens.push({n:it.n,voz:it.voz,genero:it.genero,ajuste:it.ajuste,arquivo:it.arquivo,marca:m||"sem nota",nota:m?MARCAS[m]:null,comentario:c});});
+  return {formato:"HIPNOLAB_AVALIACAO_V1",programa:"HIPNO-LAB",rodada:RODADA,avaliador:$("#avaliador").value.trim(),
+    quando:new Date().toISOString(),navegador:navigator.userAgent,geral:$("#geral").value.trim(),total:TOTAL,itens:itens};
+}
+function dd(n){return (n<10?"00":n<100?"0":"")+n;}
+function texto(d){
+  var L=["HIPNO-LAB · avaliação das vozes · rodada "+d.rodada,"Avaliador: "+(d.avaliador||"(sem nome)"),
+    "Data: "+new Date(d.quando).toLocaleString("pt-BR"),"Avaliados: "+d.itens.filter(function(x){return x.nota!==null;}).length+" de "+d.total,""];
+  d.itens.forEach(function(x){L.push("#"+dd(x.n)+" "+x.voz+" ("+x.ajuste+"): "+x.marca+(x.comentario?" — "+x.comentario.replace(/\s+/g," "):""));});
+  if(!d.itens.length)L.push("(nada avaliado ainda)");
+  if(d.geral)L.push("","Comentário geral: "+d.geral.replace(/\s+/g," "));
+  L.push("","(fim da avaliação HIPNO-LAB rodada "+d.rodada+")");
+  return L.join("\n");
+}
+function guardar(){
+  try{var d=coletar();localStorage.setItem(CHAVE,JSON.stringify({avaliador:d.avaliador,geral:d.geral,itens:d.itens}));}catch(e){}
+  conta();
+}
+function restaurar(){
+  var d=null;try{d=JSON.parse(localStorage.getItem(CHAVE)||"null");}catch(e){}
+  if(!d)return;
+  if(d.avaliador)$("#avaliador").value=d.avaliador;
+  if(d.geral)$("#geral").value=d.geral;
+  (d.itens||[]).forEach(function(x){
+    if(x.nota!==null){var r=document.querySelector('input[name="m'+x.n+'"][value="'+x.marca+'"]');if(r)r.checked=true;}
+    var t=document.querySelector('textarea[data-c="'+x.n+'"]');if(t&&x.comentario)t.value=x.comentario;});
+}
+function conta(){
+  var f=0;ITENS.forEach(function(it){var c=document.querySelector('.card[data-n="'+it.n+'"]');var ok=!!marcaDe(it.n);if(ok)f++;if(c)c.classList.toggle("feito",ok);});
+  $("#conta").textContent="Avaliados: "+f+" de "+TOTAL;
+}
+function msg(t,erro){var m=$("#msg");m.textContent=t;m.className=erro?"erro":"";}
+function precisaNome(){
+  if($("#avaliador").value.trim())return false;
+  msg("Escreva o seu nome no alto da página antes de enviar.",true);$("#avaliador").focus();return true;
+}
+function nomeArquivo(d){
+  var n=(d.avaliador||"sem_nome").normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^A-Za-z0-9]+/g,"_").replace(/^_|_$/g,"")||"sem_nome";
+  var t=new Date().toISOString().slice(0,16).replace(/[-:]/g,"").replace("T","_");
+  return "AVALIACAO_HIPNOLAB_rodada"+d.rodada+"_"+n+"_"+t+".txt";
+}
+function conteudoArquivo(d){
+  return texto(d)+"\n\n----- DADOS PARA O PROGRAMA DO DOUGLAS (nao apague) -----\n"+JSON.stringify(d,null,1)+"\n----- FIM DOS DADOS -----\n";
+}
+function baixar(nome,conteudo){
+  var blob=new Blob(["﻿"+conteudo],{type:"text/plain;charset=utf-8"});
+  if(window.navigator&&navigator.msSaveOrOpenBlob){navigator.msSaveOrOpenBlob(blob,nome);return;}
+  var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=nome;a.rel="noopener";
+  document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},4000);
+}
+function mostrarCaixa(t){var c=$("#caixa");c.value=t;c.style.display="block";}
+function linkBaixar(nome,conteudo){
+  var a=$("#baixarDeNovo");if(a.href&&a.href.indexOf("blob:")===0)URL.revokeObjectURL(a.href);
+  a.href=URL.createObjectURL(new Blob(["﻿"+conteudo],{type:"text/plain;charset=utf-8"}));a.download=nome;a.style.display="inline-block";
+}
+$("#enviar").addEventListener("click",function(){
+  if(precisaNome())return;
+  var d=coletar(),nome=nomeArquivo(d),cont=conteudoArquivo(d);
+  window.__ultimoEnvio={nome:nome,conteudo:cont};
+  linkBaixar(nome,cont);mostrarCaixa(texto(d));
+  var celular=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  try{
+    if(celular&&navigator.canShare&&window.File){
+      var f=new File([cont],nome,{type:"text/plain"});
+      if(navigator.canShare({files:[f]})){
+        msg("Escolha o WhatsApp (ou e-mail) e mande para o Douglas. Se a tela de compartilhar não abrir, toque em \"Baixar o arquivo\".");
+        navigator.share({files:[f],title:"Avaliação HIPNO-LAB",text:"Avaliação das vozes, rodada "+RODADA}).then(function(){msg("Enviado. Obrigado!");},
+          function(){baixar(nome,cont);msg("Arquivo salvo em Downloads: "+nome+". Mande esse arquivo para o Douglas.");});
+        return;
+      }
+    }
+  }catch(e){}
+  baixar(nome,cont);
+  msg("Arquivo salvo em Downloads: "+nome+". Mande esse arquivo para o Douglas (WhatsApp, e-mail...). Se não apareceu, use \"Copiar para o WhatsApp\".");
+  mostrarCaixa(texto(d));
+});
+$("#zap").addEventListener("click",function(){
+  if(precisaNome())return;
+  var t=texto(coletar());mostrarCaixa(t);window.__ultimoTexto=t;
+  var c=$("#caixa"),ok=false;
+  function feito(){msg("Copiado. Abra a conversa com o Douglas no WhatsApp e cole (segure o dedo > Colar, ou Ctrl+V).");}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(t).then(feito,function(){c.select();try{ok=document.execCommand("copy");}catch(e){}
+      if(ok)feito();else msg("Não deu para copiar sozinho: selecione o texto da caixa abaixo e copie.",true);});
+  }else{c.select();try{ok=document.execCommand("copy");}catch(e){}
+    if(ok)feito();else msg("Não deu para copiar sozinho: selecione o texto da caixa abaixo e copie.",true);}
+});
+document.addEventListener("play",function(e){document.querySelectorAll("audio").forEach(function(a){if(a!==e.target)a.pause();});},true);
+document.addEventListener("change",guardar);
+document.addEventListener("input",guardar);
+restaurar();conta();
+window.HIPNOLAB={coletar:coletar,texto:texto,conteudoArquivo:conteudoArquivo,nomeArquivo:nomeArquivo};
+})();
+</script>
+</body></html>

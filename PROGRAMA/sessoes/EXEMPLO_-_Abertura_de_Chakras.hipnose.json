@@ -1,0 +1,77 @@
+{
+ "versao": 1,
+ "nome": "EXEMPLO - Abertura de Chakras",
+ "criada_em": "2026-07-15T04:55:53",
+ "modo": "guiado",
+ "imagem_foco": "",
+ "imagem_opacidade": 0.0,
+ "objetivo": "",
+ "frases": [
+  {
+   "texto": "Eu estou em segurança. Eu pertenço. Minha base é firme.",
+   "segundos": 3.0,
+   "respiracao": "Coerencia 5-5",
+   "chakra": "Raiz (Muladhara)",
+   "cor": "#c0392b",
+   "freq": 396.0,
+   "mantra": "",
+   "pausa": 1.5,
+   "repeticoes": 1
+  },
+  {
+   "texto": "Eu sinto. Eu crio. Eu fluo com a vida.",
+   "segundos": 3.0,
+   "respiracao": "Coerencia 5-5",
+   "chakra": "Sacro (Svadhisthana)",
+   "cor": "#e67e22",
+   "freq": 417.0,
+   "mantra": "",
+   "pausa": 1.5,
+   "repeticoes": 1
+  },
+  {
+   "texto": "Eu posso. Eu decido. Meu poder é meu.",
+   "segundos": 3.0,
+   "respiracao": "Coerencia 5-5",
+   "chakra": "Plexo Solar (Manipura)",
+   "cor": "#f1c40f",
+   "freq": 528.0,
+   "mantra": "",
+   "pausa": 1.5,
+   "repeticoes": 1
+  }
+ ],
+ "mandala": {
+  "estilo": "Mandala Lotus",
+  "paleta": "Ametista",
+  "fundo": "Succao Violeta",
+  "respiracao": "4-7-8 (relaxar)",
+  "velocidade": 0.8,
+  "rastro": false,
+  "fade": 0.0
+ },
+ "frequencia": {
+  "tipo": "binaural",
+  "faixa": "Theta 6 Hz (hipnose)",
+  "portadora": 200.0,
+  "vol": 0.25,
+  "ruido_rosa": true,
+  "vol_ruido": 0.06
+ },
+ "voz": {
+  "ativa": true,
+  "modelo": "xtts_zofija",
+  "velocidade": 100,
+  "volume": 0.9,
+  "pausa_entre_frases": 3.0,
+  "atraso_inicio": 6.0,
+  "eco": 0.2
+ },
+ "salva_em": "2026-07-15T04:55:53",
+ "mixer": {
+  "voz_dupla": 0.0,
+  "fade_in": 10.0,
+  "fade_out": 14.0
+ },
+ "nota_07dez": "Exemplo refeito em 07/12 a pedido do doug: uma voz só (Zofija, aprovada nas rodadas), vibração entrando e saindo suave, sem imagem borrada e sem rastro."
+}

@@ -1,0 +1,1120 @@
+{
+ "8025d53b3186486c": {
+  "texto": "Eu estou em segurança. Eu pertenço. Minha base é firme.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Eu estou em segurança.  Eu pertenço.  Minha base é firme.",
+  "rodada": 1
+ },
+ "ac3bdb90fcce9d4c": {
+  "texto": "Eu sinto. Eu crio. Eu fluo com a vida.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Eu sinto, eu crio, eu fluo com a vida.",
+  "rodada": 2
+ },
+ "14bc290b35408d7b": {
+  "texto": "Eu posso. Eu decido. Meu poder é meu.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Eu posso. Eu decido. Meu poder é meu.",
+  "rodada": 1
+ },
+ "c671bc7084f231a1": {
+  "texto": "Encontre uma posição confortável... e deixe o corpo ser apoiado.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Encontre uma posição confortável e deixe o corpo ser apoiado.",
+  "rodada": 1
+ },
+ "a5473363b757dbfa": {
+  "texto": "Quando estiver pronto... deixe os seus olhos se fecharem... devagar.",
+  "vel": 100,
+  "ok": false,
+  "ouvido": "Quando estiver pronto, deixe os seus olhos se fecharem devagará.",
+  "erradas": [
+   "devagar"
+  ],
+  "rodada": 3
+ },
+ "be069d810e3e5f60": {
+  "texto": "Inspire profundamente pelo nariz... [pausa 2] segure um instante... [pausa 2] e solte devagar pela boca.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Inspire profundamente pelo nariz.  Segure um instante.  E solte devagar pela boca.",
+  "rodada": 1
+ },
+ "7ae793d0aa4f0eba": {
+  "texto": "Mais uma vez... inspire... [pausa 2] e solte... deixando ir embora toda a tensão.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Mais uma vez, inspire e solte, deixando ir embora toda a tensão.",
+  "rodada": 1
+ },
+ "dc78d1e7153c81d2": {
+  "texto": "E agora deixe a respiração seguir sozinha... lenta... tranquila.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "E agora deixe a respiração seguir sozinha, lenta, tranquila.",
+  "rodada": 1
+ },
+ "ff340f497fbeb0fd": {
+  "texto": "Sinta a sua testa relaxar... os olhos ficam pesados... e soltos.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Sinta a sua testa relaxar, os olhos ficam pesados e soltos.",
+  "rodada": 1
+ },
+ "f9f5c502552a6352": {
+  "texto": "A mandíbula se solta... a língua descansa... o rosto inteiro fica em paz.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "A mandíbula se solta, a língua descansa, o rosto inteiro fica em paz.",
+  "rodada": 1
+ },
+ "20b11af5021e96e0": {
+  "texto": "Os ombros caem... pesados... como se alguém tirasse um peso deles.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Os ombros caem, pesados, como se alguém tirasse um peso deles.",
+  "rodada": 1
+ },
+ "900ffbde60292d72": {
+  "texto": "Os braços relaxam... até as pontas dos dedos... quentes e pesados.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Os braços relaxam até as pontas dos dedos, quentes e pesados.",
+  "rodada": 1
+ },
+ "7d2f6cf887ce2713": {
+  "texto": "O peito se abre... a barriga se solta... a cada respiração.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "O peito se abre, a barriga se solta a cada respiração.",
+  "rodada": 1
+ },
+ "b28a6ff78fe4cb15": {
+  "texto": "As pernas relaxam... os joelhos... as panturrilhas... até a sola dos pés.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "As pernas relaxam, os joelhos, as panturrilhas, até a sola dos pés.",
+  "rodada": 1
+ },
+ "bbd6c4f6933ad3c2": {
+  "texto": "Agora imagine uma escada à sua frente... com dez degraus... descendo para um lugar de calma.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora imagine uma escada à sua frente, com 10 degraus, descendo para um lugar de calma.",
+  "rodada": 1
+ },
+ "61d6aa0687c4011e": {
+  "texto": "A cada degrau... você vai duas vezes mais fundo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "a cada degrau.  Você vai duas vezes mais fundo.",
+  "rodada": 1
+ },
+ "9535de2ccca9c6cd": {
+  "texto": "Dez... [pausa 1.5] nove... [pausa 1.5] oito... cada vez mais leve.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "10  9  8  Cada vez mais leve",
+  "rodada": 1
+ },
+ "9afdfba06adb3e15": {
+  "texto": "Sete... [pausa 1.5] seis... [pausa 1.5] cinco... mais fundo... e mais fundo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Sete  Seis  Cinco  Mais fundo  E mais fundo",
+  "rodada": 1
+ },
+ "d4e3a30e6a759180": {
+  "texto": "Quatro... [pausa 1.5] três... [pausa 1.5] dois...",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "4  3  2",
+  "rodada": 1
+ },
+ "cd273197d4ae6095": {
+  "texto": "Um... [pausa 2] profundamente relaxado.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "1. Profundamente relaxado.",
+  "rodada": 1
+ },
+ "3ad6c1d2ee2b76e2": {
+  "texto": "Você chega a um lugar seguro... só seu... onde tudo está bem.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você chega a um lugar seguro, só seu, onde tudo está bem.",
+  "rodada": 1
+ },
+ "1ccaca79bca6484f": {
+  "texto": "Perceba as cores... os sons... a temperatura... e fique aqui um momento.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Perceba as cores, os sons, a temperatura e fique aqui um momento.",
+  "rodada": 1
+ },
+ "07f399810b5b1361": {
+  "texto": "Agora a sua mente está aberta... receptiva... e cada palavra entra fundo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora, a sua mente está aberta, receptiva e cada palavra entra fundo.",
+  "rodada": 1
+ },
+ "546a15354cc2fb25": {
+  "texto": "Tudo o que é bom para você... se fortalece agora... dentro de você.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Tudo o que é bom para você se fortalece agora dentro de você.",
+  "rodada": 1
+ },
+ "3975ef476ac46ac0": {
+  "texto": "A cada dia... você confia mais em si... e age com clareza.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "A cada dia, você confia mais em si e age com clareza.",
+  "rodada": 1
+ },
+ "d69ff5469b843b6c": {
+  "texto": "Agora junte, de leve, o polegar e o indicador.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora junte, de leve, o polegar e o indicador.",
+  "rodada": 1
+ },
+ "0b98ca82506f9d95": {
+  "texto": "Sempre que fizer este gesto... esta calma... e esta força... voltam para você.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Sempre que fizer este gesto, esta calma e esta força, voltam para você.",
+  "rodada": 1
+ },
+ "dd3bfba7b1993681": {
+  "texto": "Solte os dedos... e guarde tudo isso dentro de você.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Solte os dedos e guarde tudo isso dentro de você.",
+  "rodada": 1
+ },
+ "897cc5b6207d7465": {
+  "texto": "Daqui a pouco eu vou contar de um a cinco... e você volta desperto e bem-disposto.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Daqui a pouco eu vou contar de 1 a 5 náluas e você volta desperto e bem disposto.",
+  "rodada": 1
+ },
+ "bb413c8c17196b00": {
+  "texto": "Um... [pausa 1.5] voltando devagar... dois... [pausa 1.5] sentindo o corpo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "1  Voltando devagar, 2  Sentindo o corpo",
+  "rodada": 1
+ },
+ "677ac0eb4f88f315": {
+  "texto": "Três... [pausa 1.5] mexa os dedos das mãos e dos pés... quatro... respire fundo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "3. Mexa os dedos das mãos e dos pés.  4. Respire fundo.",
+  "rodada": 1
+ },
+ "db3a3fa1947bcd39": {
+  "texto": "Cinco... abra os olhos... totalmente desperto... e muito bem.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "5. Abra os olhos, totalmente desperto e muito bem.",
+  "rodada": 1
+ },
+ "393a954deab8e2c8": {
+  "texto": "Agora você pode deixar tudo ir... e afundar num sono profundo... e reparador.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora você pode deixar tudo irir e afundar num sono profundo e reparador.",
+  "rodada": 1
+ },
+ "183ec7c6e7a5e9e6": {
+  "texto": "Durma tranquilo... e tudo o que recebeu hoje... continua trabalhando por você.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Durma tranquilo e tudo o que recebeu hoje.  Continua trabalhando por você.",
+  "rodada": 1
+ },
+ "44b7e2656dec0bb6": {
+  "texto": "Imagine um elevador macio e iluminado... você entra... e as portas se fecham.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Imagine um elevador macio e iluminado, você entra e as portas se fecham.",
+  "rodada": 1
+ },
+ "7c91952ad887fc93": {
+  "texto": "Ele desce devagar... e a cada andar você relaxa o dobro.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Ele desce devagar e a cada andar você relaxa o dobro.",
+  "rodada": 1
+ },
+ "8234aa570d131350": {
+  "texto": "Andar cinco... [pausa 1.5] quatro... [pausa 1.5] três... mais fundo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Andar 5, 4, 3, mais fundo.",
+  "rodada": 1
+ },
+ "cb07eff53a4ecb8f": {
+  "texto": "Dois... [pausa 1.5] um... [pausa 1.5] as portas se abrem... e você está completamente em paz.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Dois  Um  As portas se abrem  E você está completamente em paz",
+  "rodada": 1
+ },
+ "fe414bb48efb8e53": {
+  "texto": "Você está numa praia tranquila... a areia morna sob os pés.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você está numa praia tranquila, a areia morna sob os pés.",
+  "rodada": 1
+ },
+ "a45d81d7cc56afc8": {
+  "texto": "Cada onda que chega... leva um pouco da tensão embora.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Cada onda que chega leva um pouco da tensão embora.",
+  "rodada": 1
+ },
+ "1cd0843c9c8ca867": {
+  "texto": "Você conta dez passos na areia... e a cada passo fica mais leve.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você conta 10 passos na areia e a cada passo fica mais leve.",
+  "rodada": 1
+ },
+ "531e67318f9929cc": {
+  "texto": "Dez... nove... oito... sete... seis... [pausa 1] cinco... quatro... três... dois... um.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "10, 9, 8, 7, 5, 4, 3, 2, 1.",
+  "rodada": 1
+ },
+ "0dc20511d48074c5": {
+  "texto": "Cada músculo do seu corpo sabe descansar... e descansa agora.",
+  "vel": 100,
+  "ok": false,
+  "ouvido": "Cada músculo do seu corpo sabe descansar e descanse agora.",
+  "erradas": [
+   "descansa"
+  ],
+  "rodada": 3
+ },
+ "88dade32d10dae6c": {
+  "texto": "As preocupações ficam lá fora... pequenas... distantes... sem força.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "As preocupações ficam lá fora, pequenas, distantes, sem força.",
+  "rodada": 1
+ },
+ "bd67cbc219384e81": {
+  "texto": "Você merece esta paz... e ela fica com você o dia inteiro.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você merece esta paz e ela fica com você o dia inteiro.",
+  "rodada": 1
+ },
+ "45864efb2e843cfb": {
+  "texto": "O seu corpo fica pesado... afundando no colchão... confortável.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "O seu corpo fica pesado, afundando no colchão, confortável.",
+  "rodada": 1
+ },
+ "e2307d7dffe23284": {
+  "texto": "Os pensamentos ficam lentos... como nuvens passando devagar.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Os pensamentos ficam lentos, como nuvens passando devagar.",
+  "rodada": 1
+ },
+ "20b0147d7fb9a377": {
+  "texto": "Esta noite você dorme fundo... e acorda descansado e leve.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Esta noite você dorme fundo e acorda descansado e leve.",
+  "rodada": 1
+ },
+ "f04756ef8401c223": {
+  "texto": "Você se levanta por dentro... a coluna firme... o olhar tranquilo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você se levanta por dentro, a coluna firme, o olhar tranquilo.",
+  "rodada": 1
+ },
+ "31b207c7580783ef": {
+  "texto": "Você fala com calma e segurança... e as pessoas ouvem.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você fala com calma e segurança e as pessoas ouvem.",
+  "rodada": 1
+ },
+ "f20958d73fa6e145": {
+  "texto": "Os desafios viram degraus... e você sobe cada um com força.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Os desafios viram degraus e você sobe cada um com força.",
+  "rodada": 1
+ },
+ "bb3c960843061918": {
+  "texto": "A sua mente fica clara... como água parada... e cada ideia se encaixa.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "A sua mente fica clara, como água parada, e cada ideia se encaixa.",
+  "rodada": 1
+ },
+ "09b248c786dce877": {
+  "texto": "Quando você começa uma tarefa... a atenção fica nela... sem esforço.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Quando você começa uma tarefa, a atenção fica nela, sem esforço.",
+  "rodada": 1
+ },
+ "3edff0588a8acf20": {
+  "texto": "Você aprende rápido... guarda o que importa... e lembra na hora certa.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você aprende rápido, guarda o que importa e lembra na hora certa.",
+  "rodada": 1
+ },
+ "da72cc3f3b7bf19a": {
+  "texto": "Quando a ansiedade chegar... você respira fundo... e ela perde a força.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Quando a ansiedade chegar, você respira fundo e ela perde a força.",
+  "rodada": 1
+ },
+ "05a51a2172527944": {
+  "texto": "O seu corpo aprende a voltar para a calma... sozinho... cada vez mais rápido.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "o seu corpo aprende a voltar para a calma, sozinho, cada vez mais rápido.",
+  "rodada": 1
+ },
+ "de1825e70561fbf8": {
+  "texto": "Você está seguro agora... neste momento... e isso basta.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você está seguro agora, neste momento, e isso basta.",
+  "rodada": 1
+ },
+ "2b1d98c3f86ea830": {
+  "texto": "Você se olha com carinho... como olharia alguém que ama.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você se olha com carinho, como olharia alguém que ama.",
+  "rodada": 1
+ },
+ "9aa03e4b83a7c9ee": {
+  "texto": "As suas qualidades ficam mais visíveis... para você e para os outros.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "As suas qualidades ficam mais visíveis  para você e para os outros.",
+  "rodada": 1
+ },
+ "6ec060b7c1db549a": {
+  "texto": "Você é suficiente... exatamente como é... e continua crescendo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você é o suficiente, exatamente como é, e continua crescendo.",
+  "rodada": 1
+ },
+ "3c87cd1ec23b2877": {
+  "texto": "Você sente gratidão pelo que já tem... e a gratidão abre portas.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você sente gratidão pelo que já tem, e a gratidão abre portas.",
+  "rodada": 1
+ },
+ "a7e0890bf50b5253": {
+  "texto": "Você enxerga oportunidades... e age nelas com coragem.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você enxerga oportunidades e age nelas com coragem.",
+  "rodada": 1
+ },
+ "a977d605f0d19060": {
+  "texto": "A abundância flui para você... de formas simples... todos os dias.",
+  "vel": 100,
+  "ok": false,
+  "ouvido": "A abundância flui para você, de forma simples, todos os dias.",
+  "erradas": [
+   "formas"
+  ],
+  "rodada": 3
+ },
+ "230ac2430c3cb843": {
+  "texto": "As ideias chegam soltas... coloridas... e você deixa elas virem.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "As ideias chegam soltas, coloridas, e você deixa elas virem.",
+  "rodada": 1
+ },
+ "dbc5f04483817fe2": {
+  "texto": "A sua mente brinca... combina... e cria coisas novas.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "A sua mente brinca, combina e cria coisas novas.",
+  "rodada": 1
+ },
+ "dfe4b925fc5de9cd": {
+  "texto": "Quando você cria... o tempo passa leve... e o resultado surpreende.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "quando você cria. O tempo passa leve e o resultado surpreende.",
+  "rodada": 1
+ },
+ "d87ed125c37fbc13": {
+  "texto": "Cada pequena escolha boa... fica mais fácil... e mais natural.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Cada pequena escolha é boa, fica mais fácil e mais natural.",
+  "rodada": 1
+ },
+ "3bbf3f46ed689932": {
+  "texto": "O hábito antigo perde o brilho... e o novo ganha força.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "O hábito antigo perde o brilho, e o novo ganha força.",
+  "rodada": 1
+ },
+ "0a5b4ea9fe701098": {
+  "texto": "Você se orgulha de cada passo... e segue em frente.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você se orgulha de cada passo  e segue em frente.",
+  "rodada": 1
+ },
+ "f257bf7a61801a3a": {
+  "texto": "Encontre uma posição confortável... e permita que o corpo seja todo apoiado.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Encontre uma posição confortável e permita que o corpo seja todo apoiado.",
+  "rodada": 1
+ },
+ "1de9be85ea1f2183": {
+  "texto": "Você pode deixar os olhos se fecharem agora... ou quando sentir que é a hora.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você pode deixar os olhos se fecharem agora, ou quando sentir que é a hora.",
+  "rodada": 1
+ },
+ "c8086a108b99bf77": {
+  "texto": "Enquanto você ouve a minha voz... a respiração começa a ficar mais lenta... sozinha.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Enquanto você ouve a minha voz, a respiração começa a ficar mais lenta, sozinha.",
+  "rodada": 1
+ },
+ "1e4b7a40b50e94b8": {
+  "texto": "Inspire devagar pelo nariz... [pausa 2] e solte pela boca... como um suspiro longo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Inspire devagar pelo nariz e solte pela boca, como um suspiro longo.",
+  "rodada": 1
+ },
+ "b9922626490809ed": {
+  "texto": "E a cada vez que o ar sai... {o corpo pesa um pouco mais}.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "E a cada vez que o ar sai, o corpo pesa um pouco mais.",
+  "rodada": 1
+ },
+ "9669572de78b15d2": {
+  "texto": "Talvez você perceba o peso das mãos... a temperatura do ar... os sons ao redor.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Talvez você perceba o peso das mãos, a temperatura do ar, os sons ao redor.",
+  "rodada": 1
+ },
+ "e1b88aa109f9c7ce": {
+  "texto": "Tudo o que você ouve... pode ajudar você a ir mais fundo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Tudo que você ouve pode ajudar você a ir mais fundo.",
+  "rodada": 1
+ },
+ "ea353529de128359": {
+  "texto": "Os ombros descem... o rosto se solta... e a testa fica lisa... macia.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Os ombros descem, o rosto se solta e a testa fica lisa, macia.",
+  "rodada": 1
+ },
+ "36bd078ca71137ec": {
+  "texto": "Daqui a pouco eu vou contar de cinco até um... e a cada número você desce mais.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Daqui a pouco eu vou contar de 5 até 1 e a cada número você desce mais.",
+  "rodada": 1
+ },
+ "84459898a4fd0810": {
+  "texto": "Cinco... [pausa 2] quatro... mais pesado... [pausa 2] três...",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "5 rauh 4 mais pesado",
+  "rodada": 1
+ },
+ "62f1f5a4cb1b48a5": {
+  "texto": "Dois... [pausa 2] um... [pausa 2] {profundamente em paz}.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "2  1  Profundamente em paz.",
+  "rodada": 1
+ },
+ "16cb5633863d0ee1": {
+  "texto": "Agora imagine uma luz branca... clara e serena... alguns palmos acima da sua cabeça.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora imagine uma luz branca, clara e serena, alguns palmos acima da sua cabeça.",
+  "rodada": 1
+ },
+ "0ccd02abca5ec5a5": {
+  "texto": "À medida que você respira... ela começa a descer... devagar... e vai passar por cada centro de energia.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "A medida que você respira, ela começa a descer devagar e vai passar por cada centro de energia.",
+  "rodada": 1
+ },
+ "c2a3d1684408f7e7": {
+  "texto": "Leve a atenção na base da coluna... [pausa 1.5] e talvez você perceba ali uma esfera de luz vermelha.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Leve a atenção na base da coluna e talvez você perceba ali uma esfera de luz vermelha.",
+  "rodada": 1
+ },
+ "dc8a136f1459870a": {
+  "texto": "Você pode respirar para dentro dela... e a cada vez que o ar entra... a cor fica mais viva.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você pode respirar para dentro dela, e a cada vez que o ar entra, a cor fica mais viva.",
+  "rodada": 1
+ },
+ "ef2336722ab6f445": {
+  "texto": "Se houver alguma sombra... algum peso antigo... a luz branca envolve... e dissolve... com suavidade.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Se houver alguma sombra, algum peso antigo, a luz branca envolve e dissolve com suavidade.",
+  "rodada": 1
+ },
+ "076b3a2e209bd4b1": {
+  "texto": "E enquanto ela se limpa... a esfera começa a girar... livre... como raízes descendo para dentro da terra.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "E enquanto ela se limpa, a esfera começa a girar, livre, como raízes descendo para dentro da terra.",
+  "rodada": 1
+ },
+ "e1d05ae177be292c": {
+  "texto": "Eu estou seguro... Eu pertenço... Minha base é firme. [pausa 2]",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Eu estou seguro, eu pertenço, minha base é firme.",
+  "rodada": 1
+ },
+ "f7e2f226366a6b88": {
+  "texto": "Leve a atenção um pouco abaixo do umbigo... [pausa 1.5] e talvez você perceba ali uma esfera de luz laranja.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Leve a atenção um pouco abaixo do umbigo.  E talvez você perceba ali uma esfera de luz laranja.",
+  "rodada": 1
+ },
+ "96c9186febc5a6a6": {
+  "texto": "E enquanto ela se limpa... a esfera começa a girar... livre... como água morna que volta a correr.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "e enquanto ela se limpa, a esfera começa a girar, livre como água morna que volta a correr.",
+  "rodada": 1
+ },
+ "3fdcd6a577c23edf": {
+  "texto": "Eu sinto... Eu crio... Eu fluo com a vida. [pausa 2]",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Eu sinto.  Eu crio.  Eu fluo com a vida.",
+  "rodada": 1
+ },
+ "dc25e87c3680e673": {
+  "texto": "Leve a atenção no centro do abdômen, acima do umbigo... [pausa 1.5] e talvez você perceba ali uma esfera de luz amarela.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Leve a atenção no centro do abdômen, acima do umbigo.  E talvez você perceba ali uma esfera de luz amarela.",
+  "rodada": 1
+ },
+ "0c36077d06c93f76": {
+  "texto": "E enquanto ela se limpa... a esfera começa a girar... livre... como um pequeno sol acendendo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "E enquanto ela se limpa, a esfera começa a girar, livre, como um pequeno sol acendendo.",
+  "rodada": 2
+ },
+ "ea8a64a1acec1ef2": {
+  "texto": "Eu posso... Eu decido... Meu poder é meu. [pausa 2]",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Eu posso.  Eu decido.  Meu poder é meu.",
+  "rodada": 1
+ },
+ "220d93c501408f9a": {
+  "texto": "Leve a atenção no centro do peito... [pausa 1.5] e talvez você perceba ali uma esfera de luz verde.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Leve a atenção no centro do peito e talvez você perceba ali uma esfera de luz verde.",
+  "rodada": 1
+ },
+ "140b64f90e4acd94": {
+  "texto": "E enquanto ela se limpa... a esfera começa a girar... livre... como uma flor que se abre de manhã.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "E enquanto ela se limpa, a esfera começa a girar, livre, como uma flor que se abre de manhã.",
+  "rodada": 1
+ },
+ "1f2a54c3160685db": {
+  "texto": "Eu amo e sou amado... Meu coração está aberto. [pausa 2]",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Eu amo e sou amado.  Meu coração está aberto.",
+  "rodada": 1
+ },
+ "63a708e683c6b8e5": {
+  "texto": "Leve a atenção na garganta... [pausa 1.5] e talvez você perceba ali uma esfera de luz azul clara.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Leve atenção na garganta e talvez você perceba ali uma esfera de luz azul clara.",
+  "rodada": 1
+ },
+ "e2e678828c4e9048": {
+  "texto": "E enquanto ela se limpa... a esfera começa a girar... livre... como o céu depois da chuva.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "E enquanto ela se limpa, a esfera começa a girar, livre, como o céu depois da chuva.",
+  "rodada": 1
+ },
+ "7565c13b54e93b7c": {
+  "texto": "Eu falo a minha verdade... Minha voz é clara. [pausa 2]",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Eu falo a minha verdade.  Minha voz é clara.",
+  "rodada": 1
+ },
+ "d7bb523dc7384e5e": {
+  "texto": "Leve a atenção entre as sobrancelhas... [pausa 1.5] e talvez você perceba ali uma esfera de luz índigo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Leve a atenção entre as sobrancelhas e talvez você perceba ali uma esfera de luz índigo.",
+  "rodada": 1
+ },
+ "0c2efe6aff2dca1b": {
+  "texto": "E enquanto ela se limpa... a esfera começa a girar... livre... como um lago escuro e calmo, refletindo a lua.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "e enquanto ela se limpa, a esfera começa a girar, livre, como um lago escuro e calmo,  refletindo a lua.",
+  "rodada": 1
+ },
+ "830074fe0f5a5696": {
+  "texto": "Eu vejo além... Minha intuição me guia. [pausa 2]",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Eu vejo além, minha intuição me guia.",
+  "rodada": 1
+ },
+ "fb3849390b981283": {
+  "texto": "Leve a atenção no alto da cabeça... [pausa 1.5] e talvez você perceba ali uma esfera de luz violeta.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Leve a atenção no alto da cabeça e talvez você perceba ali uma esfera de luz violeta.",
+  "rodada": 1
+ },
+ "30a5c5cab9795446": {
+  "texto": "E enquanto ela se limpa... a esfera começa a girar... livre... como uma coroa de luz que se abre para cima.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "E enquanto ela se limpa, a esfera começa a girar, livre, como uma coroa de luz que se abre para cima.",
+  "rodada": 1
+ },
+ "d8b5cc60009876e7": {
+  "texto": "Eu sou um só com o todo... A luz me atravessa. [pausa 2]",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Eu sou um só com o todo, a luz me atravessa.",
+  "rodada": 1
+ },
+ "3aa23e9e2cfc415c": {
+  "texto": "Agora as sete luzes brilham juntas... como um fio de luz... da base da coluna até o alto da cabeça.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora as 7 luzes brilham juntas, como um fio de luz, da base da coluna até o alto da cabeça.",
+  "rodada": 1
+ },
+ "08f67fc56d9a4f86": {
+  "texto": "Sinta esse eixo... firme embaixo... aberto em cima... e você no meio... inteiro.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Sinta esse eixo, firme embaixo, aberto em cima, e você no meio, inteiro.",
+  "rodada": 1
+ },
+ "2197a28fc10cd205": {
+  "texto": "Para terminar... imagine raízes saindo dos seus pés... e {fique bem firme na terra}.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Para terminar, imagine raízes saindo dos seus pés e fique bem firme na terra.",
+  "rodada": 1
+ },
+ "8bab41223dae9f3f": {
+  "texto": "Tudo o que foi limpo hoje... continua limpo... e o que foi aberto... continua em equilíbrio.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Tudo que foi limpo hoje, continua limpo, e o que foi aberto, continua em equilíbrio.",
+  "rodada": 1
+ },
+ "aea9ad324b612b1b": {
+  "texto": "Daqui a pouco eu vou contar de um a cinco... e você volta trazendo tudo o que recebeu.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Daqui a pouco eu vou contar de um A5 net e você volta trazendo tudo que recebeu.",
+  "rodada": 1
+ },
+ "51ae75b6f0198a7a": {
+  "texto": "Um... [pausa 1.5] a respiração fica mais ampla... dois... [pausa 1.5] você sente o corpo.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "1. A respiração fica mais ampla 2. Você sente o corpo",
+  "rodada": 1
+ },
+ "6087da726436baf2": {
+  "texto": "Três... [pausa 1.5] mexa as mãos e os pés... quatro... [pausa 1.5] um sorriso por dentro.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "3, mexa as mãos e os pés 4, um sorriso por dentro",
+  "rodada": 1
+ },
+ "072b966ae30847f9": {
+  "texto": "Cinco... abra os olhos... desperto, leve... e muito bem.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "5. Abra os olhos.  Desperto, leve e muito bem.",
+  "rodada": 2
+ },
+ "3690af17717bcb8f": {
+  "texto": "Agora imagine um corredor tranquilo... com uma porta no fim... e atrás dela... a sala das soluções.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora imagine um corredor tranquilo, com uma porta no fim e atrás dela a sala das soluções.",
+  "rodada": 1
+ },
+ "c0a2f6e67f1e381e": {
+  "texto": "A cada passo no corredor... a mente fica mais clara... mais calma... mais curiosa.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "A cada passo no corredor, a mente fica mais clara, mais calma, mais curiosa.",
+  "rodada": 1
+ },
+ "59fee1c1111e77fd": {
+  "texto": "Você abre a porta... e entra numa sala clara... com uma poltrona confortável e uma grande tela.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Você abre a porta  e entra numa sala clara  com uma poltrona confortável e uma grande tela.",
+  "rodada": 1
+ },
+ "830fe01e5b427be8": {
+  "texto": "Sente-se... e deixe aparecer na tela... aquilo que você quer resolver... como um filme... pequeno e distante.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Sente-se e deixe aparecer na tela, aquilo que você quer resolver, como um filme pequeno e distante.",
+  "rodada": 1
+ },
+ "a366ad12c51c6bba": {
+  "texto": "Daqui da poltrona... você observa com calma... como quem assiste à história de outra pessoa.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Daqui da poltrona, você observa com calma, como quem assiste a história de outra pessoa.",
+  "rodada": 1
+ },
+ "1694f4a784060673": {
+  "texto": "Talvez você perceba detalhes que antes passavam... uma saída... uma pessoa... um caminho.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Talvez você perceba detalhes que antes passavam.  Uma saída, uma pessoa, um caminho.",
+  "rodada": 1
+ },
+ "82737dcbca308c21": {
+  "texto": "Agora imagine que entra na sala alguém muito sábio... que gosta de você... e conhece você bem.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora imagine que entra na sala alguém muito sábio que gosta de você e conhece você bem.",
+  "rodada": 1
+ },
+ "4188fa867978a476": {
+  "texto": "Pergunte em silêncio... o que eu preciso saber agora? [pausa 6]",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Pergunte em silêncio.  O que eu preciso saber agora?",
+  "rodada": 1
+ },
+ "fdfcb6ee292b8e32": {
+  "texto": "A resposta pode vir como uma imagem... uma palavra... uma sensação... ou só depois... num momento simples do dia.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "A resposta pode vir como uma imagem, uma palavra, uma sensação, ou só depois, num momento simples do dia.",
+  "rodada": 1
+ },
+ "4fc9355d58f82d1e": {
+  "texto": "Seja qual for... {receba com tranquilidade}... a sua mente continua trabalhando nisso... enquanto você descansa.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Seja qual for, receba com tranquilidade, a sua mente continua trabalhando nisso, enquanto  você descansa.",
+  "rodada": 1
+ },
+ "f62a06e0db40d11e": {
+  "texto": "Agora a imagem na tela muda... e mostra você... algum tempo depois... com isso já resolvido.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora a imagem na tela muda e mostra você, algum tempo depois.  Com isso já resolvido.",
+  "rodada": 1
+ },
+ "bacc162b90cf0b46": {
+  "texto": "Perceba como você está... a postura... o rosto... o que você sente por dentro.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Perceba como você está, a postura, o rosto, o que você sente por dentro.",
+  "rodada": 1
+ },
+ "7ee580670b083a6a": {
+  "texto": "Leve essa sensação com você... ela sabe o caminho... {um passo de cada vez}.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Leve essa sensação com você.  Ela sabe o caminho.  Um passo de cada vez.",
+  "rodada": 1
+ },
+ "2e66a51e0f3ef592": {
+  "texto": "Agradeça ao sábio... levante da poltrona... e volte pelo corredor... trazendo o que é seu.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agradeça ao sábio, levante da poltrona e volte pelo corredor, trazendo o que é seu.",
+  "rodada": 1
+ },
+ "c2e661a9c46b7ce4": {
+  "texto": "Leve a atenção para o espaço entre as sobrancelhas... e imagine ali uma luz índigo... suave.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Leve atenção para o espaço entre as sobrancelhas.  Imagine ali uma luz índigo, suave.",
+  "rodada": 1
+ },
+ "50bb826878f8945a": {
+  "texto": "A cada respiração... essa luz fica mais calma... e a mente fica quieta... como água parada.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "a cada respiração, essa luz fica mais calma e a mente fica quieta, como água parada.",
+  "rodada": 1
+ },
+ "342b1080e4abdcd3": {
+  "texto": "Na água parada... tudo se reflete com clareza... e você {percebe com mais nitidez}.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Na água parada, tudo se reflete com clareza e você percebe com mais nitidez.",
+  "rodada": 1
+ },
+ "22bae670c182384c": {
+  "texto": "Imagine que você caminha até uma biblioteca antiga... silenciosa... iluminada por velas.",
+  "vel": 100,
+  "ok": false,
+  "ouvido": "Imagine que você caminha até uma biblioteca antigão,  silenciosa, iluminada por velas.",
+  "erradas": [
+   "antiga"
+  ],
+  "rodada": 3
+ },
+ "64b04d1617b4265d": {
+  "texto": "Nela estão guardadas as coisas que você já sabe... e ainda vai descobrir.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Nela estão guardadas as coisas que você já sabe e ainda vai descobrir.",
+  "rodada": 1
+ },
+ "df58aced6d15bd08": {
+  "texto": "Deixe a mão escolher um livro... sem pensar... e abra numa página qualquer.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Deixe a mão escolher um livro, sem pensar e abra numa página qualquer.",
+  "rodada": 1
+ },
+ "09d86df0c2003a84": {
+  "texto": "O que aparece pode ser uma cor... uma imagem... uma palavra... apenas observe. [pausa 6]",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "O que aparece pode ser uma cor, uma imagem, uma palavra, apenas observe.",
+  "rodada": 1
+ },
+ "0691c36cb7e5db48": {
+  "texto": "Essa é a voz da sua intuição... pequena... gentil... e cada vez mais fácil de ouvir.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Essa é a voz da sua intuição, pequena, gentil e cada vez mais fácil de ouvir.",
+  "rodada": 1
+ },
+ "648ecd4f993ad260": {
+  "texto": "A partir de agora... você percebe os pequenos sinais... os encontros... as coincidências que fazem sentido.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "A partir de agora, você percebe os pequenos sinais, os encontros, as coincidências que  fazem sentido.",
+  "rodada": 1
+ },
+ "e2ec030078f9292a": {
+  "texto": "E quando precisar decidir... você respira fundo... {escuta por dentro}... e sabe.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "E quando precisar decidir, você respira fundo, escuta por dentro e sabe.",
+  "rodada": 1
+ },
+ "87b728d6d9e01d81": {
+  "texto": "Os seus sonhos ficam mais claros... e você lembra deles com facilidade ao acordar.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Os seus sonhos ficam mais claros e você lembra deles com facilidade ao acordar.",
+  "rodada": 1
+ },
+ "1948e11b17d522a5": {
+  "texto": "Guarde o livro com carinho... [pausa 1] ele fica aqui... sempre que quiser voltar.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Guarde o livro com carinho.  Ele fica aqui.  Sempre que quiser voltar.",
+  "rodada": 1
+ },
+ "fa011e1dbd7db2f9": {
+  "texto": "Agora pense em a habilidade que você quer desenvolver... e imagine uma versão sua que já domina isso... com naturalidade.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora pense em a habilidade que você quer desenvolver e imagine uma versão sua que já  domina isso, com naturalidade.",
+  "rodada": 1
+ },
+ "fca596d33aa5202e": {
+  "texto": "Observe essa pessoa... como respira... como se move... o olhar... a tranquilidade.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Observe essa pessoa, como respira, como se move, o olhar à tranquilidade.",
+  "rodada": 1
+ },
+ "fad43358f1743de7": {
+  "texto": "Agora flutue devagar para dentro dela... e veja pelos olhos dela... sinta pelo corpo dela.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora, flutue devagar para dentro dela e veja pelos olhos dela.  Sinta pelo corpo dela.",
+  "rodada": 1
+ },
+ "cb54efbaac9b5ef3": {
+  "texto": "Perceba como é fácil... como cada gesto já sabe o que fazer... {o corpo aprende agora}.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Perceba como é fácil, como cada gesto já sabe o que fazer, o corpo aprende agora.",
+  "rodada": 1
+ },
+ "8badd363307ff92e": {
+  "texto": "Enquanto você descansa... a mente ensaia... repete... e grava... muito mais rápido do que você imagina.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Enquanto você descansa, a mente ensaia, repete e grava muito mais rápido do que você imagina.",
+  "rodada": 1
+ },
+ "310d31f64876d82b": {
+  "texto": "Cada vez que você praticar... vai lembrar desta sensação... e ela volta inteira.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Cada vez que você praticar, vai lembrar desta sensação e ela volta inteira.",
+  "rodada": 1
+ },
+ "31b977a0278a98ec": {
+  "texto": "Junte de leve o polegar e o indicador... [pausa 1] e guarde aqui esta capacidade.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Junte de leve o polegar e o indicador e guarde aqui esta capacidade.",
+  "rodada": 1
+ },
+ "fb9bb5637fa9bc1b": {
+  "texto": "Solte os dedos... e saiba que ela fica com você... crescendo um pouco a cada dia.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Solte os dedos e saiba que ela fica com você, crescendo um pouco a cada dia.",
+  "rodada": 1
+ },
+ "cefc6f89fb95d8e1": {
+  "texto": "Encontre uma posição confortável... e respire devagar... deixe o corpo pesar.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Encontre uma posição confortável e respire devagar, deixe o corpo pesar.",
+  "rodada": 1
+ },
+ "5cb4338144485fc9": {
+  "texto": "Vamos passar por cada centro de energia... ouvindo... e sentindo a vibração de cada som.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Vamos passar por cada centro de energia, ouvindo e sentindo a vibração de cada som.",
+  "rodada": 1
+ },
+ "20f60a306bd0eb44": {
+  "texto": "Leve a sua atenção para a base da coluna... sinta o peso do corpo... uma luz vermelha, firme e quente. [pausa 1.5] Eu estou seguro. Eu pertenço. Minha base é firme.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Leve a sua atenção para a base da coluna, sinta o peso do corpo, uma luz vermelha, firme  e quente.  Eu estou seguro, eu pertenço, minha base é firme.",
+  "rodada": 3
+ },
+ "c25f0ce29a3b5036": {
+  "texto": "Agora, logo abaixo do umbigo... uma luz laranja... suave como água que flui. [pausa 1.5] Eu sinto. Eu crio. Eu fluo com a vida.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora, logo abaixo do umbigo, uma luz laranja, suave como a água que flui, eu sinto, eu crio,  eu fluo com a vida.",
+  "rodada": 1
+ },
+ "c3d3a2ae144a22f7": {
+  "texto": "Suba para o centro do abdômen... uma luz amarela... como um pequeno sol que aquece. [pausa 1.5] Eu posso. Eu decido. Meu poder é meu.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Suba para o centro do abdômen  Uma luz amarela  Como um pequeno sol que aquece  Eu posso  Eu decido  Meu poder é meu",
+  "rodada": 1
+ },
+ "fe7eb8de930d97af": {
+  "texto": "Agora o centro do peito... uma luz verde... o coração se abre, leve e tranquilo. [pausa 1.5] Eu amo e sou amado. Meu coração está aberto.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora, o centro do peito. Uma luz verde. O coração se abre, leve e tranquilo.  Eu amo e sou amado. Meu coração está aberto.",
+  "rodada": 1
+ },
+ "91142174a5622271": {
+  "texto": "Leve a atenção para a garganta... uma luz azul clara... a sua voz livre e calma. [pausa 1.5] Eu falo a minha verdade. Minha voz é clara.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Leve atenção para garganta, uma luz azul clara, a sua voz livre e calma.  Eu falo a minha verdade, minha voz é clara.",
+  "rodada": 1
+ },
+ "65649980be4f7296": {
+  "texto": "Entre as sobrancelhas... uma luz índigo... a mente quieta e clara. [pausa 1.5] Eu vejo além. Minha intuição me guia.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Entre as sobrancelhas, uma luz índigo, a mente quieta e clara, eu vejo além, minha intuição me guia.",
+  "rodada": 1
+ },
+ "e3200630152dfe5d": {
+  "texto": "No alto da cabeça... uma luz violeta... você e tudo ao redor, em paz. [pausa 1.5] Eu sou um só com o todo. A luz me atravessa.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "No alto da cabeça, uma luz violeta, você e tudo ao redor, em paz.  Eu sou um só com o todo, a luz me atravessa.",
+  "rodada": 1
+ },
+ "ee7fee71b44ba838": {
+  "texto": "Agora todos os centros brilham juntos... do alto da cabeça... até a base da coluna... em harmonia.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Agora todos os centros brilham juntos, do alto da cabeça até a base da coluna em harmonia.",
+  "rodada": 1
+ },
+ "7b8bf117b6f5d10b": {
+  "texto": "Fique aqui o quanto quiser... e quando desejar... volte devagar... sentindo-se renovado.",
+  "vel": 100,
+  "ok": true,
+  "ouvido": "Fique aqui o quanto quiser e, quando desejar, volte devagar, sentindo-se renovado.",
+  "rodada": 1
+ }
+}

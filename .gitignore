@@ -20,3 +20,13 @@ archives/
 Thumbs.db
 desktop.ini
 # --- fim do bloco ---
+
+# programa: ambiente e arquivos pesados ficam so na maquina
+PROGRAMA/.venv/
+PROGRAMA/**/__pycache__/
+*.rar
+*.iso
+*.mp4
+*.wav
+*.exe
+*.pyc

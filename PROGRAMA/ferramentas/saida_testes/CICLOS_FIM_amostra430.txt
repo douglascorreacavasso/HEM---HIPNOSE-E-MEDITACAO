@@ -1,0 +1,1 @@
+2026-12-07 00:48 ciclos=430 problemas=0 arquivo=D:\PROGRAMAS\MY_AI\02_MODELOS_MOTORES_E_GERACAO\AutoHipnose\AutoHipnose\ferramentas\saida_testes\ciclos_mandalas_20261207_0048.json

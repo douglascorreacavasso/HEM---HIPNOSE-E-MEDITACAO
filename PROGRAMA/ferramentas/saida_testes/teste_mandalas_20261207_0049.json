@@ -1,0 +1,303 @@
+{
+ "data": "2026-12-07 00:49",
+ "erros": [],
+ "avisos": [],
+ "combinacoes": 1380,
+ "combinacoes_ok": 1380,
+ "vazias": [],
+ "tempo_total_s": 43.4,
+ "tempo_medio_por_quadro_72px_s": {
+  "PULSE SPIRAL FLOW (HTML)": 0.005,
+  "CALEIDOSCOPIO FRACTAL (HTML)": 0.01,
+  "PAVAO 65 CAMADAS (HTML)": 0.195,
+  "Estrelas Concentricas": 0.005,
+  "Pontilhismo Digital": 0.018,
+  "Estrela + Pontos": 0.003,
+  "Coroa de Espinhos": 0.01,
+  "Aneis de Fogo": 0.055,
+  "Teia Cristalina": 0.01,
+  "Olho Cosmico": 0.018,
+  "Pavao Tribal": 0.044,
+  "Petalas Dentadas": 0.028,
+  "Flor Classica": 0.013,
+  "Dentes Afiados": 0.006,
+  "Jardim Mistico": 0.035,
+  "Mandala Suave": 0.025,
+  "Girassol Infinito": 0.036,
+  "Renda Fina": 0.01,
+  "Constelacao": 0.008,
+  "Vortex Hipnotico": 0.014,
+  "Teia de Aranha": 0.012,
+  "Floco de Neve": 0.033,
+  "Yantra Sagrado": 0.012,
+  "Labirinto Circular": 0.025,
+  "Explosao Estelar": 0.027,
+  "Ondas Concentricas": 0.05,
+  "Colmeia Hexagonal": 0.058,
+  "Rosa dos Ventos": 0.01,
+  "Mandala Lotus": 0.037,
+  "Engrenagem Mistica": 0.015,
+  "Portal Dimensional": 0.014,
+  "Variacao 01": 0.01,
+  "Variacao 02": 0.004,
+  "Variacao 03": 0.091,
+  "Variacao 04": 0.015,
+  "Variacao 05": 0.009,
+  "Variacao 06": 0.024,
+  "Variacao 07": 0.018,
+  "Variacao 08": 0.043,
+  "Variacao 09": 0.01,
+  "Variacao 10": 0.066,
+  "Variacao 11": 0.065,
+  "Variacao 12": 0.085,
+  "Variacao 13": 0.082,
+  "Variacao 14": 0.017,
+  "Variacao 15": 0.066
+ },
+ "dourado_real_fracao_fora_32_52": {
+  "PULSE SPIRAL FLOW (HTML)": 0.0,
+  "CALEIDOSCOPIO FRACTAL (HTML)": 0.0,
+  "PAVAO 65 CAMADAS (HTML)": 0.0,
+  "Estrelas Concentricas": 0.0,
+  "Pontilhismo Digital": 0.0,
+  "Estrela + Pontos": 0.0,
+  "Coroa de Espinhos": 0.0,
+  "Aneis de Fogo": 0.0,
+  "Teia Cristalina": 0.0,
+  "Olho Cosmico": 0.0,
+  "Pavao Tribal": 0.0,
+  "Petalas Dentadas": 0.0,
+  "Flor Classica": 0.0,
+  "Dentes Afiados": 0.0,
+  "Jardim Mistico": 0.0,
+  "Mandala Suave": 0.0,
+  "Girassol Infinito": 0.0,
+  "Renda Fina": 0.0,
+  "Constelacao": 0.0,
+  "Vortex Hipnotico": 0.0,
+  "Teia de Aranha": 0.0,
+  "Floco de Neve": 0.0,
+  "Yantra Sagrado": 0.0,
+  "Labirinto Circular": 0.0,
+  "Explosao Estelar": 0.0,
+  "Ondas Concentricas": 0.0,
+  "Colmeia Hexagonal": 0.0,
+  "Rosa dos Ventos": 0.0,
+  "Mandala Lotus": 0.0,
+  "Engrenagem Mistica": 0.0,
+  "Portal Dimensional": 0.0,
+  "Variacao 01": 0.0,
+  "Variacao 02": 0.0,
+  "Variacao 03": 0.0,
+  "Variacao 04": 0.0,
+  "Variacao 05": 0.0,
+  "Variacao 06": 0.0,
+  "Variacao 07": 0.0,
+  "Variacao 08": 0.0,
+  "Variacao 09": 0.0,
+  "Variacao 10": 0.0,
+  "Variacao 11": 0.0,
+  "Variacao 12": 0.0,
+  "Variacao 13": 0.0,
+  "Variacao 14": 0.0,
+  "Variacao 15": 0.0
+ },
+ "dourado_real_ok": true,
+ "geometria_muda_com_paleta": {},
+ "geometria_independente_ok": true,
+ "modelos_assinatura_igual": [],
+ "modelos_desenho_parecido_<4%": [],
+ "modelos_distintos_ok": true,
+ "variacoes": {
+  "Variacao 01": {
+   "fontes": [
+    "Estrelas Concentricas"
+   ],
+   "estrategias": [
+    "multiplicacao de simetria"
+   ],
+   "semente": 7131,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.1046
+  },
+  "Variacao 02": {
+   "fontes": [
+    "Engrenagem Mistica"
+   ],
+   "estrategias": [
+    "reducao de simetria"
+   ],
+   "semente": 7262,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.1504
+  },
+  "Variacao 03": {
+   "fontes": [
+    "Floco de Neve"
+   ],
+   "estrategias": [
+    "sobreposicao concentrica"
+   ],
+   "semente": 7393,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.0714
+  },
+  "Variacao 04": {
+   "fontes": [
+    "Coroa de Espinhos"
+   ],
+   "estrategias": [
+    "torcao radial"
+   ],
+   "semente": 7524,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.1062
+  },
+  "Variacao 05": {
+   "fontes": [
+    "Teia Cristalina"
+   ],
+   "estrategias": [
+    "espelhamento"
+   ],
+   "semente": 7655,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.1114
+  },
+  "Variacao 06": {
+   "fontes": [
+    "Explosao Estelar",
+    "Dentes Afiados"
+   ],
+   "estrategias": [
+    "combinacao de dois modelos"
+   ],
+   "semente": 7786,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.1178
+  },
+  "Variacao 07": {
+   "fontes": [
+    "Rosa dos Ventos",
+    "Teia de Aranha"
+   ],
+   "estrategias": [
+    "combinacao alternada"
+   ],
+   "semente": 7917,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.1167
+  },
+  "Variacao 08": {
+   "fontes": [
+    "Coroa de Espinhos"
+   ],
+   "estrategias": [
+    "subdivisao fractal"
+   ],
+   "semente": 8048,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.1064
+  },
+  "Variacao 09": {
+   "fontes": [
+    "Engrenagem Mistica"
+   ],
+   "estrategias": [
+    "expansao tridimensional"
+   ],
+   "semente": 8179,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.0667
+  },
+  "Variacao 10": {
+   "fontes": [
+    "Colmeia Hexagonal"
+   ],
+   "estrategias": [
+    "ondulacao geometrica"
+   ],
+   "semente": 8310,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.0565
+  },
+  "Variacao 11": {
+   "fontes": [
+    "Labirinto Circular"
+   ],
+   "estrategias": [
+    "fragmentacao ornamental"
+   ],
+   "semente": 8441,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.0526
+  },
+  "Variacao 12": {
+   "fontes": [
+    "Pavao Tribal"
+   ],
+   "estrategias": [
+    "trancado radial"
+   ],
+   "semente": 8572,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.1217
+  },
+  "Variacao 13": {
+   "fontes": [
+    "Pavao Tribal"
+   ],
+   "estrategias": [
+    "evolucao organica"
+   ],
+   "semente": 8703,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.07
+  },
+  "Variacao 14": {
+   "fontes": [
+    "Pontilhismo Digital",
+    "Portal Dimensional",
+    "Coroa de Espinhos",
+    "Teia de Aranha",
+    "Floco de Neve"
+   ],
+   "estrategias": [
+    "reconstrucao multicamadas"
+   ],
+   "semente": 8834,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.1798
+  },
+  "Variacao 15": {
+   "fontes": [
+    "Girassol Infinito",
+    "Rosa dos Ventos"
+   ],
+   "estrategias": [
+    "combinacao alternada",
+    "expansao tridimensional",
+    "evolucao organica",
+    "trancado radial"
+   ],
+   "semente": 8965,
+   "reproduzivel": true,
+   "dif_minima_das_fontes": 0.123
+  }
+ },
+ "variacoes_ok": true,
+ "regras_de_forma": {
+  "labirinto_caminho_bfs": true,
+  "yantra_9_triangulos_4_5": true,
+  "floco_6_bracos": true,
+  "girassol_137_508_sem_pavao": true,
+  "rosa_16_pontas": true,
+  "colmeia_6_lados": true,
+  "pavao65_camadas": true,
+  "pavao65_grupos_por_camada": true,
+  "30_paletas_5_cores": true,
+  "nomes_do_catalogo_iguais": true
+ },
+ "regras_ok": true,
+ "tudo_ok": true
+}

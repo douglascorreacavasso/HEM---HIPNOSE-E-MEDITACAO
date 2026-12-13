@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HIPNO·LAB</title>
+<link rel="stylesheet" href="/web/app.css">
+<link rel="icon" type="image/png" href="/web/icone.png">
+</head>
+<body>
+<div id="abertura"><div class="ab-centro"><img src="/web/icone_512.png" alt=""><b>HIPNO·LAB</b><small>ESTÚDIO DE TRANSE</small><i class="ab-barra"><i></i></i></div></div>
+<canvas id="cosmos"></canvas>
+<div class="chao"></div>
+
+<div class="app">
+  <!-- ============ LATERAL ============ -->
+  <nav class="lateral">
+    <div class="logo" data-ir="painel"><img class="orbe-img" src="/web/icone_512.png" alt=""><div><b>HIPNO·LAB</b><small>ESTÚDIO DE TRANSE</small></div></div>
+    <button class="nav ativo" data-ir="painel"><span class="ic">🏠</span><span class="tx">Painel</span></button>
+    <button class="nav" data-ir="magica"><span class="ic">✨</span><span class="tx">Sessão Mágica</span></button>
+    <button class="nav" data-ir="sensib"><span class="ic">🧪</span><span class="tx">Teste de Sensibilidade</span></button>
+    <div class="grupo">CRIAR</div>
+    <button class="nav" data-ir="frases"><span class="ic">📝</span><span class="tx">Roteiro e Frases</span></button>
+    <button class="nav" data-ir="voz"><span class="ic">🗣</span><span class="tx">Voz de Indução</span></button>
+    <button class="nav" data-ir="doses"><span class="ic">💊</span><span class="tx">Doses Binaurais</span></button>
+    <button class="nav" data-ir="paisagens"><span class="ic">🌧</span><span class="tx">Paisagens Sonoras</span></button>
+    <button class="nav" data-ir="estudio"><span class="ic">🎚</span><span class="tx">Estúdio de Áudio</span></button>
+    <button class="nav" data-ir="clonar"><span class="ic">🧬</span><span class="tx">Clonar e Melhorar</span></button>
+    <button class="nav" data-ir="telas"><span class="ic">🌀</span><span class="tx">Telas de Transe</span></button>
+    <div class="grupo">ARTE</div>
+    <button class="nav" data-ir="desenho"><span class="ic">🎨</span><span class="tx">Desenho de Padrões</span></button>
+    <button class="nav" data-ir="imagens"><span class="ic">🖼</span><span class="tx">Criar Imagens</span></button>
+    <div class="grupo">SAIR DO PAPEL</div>
+    <button class="nav" data-ir="exportar"><span class="ic">🎬</span><span class="tx">Exportar</span></button>
+    <button class="nav" data-ir="biblioteca"><span class="ic">📚</span><span class="tx">Biblioteca</span></button>
+    <button class="nav" data-ir="aprendizado"><span class="ic">🧠</span><span class="tx">Aprendizado</span></button>
+    <div class="rodape-lat">
+      <div id="st-voz">voz: …</div>
+      <div id="st-disco">disco: …</div>
+      <label class="troca"><input type="checkbox" id="sons-ui" checked><i></i>sons da interface</label>
+    </div>
+  </nav>
+
+  <!-- ============ PRINCIPAL ============ -->
+  <main class="principal">
+    <header class="topo">
+      <input class="nome" id="nome-sessao" data-bind="nome" type="text" spellcheck="false" title="Nome da sessão">
+      <span class="chip vivo" id="chip-dur">~0 min</span>
+      <span class="chip" id="chip-frases">0 frases</span>
+      <span class="chip" id="chip-dose">dose</span>
+      <span class="chip" id="chip-salvo">salvo</span>
+      <span class="espaco"></span>
+      <button class="bt" id="bt-salvar" title="Ctrl+S">💾 Salvar</button>
+      <button class="bt" data-ir="exportar">🎬 Exportar</button>
+      <button class="bt neon" id="bt-transe">▶ Entrar em transe</button>
+    </header>
+
+    <div class="conteudo" id="conteudo">
+
+      <!-- ============ PAINEL ============ -->
+      <section class="pagina ativa" id="pg-painel">
+        <div class="heroi">
+          <div class="painel grande">
+            <h1 id="saudacao">Pronto para <span class="gr">mergulhar</span>?</h1>
+            <p class="sub">Crie induções faladas, doses binaurais, telas hipnóticas e vídeos em alta qualidade. Tudo no seu computador, sem internet.</p>
+            <div class="linha">
+              <button class="bt neon grande" data-ir="magica">✨ Sessão Mágica em 1 clique</button>
+              <button class="bt grande" id="bt-transe2">▶ Entrar em transe</button>
+            </div>
+            <div class="grade g4 mt" id="resumo-numeros"></div>
+          </div>
+          <div class="painel" style="display:grid;place-items:center"><div class="vortice"></div></div>
+        </div>
+        <div class="painel mt">
+          <div class="linha"><h2 style="margin:0">🗺 Mapa da sessão</h2><span class="espaco"></span><span class="dica" id="mapa-info"></span></div>
+          <canvas class="grafico mt" id="mapa-sessao" width="900" height="200" style="height:170px"></canvas>
+          <div class="grade g4 mt" id="mapa-numeros"></div>
+        </div>
+        <div class="grade g3 mt">
+          <div class="painel"><h2>🧠 Sugestão para você</h2><div id="painel-sugestao" class="dica">Avalie suas sessões e eu aprendo o que funciona para você.</div>
+            <button class="bt mini mt" data-ir="aprendizado">ver aprendizado</button></div>
+          <div class="painel"><h2>🎬 Últimas exportações</h2><div id="painel-saidas" class="lista-saida dica">nada ainda</div></div>
+          <div class="painel"><h2>⚡ Atalhos</h2>
+            <div class="col">
+              <button class="bt" data-ir="doses">💊 Escolher uma dose binaural</button>
+              <button class="bt" data-ir="telas">🌀 Ajustar a tela de transe</button>
+              <button class="bt" data-ir="desenho">🎨 Desenhar meu próprio padrão</button>
+              <button class="bt" id="bt-nova">＋ Começar sessão em branco</button>
+            </div></div>
+        </div>
+        <div class="aviso mt">⚠️ Ferramenta de relaxamento e auto-sugestão. Não substitui tratamento médico ou psicológico. Não use dirigindo ou operando máquinas. Com epilepsia fotossensível, deixe o <b>pulso de luz</b> desligado.</div>
+      </section>
+
+      <!-- ============ MAGICA ============ -->
+      <section class="pagina" id="pg-magica">
+        <h1>✨ Sessão <span class="gr">Mágica</span></h1>
+        <p class="sub">Diga o que quer e eu monto tudo: roteiro falado, dose, paisagem, tela e duração.</p>
+        <div class="grade g2">
+          <div class="painel col">
+            <label class="campo">O que você quer mudar ou sentir? (vira sugestão hipnótica)
+              <textarea id="mg-objetivo" placeholder="ex.: eu sou calmo, confiante e falo com segurança"></textarea></label>
+            <h3>Tema</h3>
+            <div class="grade gauto" id="mg-temas"></div>
+          </div>
+          <div class="painel col">
+            <label class="campo"><span class="rot">Duração <em id="mg-min-v">15 min</em></span><input type="range" id="mg-min" min="5" max="60" step="1" value="15"></label>
+            <h3>Como aprofundar</h3><div class="seg" id="mg-aprof"></div>
+            <h3>Como terminar</h3><div class="seg" id="mg-final"><button data-v="despertar" class="on">☀️ Despertar (1→5)</button><button data-v="dormir">🌙 Deixar dormir</button></div>
+            <h3>Voz</h3><div class="seg" id="mg-voz"></div>
+            <label class="troca"><input type="checkbox" id="mg-aprender" checked><i></i>usar o que aprendi com as suas notas</label>
+            <label class="troca"><input type="checkbox" id="mg-perfil" checked><i></i>usar o meu perfil do 🧪 teste de sensibilidade</label>
+            <button class="bt neon grande" id="mg-criar">✨ Criar minha sessão</button>
+            <div id="mg-resultado" class="dica"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTE DE SENSIBILIDADE ============ -->
+      <section class="pagina" id="pg-sensib">
+        <h1>🧪 Teste de <span class="gr">Sensibilidade</span></h1>
+        <p class="sub">Cerca de 5 minutos, 18 trechos de 15 s. Cada trecho muda UMA coisa (faixa da batida, portadora, tipo, ruído, paisagem, volume ou efeito visual). Você só aperta teclas, pode até ficar de olhos fechados. Cada tecla vira um dado padronizado que o laboratório usa para aprender o que funciona para você.</p>
+        <div class="aviso">🎧 Use fones e comece com o volume BAIXO: o trecho 14 é mais alto de propósito. Se algo incomodar, aperte <kbd>K</kbd> (som forte) e baixe o volume; isso também é resultado.</div>
+
+        <div class="painel mt col" id="sb-inicio">
+          <h2>⌨ As teclas do teste</h2>
+          <p class="dica">Mão esquerda = o que <b style="color:#34d399">ajuda</b>. Mão direita = o que <b style="color:#f87171">atrapalha</b>. <b>Segure</b> a tecla para dizer a força: toque rápido = leve, 1 segundo = médio, 2 segundos ou mais = forte. Experimente agora: as teclas acendem aqui mesmo, sem gravar nada.</p>
+          <div class="sb-teclado" id="sb-teclado"></div>
+          <div class="sb-extras">
+            <div><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd><kbd>5</kbd><span>nota do trecho (1 = ruim, 3 = neutro, 5 = ótimo). No fim de cada trecho eu pergunto, por 5 s.</span></div>
+            <div><kbd class="largo">Enter</kbd><span>“nada mudou”: também é resposta (silêncio não é o mesmo que neutro)</span></div>
+            <div><kbd class="largo">⌫</kbd><span>desfaz a última tecla</span></div>
+            <div><kbd class="largo">Espaço</kbd><span>pausa / continua</span></div>
+          </div>
+          <div class="sb-forca"><span class="dica">força da última tecla</span><div class="sb-forca-barra"><i id="sb-forca"></i></div><b id="sb-forca-v">—</b></div>
+          <div class="grade g3 mt">
+            <label class="troca"><input type="checkbox" id="sb-cego" checked><i></i>teste às cegas (não mostra o que muda em cada trecho; tira a sugestão)</label>
+            <label class="troca"><input type="checkbox" id="sb-pedir-nota" checked><i></i>perguntar a nota no fim de cada trecho</label>
+            <label class="troca"><input type="checkbox" id="sb-pulso"><i></i>incluir um trecho com pulso de luz (deixe desligado se tiver sensibilidade à luz)</label>
+          </div>
+          <div class="linha mt"><button class="bt neon grande" id="sb-preparar">▶ Preparar e começar o teste</button><span class="dica" id="sb-msg"></span></div>
+          <div class="barra mt" id="sb-barra" style="display:none"><i></i></div>
+        </div>
+
+        <div id="sb-palco" style="display:none">
+          <div class="grade sb-palco mt">
+            <div class="col">
+              <div class="tela"><img id="sb-img" alt=""><span class="selo" id="sb-trecho">trecho 1</span>
+                <div class="sb-nota" id="sb-nota"><b>Nota do trecho <span id="sb-nota-n">1</span>?</b><div><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd><kbd>5</kbd></div><small>1 ruim · 3 neutro · 5 ótimo</small><i id="sb-nota-t"></i></div>
+                <div class="sb-flash" id="sb-flash"></div>
+              </div>
+              <canvas class="grafico" id="sb-linha" width="900" height="120" style="height:90px;cursor:pointer"></canvas>
+              <div class="linha"><button class="bt" id="sb-pausa">⏸ pausar</button><span class="chip" id="sb-tempo">0:00</span><span class="espaco"></span><button class="bt neon" id="sb-fim">🧠 Terminar e analisar</button></div>
+            </div>
+            <div class="painel col">
+              <h2>Agora: o que você sente?</h2>
+              <div class="sb-teclado mini" id="sb-teclado2"></div>
+              <div class="sb-forca"><span class="dica">força</span><div class="sb-forca-barra"><i id="sb-forca2"></i></div><b id="sb-forca2-v">—</b></div>
+              <p class="dica"><kbd>1</kbd>–<kbd>5</kbd> nota do trecho · <kbd>Enter</kbd> nada mudou · <kbd>⌫</kbd> desfaz · <kbd>Espaço</kbd> pausa. Eu desconto 2 s de reação.</p>
+              <div class="lista-saida" id="sb-marcas" style="max-height:240px;overflow:auto"></div>
+            </div>
+          </div>
+        </div>
+        <div class="painel mt" id="sb-resultado" style="display:none"></div>
+        <audio id="sb-audio"></audio>
+      </section>
+
+      <!-- ============ FRASES ============ -->
+      <section class="pagina" id="pg-frases">
+        <h1>📝 Roteiro e <span class="gr">Frases</span></h1>
+        <p class="sub">Cada frase é falada pela voz e aparece na tela. Use <kbd>...</kbd> para pausa curta e <kbd>[pausa 3]</kbd> para silêncio de 3 s.</p>
+        <div class="painel">
+          <div class="linha">
+            <button class="bt" id="fr-add">＋ Frase</button>
+            <select id="fr-tema" style="width:auto"></select>
+            <select id="fr-aprof" style="width:auto"></select>
+            <select id="fr-final" style="width:auto"><option value="despertar">final: despertar</option><option value="dormir">final: dormir</option></select>
+            <button class="bt neon" id="fr-inducao">🌀 Carregar indução completa</button>
+            <button class="bt" id="fr-chakras">🕉 Chakras (frases)</button>
+            <button class="bt neon" id="fr-chakras-canto">🔔 Meditação dos chakras cantada</button>
+            <span class="espaco"></span>
+            <button class="bt perigo mini" id="fr-limpar">limpar tudo</button>
+          </div>
+          <label class="campo mt">Objetivo da sessão (usado nas sugestões)<input type="text" data-bind="objetivo" placeholder="ex.: eu durmo fundo e acordo descansado"></label>
+        </div>
+        <div class="mt" id="lista-frases"></div>
+        <div class="dica" id="fr-info"></div>
+      </section>
+
+      <!-- ============ VOZ ============ -->
+      <section class="pagina" id="pg-voz">
+        <h1>🗣 Voz de <span class="gr">Indução</span></h1>
+        <p class="sub">Laboratório de voz: escolha a voz, monte a fala com pausas e comandos embutidos, meça o ritmo real, confira a pronúncia com um ouvido de máquina e deixe as frases da sessão verificadas antes de exportar. Tudo offline.</p>
+        <div class="painel linha" style="margin-bottom:14px"><button class="bt neon" id="voz-suave">🎙 Deixar a voz suave (recomendado)</button><span class="dica">Voz neural + timbre quente + 2ª camada suave + fundo abaixando na fala.</span></div>
+        <div class="grade g3 vz-vozes" id="voz-modelos"></div>
+
+        <div class="grade vz-grade mt">
+          <div class="painel col">
+            <h2>🔬 Laboratório da frase</h2>
+            <div class="linha vz-ferr">
+              <button class="bt mini" data-ins="... ">… respiração</button>
+              <button class="bt mini" data-ins="[pausa 1.5] ">⏱ pausa 1,5 s</button>
+              <button class="bt mini" data-ins="[pausa 3] ">⏱ pausa 3 s</button>
+              <button class="bt mini" id="vz-cmd" title="Selecione um trecho e clique: ele é falado mais devagar, mais grave e com uma micro-pausa antes">🎯 comando embutido</button>
+              <button class="bt mini" data-ins="&#10;">↵ quebra</button>
+            </div>
+            <textarea id="voz-texto" rows="4">Deixe os seus olhos se fecharem... devagar. [pausa 1.5] E a cada respiração... você pode {ir mais fundo agora}.</textarea>
+            <div class="linha" id="voz-amostras"></div>
+            <canvas id="vz-linha" class="vz-linha"></canvas>
+            <div id="vz-analise" class="vz-analise"></div>
+            <div class="linha">
+              <button class="bt neon" id="voz-testar">🔊 Ouvir</button>
+              <button class="bt" id="vz-conferir" title="O Whisper (modelo local) escuta a fala e marca palavra por palavra o que ele entendeu">🔎 Conferir pronúncia</button>
+              <span class="dica" id="vz-conf-msg"></span>
+            </div>
+            <audio id="voz-audio" controls style="width:100%"></audio>
+            <canvas id="vz-onda" class="vz-onda"></canvas>
+            <div id="vz-medida" class="dica"></div>
+            <div id="vz-conferencia" class="vz-conf"></div>
+          </div>
+          <div class="col" style="gap:16px">
+            <div class="painel col">
+              <h2>🎚 Ritmo e presença</h2>
+              <label class="troca"><input type="checkbox" data-bind="voz.ativa"><i></i>voz ligada</label>
+              <label class="campo"><span class="rot">Velocidade (palavras por minuto) <em data-mostra="voz.velocidade"></em></span><input type="range" min="70" max="160" step="1" data-bind="voz.velocidade" data-tipo="n"></label>
+              <label class="campo"><span class="rot">Volume <em data-mostra="voz.volume"></em></span><input type="range" min="0.2" max="1" step="0.05" data-bind="voz.volume" data-tipo="n"></label>
+              <label class="campo"><span class="rot">Eco de sala <em data-mostra="voz.eco"></em></span><input type="range" min="0" max="0.8" step="0.05" data-bind="voz.eco" data-tipo="n"></label>
+              <label class="campo"><span class="rot">Silêncio entre frases (s) <em data-mostra="voz.pausa_entre_frases"></em></span><input type="range" min="0" max="15" step="0.5" data-bind="voz.pausa_entre_frases" data-tipo="n"></label>
+              <p class="dica">100 a 115 palavras por minuto é o ritmo clássico de hipnose. Abaixo de 90 fica arrastado.</p>
+            </div>
+            <div class="painel col">
+              <h2>📈 Curva de ritmo da sessão</h2>
+              <label class="troca"><input type="checkbox" data-bind="voz.curva.ativa"><i></i>a voz desacelera e fica mais grave conforme o transe aprofunda</label>
+              <div class="grade g2">
+                <label class="campo"><span class="rot">Começa (ppm) <em data-mostra="voz.curva.vel_ini"></em></span><input type="range" min="80" max="150" step="5" data-bind="voz.curva.vel_ini" data-tipo="n"></label>
+                <label class="campo"><span class="rot">Termina (ppm) <em data-mostra="voz.curva.vel_fim"></em></span><input type="range" min="70" max="150" step="5" data-bind="voz.curva.vel_fim" data-tipo="n"></label>
+                <label class="campo"><span class="rot">Tom no fundo (%) <em data-mostra="voz.curva.tom_fim"></em></span><input type="range" min="-20" max="5" step="1" data-bind="voz.curva.tom_fim" data-tipo="n"></label>
+                <label class="campo"><span class="rot">Volume no fundo <em data-mostra="voz.curva.vol_fim"></em></span><input type="range" min="0.4" max="1" step="0.05" data-bind="voz.curva.vol_fim" data-tipo="n"></label>
+              </div>
+              <label class="campo">Forma da curva<select data-bind="voz.curva.forma"><option value="suave">suave (desce devagar)</option><option value="linear">reta</option><option value="vale">vale (desce e volta para despertar)</option></select></label>
+              <canvas id="vz-curva" class="vz-curva"></canvas>
+              <p class="dica" id="vz-curva-info"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grade g2 mt">
+          <div class="painel col">
+            <h2>👥 Comparar duas vozes</h2>
+            <p class="dica">A mesma frase do laboratório nas duas vozes, para escolher pelo ouvido.</p>
+            <div class="grade g2">
+              <label class="campo">Voz A<select id="vz-a"></select></label>
+              <label class="campo">Voz B<select id="vz-b"></select></label>
+            </div>
+            <div class="linha">
+              <button class="bt neon" id="vz-ab-gravar">🎙 Gravar as duas</button>
+              <button class="bt" id="vz-ab-a" disabled>▶ A</button>
+              <button class="bt" id="vz-ab-b" disabled>▶ B</button>
+              <button class="bt" id="vz-ab-usar-a" disabled>✓ usar A</button>
+              <button class="bt" id="vz-ab-usar-b" disabled>✓ usar B</button>
+            </div>
+            <div id="vz-ab-info" class="dica"></div>
+          </div>
+          <div class="painel col">
+            <h2>📝 Dicionário de pronúncia</h2>
+            <p class="dica">Palavra escrita → como a voz deve falar. Vale para todas as vozes, no teste e na exportação. A tela continua mostrando a palavra original.</p>
+            <div id="vz-dic" class="vz-dic"></div>
+            <div class="linha"><button class="bt mini" id="vz-dic-mais">+ palavra</button><button class="bt mini neon" id="vz-dic-salvar">💾 Salvar dicionário</button><span class="dica" id="vz-dic-msg"></span></div>
+          </div>
+        </div>
+
+        <div class="painel mt col">
+          <div class="linha" style="justify-content:space-between"><h2 style="margin:0">✅ Banco de falas verificadas</h2><span class="dica" id="vz-banco-resumo"></span></div>
+          <p class="dica">Cada frase da sessão é gravada, escutada pelo Whisper e regravada até sair sem nenhuma palavra trocada. A exportação usa primeiro as falas verificadas.</p>
+          <div class="vz-banco-barra"><i id="vz-banco-barra"></i></div>
+          <div id="vz-banco-lista" class="vz-banco"></div>
+          <div class="linha"><button class="bt" id="vz-banco-atualizar">🔄 Atualizar</button><button class="bt neon" id="vz-banco-verificar">✅ Verificar e regravar as frases desta sessão</button><span class="dica" id="vz-banco-msg"></span></div>
+        </div>
+        <div class="painel mt col">
+          <div class="linha" style="justify-content:space-between"><h2 style="margin:0">🎤 Ensinar a minha voz</h2><span class="dica" id="mv-info"></span></div>
+          <p class="dica">Leia cada frase em voz alta, do seu jeito. O grafo aprende os seus fonemas, a sua entonação (afirmação, pergunta, exclamação) e o seu sotaque direto pelo som, sem passar para texto. Pode gravar mais de uma vez: cada gravação conta.</p>
+          <div id="mv-lista" class="mv-lista"></div>
+          <div id="mv-ouvido" class="mv-ouvido" hidden></div>
+        </div>
+      </section>
+
+      <!-- ============ DOSES ============ -->
+      <section class="pagina" id="pg-doses">
+        <h1>💊 Doses <span class="gr">Binaurais</span></h1>
+        <p class="sub">Programas de batida que mudam ao longo da sessão. Binaural precisa de <b>fones de ouvido</b>; isocrônico e monaural funcionam na caixa de som.</p>
+        <div class="grade gauto2" id="lista-doses"></div>
+        <div class="grade g2 mt">
+          <div class="painel">
+            <h2>📈 Curva da batida na sua sessão</h2>
+            <canvas class="grafico" id="graf-dose" width="900" height="260"></canvas>
+            <div class="dica mt">Faixas: <span style="color:#6366f1">Delta</span> sono · <span style="color:#a78bfa">Theta</span> transe · <span style="color:#22d3ee">Alpha</span> relaxado · <span style="color:#facc15">Beta</span> alerta · <span style="color:#34d399">Gamma</span> foco intenso</div>
+          </div>
+          <div class="painel col">
+            <h3>Tipo de som</h3>
+            <div class="seg" id="dose-tipo"></div>
+            <label class="campo"><span class="rot">Portadora (Hz) <em data-mostra="frequencia.portadora"></em></span><input type="range" min="80" max="500" step="1" data-bind="frequencia.portadora" data-tipo="n"></label>
+            <label class="campo"><span class="rot">Volume da batida <em data-mostra="frequencia.vol"></em></span><input type="range" min="0" max="0.8" step="0.01" data-bind="frequencia.vol" data-tipo="n"></label>
+            <label class="campo">Tom solfeggio (tipo "tom")<select data-bind="frequencia.solfeggio" id="sel-solf"></select></label>
+            <label class="campo"><span class="rot">Ouvir a batida no ponto <em id="dose-ponto-v">0%</em></span><input type="range" id="dose-ponto" min="0" max="100" value="50"></label>
+            <div class="linha"><button class="bt neon" id="dose-ouvir">🎧 Ouvir 15 s</button><audio id="dose-audio" controls style="flex:1;min-width:200px"></audio></div>
+            <h3 class="mt">🎚 Camadas extras de frequência (multicamadas)</h3>
+            <p class="dica">Batidas a mais tocando junto com a dose, cada uma na sua portadora. "Segue a dose" multiplica a batida principal (ex.: 2× = uma oitava acima).</p>
+            <div id="camadas-extras"></div>
+            <div class="linha"><button class="bt mini" id="cx-add">＋ camada</button><button class="bt mini" id="cx-ouvir">🎧 ouvir 15 s com as camadas</button></div>
+            <h3 class="mt">🛠 Dose personalizada</h3>
+            <div id="etapas"></div>
+            <div class="linha"><button class="bt mini" id="et-add">＋ etapa</button><button class="bt mini" id="et-usar">usar como dose</button><button class="bt mini" id="et-copiar">copiar a dose escolhida</button></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PAISAGENS ============ -->
+      <section class="pagina" id="pg-paisagens">
+        <h1>🌧 Paisagens <span class="gr">Sonoras</span></h1>
+        <p class="sub">Camadas sintetizadas na hora, sem gravação. Misture à vontade: 0 desliga a camada.</p>
+        <div class="painel"><h3>Ambientes prontos</h3><div class="linha" id="pais-presets"></div></div>
+        <div class="grade gauto2 mt" id="lista-paisagens"></div>
+        <div class="painel mt linha"><button class="bt neon" id="pais-ouvir">🎧 Ouvir 12 s com a dose</button><audio id="pais-audio" controls style="flex:1;min-width:240px"></audio></div>
+      </section>
+
+      <!-- ============ ESTUDIO DE AUDIO ============ -->
+      <section class="pagina" id="pg-estudio">
+        <h1>🎚 Estúdio de <span class="gr">Áudio</span></h1>
+        <p class="sub">Mixagem fina da sessão: volume de cada canal, fundo que abaixa quando a voz fala, efeitos na voz, música própria, subliminar e análise do resultado.</p>
+        <div class="painel">
+          <h2>🎛 Mixer</h2>
+          <div class="mixer">
+            <div class="canal"><span class="em">🗣</span><b>Voz</b><input type="range" min="0" max="2" step="0.05" data-bind="mixer.voz" data-tipo="n"><em data-mostra="mixer.voz"></em></div>
+            <div class="canal"><span class="em">💊</span><b>Batida</b><input type="range" min="0" max="2" step="0.05" data-bind="mixer.batida" data-tipo="n"><em data-mostra="mixer.batida"></em></div>
+            <div class="canal"><span class="em">🌧</span><b>Paisagens</b><input type="range" min="0" max="2" step="0.05" data-bind="mixer.paisagem" data-tipo="n"><em data-mostra="mixer.paisagem"></em></div>
+            <div class="canal"><span class="em">🎵</span><b>Música</b><input type="range" min="0" max="2" step="0.05" data-bind="mixer.musica" data-tipo="n"><em data-mostra="mixer.musica"></em></div>
+            <div class="canal"><span class="em">🤫</span><b>Subliminar</b><input type="range" min="0" max="0.15" step="0.005" data-bind="mixer.subliminar" data-tipo="n"><em data-mostra="mixer.subliminar"></em></div>
+          </div>
+          <div class="grade g4 mt">
+            <label class="campo"><span class="rot">Fundo abaixa na fala <em data-mostra="mixer.ducking"></em></span><input type="range" min="0" max="0.9" step="0.05" data-bind="mixer.ducking" data-tipo="n"></label>
+            <label class="campo"><span class="rot">Entrada suave (s) <em data-mostra="mixer.fade_in"></em></span><input type="range" min="0" max="60" step="1" data-bind="mixer.fade_in" data-tipo="n"></label>
+            <label class="campo"><span class="rot">Saída suave (s) <em data-mostra="mixer.fade_out"></em></span><input type="range" min="0" max="120" step="1" data-bind="mixer.fade_out" data-tipo="n"></label>
+            <label class="campo"><span class="rot">Nível final (dB) <em data-mostra="mixer.nivel_final"></em></span><input type="range" min="-28" max="-10" step="1" data-bind="mixer.nivel_final" data-tipo="n"></label>
+          </div>
+          <label class="troca mt"><input type="checkbox" data-bind="mixer.limitador"><i></i>limitador (impede estalos e distorção nos picos)</label>
+        </div>
+        <div class="grade g2 mt">
+          <div class="painel col">
+            <h2>✨ Efeitos na voz</h2>
+            <label class="campo"><span class="rot">Tom extra (%) — só nas vozes do Windows <em data-mostra="mixer.voz_tom_extra"></em></span><input type="range" min="-25" max="25" step="1" data-bind="mixer.voz_tom_extra" data-tipo="n"></label>
+            <label class="campo"><span class="rot">Graves (dB) <em data-mostra="mixer.voz_graves"></em></span><input type="range" min="-8" max="10" step="0.5" data-bind="mixer.voz_graves" data-tipo="n"></label>
+            <label class="campo"><span class="rot">Agudos (dB) <em data-mostra="mixer.voz_agudos"></em></span><input type="range" min="-10" max="8" step="0.5" data-bind="mixer.voz_agudos" data-tipo="n"></label>
+            <label class="campo"><span class="rot">Posição: esquerda ← → direita <em data-mostra="mixer.voz_pan"></em></span><input type="range" min="-1" max="1" step="0.05" data-bind="mixer.voz_pan" data-tipo="n"></label>
+            <label class="campo"><span class="rot">🌀 Voz 8D girando (voltas/min) <em data-mostra="mixer.voz_8d"></em></span><input type="range" min="0" max="12" step="0.5" data-bind="mixer.voz_8d" data-tipo="n"></label>
+            <label class="campo"><span class="rot">👥 Dupla indução (eco no outro ouvido) <em data-mostra="mixer.voz_dupla"></em></span><input type="range" min="0" max="1" step="0.05" data-bind="mixer.voz_dupla" data-tipo="n"></label>
+            <div class="linha"><button class="bt neon" id="es-testar-voz">🔊 Testar a voz com os efeitos</button><span class="dica">8D e dupla indução precisam de fones.</span></div>
+            <div class="linha"><button class="bt mini" data-preset-voz="hipnotizador">🧔 hipnotizador grave</button><button class="bt mini" data-preset-voz="sussurro">🌙 sussurro íntimo</button><button class="bt mini" data-preset-voz="viagem">🚀 viagem 8D</button><button class="bt mini" data-preset-voz="limpo">↺ sem efeitos</button></div>
+          </div>
+          <div class="col">
+            <div class="painel col">
+              <h2>🎵 Música própria</h2>
+              <p class="dica">MP3, WAV, OGG, M4A ou FLAC. Fica por baixo da voz e entra no ducking.</p>
+              <input type="file" id="es-arquivo" accept=".mp3,.wav,.ogg,.m4a,.flac,.aac,.opus,audio/*">
+              <label class="campo">Música da sessão<select data-bind="mixer.musica_arquivo" id="sel-musica"></select></label>
+              <label class="troca"><input type="checkbox" data-bind="mixer.musica_loop"><i></i>repetir até o fim da sessão</label>
+              <audio id="es-musica-audio" controls style="width:100%"></audio>
+            </div>
+            <div class="painel col">
+              <h2>🤫 Afirmações subliminares</h2>
+              <p class="dica">Frases repetidas o tempo todo em volume baixíssimo por baixo de tudo. Você sabe que estão lá: é auto-sugestão consciente.</p>
+              <label class="troca"><input type="checkbox" data-bind="mixer.subliminar_ativo"><i></i>ligar subliminar</label>
+              <textarea data-bind="mixer.subliminar_texto" placeholder="Eu sou calmo. Eu sou capaz. Eu mereço o melhor."></textarea>
+            </div>
+          </div>
+        </div>
+        <div class="painel mt">
+          <div class="linha"><h2 style="margin:0">🔬 Análise da mixagem</h2><span class="espaco"></span><button class="bt neon" id="es-analisar">🔬 Analisar a sessão inteira</button></div>
+          <div class="barra mt" id="es-barra" style="display:none"><i></i></div>
+          <div class="dica mt" id="es-msg">Gera a mixagem completa e mostra a forma de onda de cada canal, o espectrograma e os níveis.</div>
+          <canvas class="grafico mt" id="es-onda" width="900" height="260"></canvas>
+          <div class="dica" id="es-legenda"></div>
+          <img id="es-espectro" style="width:100%;border-radius:12px;margin-top:12px;display:none;border:1px solid var(--borda)" alt="espectrograma">
+          <div class="grade g4 mt" id="es-niveis"></div>
+          <audio id="es-audio" controls style="width:100%;margin-top:10px;display:none"></audio>
+        </div>
+      </section>
+
+      <!-- ============ CLONAR E MELHORAR ============ -->
+      <section class="pagina" id="pg-clonar">
+        <h1>🧬 Clonar e <span class="gr">Melhorar</span></h1>
+        <p class="sub">Traga qualquer áudio de transe (binaural, isocrônico, meditação). O laboratório descobre como ele foi feito, recria como uma dose sua e melhora o arquivo.</p>
+        <div class="grade g2">
+          <div class="painel col">
+            <h2>📥 1. Escolha o áudio</h2>
+            <input type="file" id="cl-arquivo" accept=".mp3,.wav,.ogg,.m4a,.flac,.aac,.opus,audio/*">
+            <label class="campo">ou um que já está no laboratório<select id="cl-lista"></select></label>
+            <audio id="cl-ouvir" controls style="width:100%"></audio>
+            <button class="bt neon grande" id="cl-analisar">🧬 Analisar e clonar</button>
+            <div class="barra" id="cl-barra" style="display:none"><i></i></div>
+            <div class="dica" id="cl-msg">Clonar aqui é recriar os parâmetros do som (batida, portadora, ruído, nível), não copiar a gravação. Clonar uma voz humana precisaria de um modelo neural grande, que não está instalado.</div>
+          </div>
+          <div class="painel col" id="cl-resultado-box">
+            <h2>🔎 2. O que eu descobri</h2>
+            <div class="grade g3" id="cl-numeros"><div class="dica">Analise um áudio para ver aqui.</div></div>
+            <canvas class="grafico" id="cl-curva" width="900" height="220" style="height:170px"></canvas>
+            <div class="linha"><button class="bt neon" id="cl-aplicar" disabled>💊 Usar como dose desta sessão</button><button class="bt" id="cl-nova" disabled>✨ Criar sessão nova com ela</button></div>
+          </div>
+        </div>
+        <img id="cl-espectro" style="width:100%;border-radius:12px;margin-top:16px;display:none;border:1px solid var(--borda)" alt="espectrograma">
+        <div class="painel mt col">
+          <h2>🛠 3. Melhorar o arquivo</h2>
+          <div class="grade g4">
+            <label class="campo"><span class="rot">Início do corte (s) <em id="cl-ini-v">0</em></span><input type="range" id="cl-ini" min="0" max="600" step="1" value="0"></label>
+            <label class="campo"><span class="rot">Fim do corte (s, 0 = até o fim) <em id="cl-fim-v">0</em></span><input type="range" id="cl-fim" min="0" max="7200" step="5" value="0"></label>
+            <label class="campo"><span class="rot">Reduzir chiado <em id="cl-chiado-v">0.4</em></span><input type="range" id="cl-chiado" min="0" max="1" step="0.05" value="0.4"></label>
+            <label class="campo"><span class="rot">Velocidade (e tom) <em id="cl-vel-v">1</em></span><input type="range" id="cl-vel" min="0.7" max="1.3" step="0.01" value="1"></label>
+            <label class="campo"><span class="rot">Graves (dB) <em id="cl-graves-v">0</em></span><input type="range" id="cl-graves" min="-10" max="10" step="0.5" value="0"></label>
+            <label class="campo"><span class="rot">Agudos (dB) <em id="cl-agudos-v">0</em></span><input type="range" id="cl-agudos" min="-10" max="10" step="0.5" value="0"></label>
+            <label class="campo"><span class="rot">Eco de sala <em id="cl-eco-v">0</em></span><input type="range" id="cl-eco" min="0" max="0.8" step="0.05" value="0"></label>
+            <label class="campo"><span class="rot">Nível final (dB) <em id="cl-nivel-v">-16</em></span><input type="range" id="cl-nivel" min="-28" max="-10" step="1" value="-16"></label>
+            <label class="campo"><span class="rot">Entrada suave (s) <em id="cl-fin-v">3</em></span><input type="range" id="cl-fin" min="0" max="30" step="1" value="3"></label>
+            <label class="campo"><span class="rot">Saída suave (s) <em id="cl-fout-v">6</em></span><input type="range" id="cl-fout" min="0" max="60" step="1" value="6"></label>
+          </div>
+          <div class="linha">
+            <label class="troca"><input type="checkbox" id="cl-limit" checked><i></i>limitador</label>
+            <label class="troca"><input type="checkbox" id="cl-mono"><i></i>converter para mono (desliga binaural!)</label>
+            <div class="seg" id="cl-fmt"><button data-v="mp3" class="on">MP3</button><button data-v="m4a">M4A</button><button data-v="wav">WAV</button></div>
+            <span class="espaco"></span>
+            <button class="bt neon" id="cl-melhorar">✨ Gerar versão melhorada</button>
+          </div>
+          <div class="dica" id="cl-melhor-msg"></div>
+          <audio id="cl-melhor-audio" controls style="width:100%;display:none"></audio>
+        </div>
+      </section>
+
+      <!-- ============ TELAS ============ -->
+      <section class="pagina" id="pg-telas">
+        <h1>🌀 Telas de <span class="gr">Transe</span></h1>
+        <p class="sub">O que aparece no vídeo e no modo transe. A prévia é desenhada pelo mesmo motor da exportação.</p>
+        <div class="grade g2">
+          <div class="col coluna-fixa">
+            <div class="tela"><img id="previa-img" alt="prévia"><span class="selo" id="previa-fps">prévia</span></div>
+            <div class="linha"><button class="bt" id="previa-play">⏸ pausar</button><button class="bt" id="tl-surpresa">🎲 Surpreenda-me</button><span class="dica" id="previa-info"></span></div>
+            <div class="painel col">
+              <label class="campo">Paleta<select data-bind="visual.paleta" id="sel-paleta"></select></label>
+              <label class="campo"><span class="rot">Velocidade <em data-mostra="visual.velocidade"></em></span><input type="range" min="0.2" max="3" step="0.05" data-bind="visual.velocidade" data-tipo="n"></label>
+              <label class="campo"><span class="rot">Brilho <em data-mostra="visual.brilho"></em></span><input type="range" min="0.4" max="1.6" step="0.05" data-bind="visual.brilho" data-tipo="n"></label>
+              <label class="campo"><span class="rot">Vinheta <em data-mostra="visual.vinheta"></em></span><input type="range" min="0" max="1.5" step="0.05" data-bind="visual.vinheta" data-tipo="n"></label>
+            </div>
+          </div>
+          <div class="col">
+            <div class="painel"><h3>Camada principal</h3><div class="grade gauto" id="lista-camadas"></div></div>
+            <div class="painel col">
+              <h2>✨ Efeitos de transe</h2>
+              <p class="dica">Movimento, ângulos cruzados e distorções suaves por cima da tela. Dá para misturar todos.</p>
+              <label class="campo">Ritmo dos efeitos<select data-bind="visual.efeito_ritmo"><option value="respiracao">no ritmo da respiração</option><option value="batida">no ritmo da dose (1/8 da batida)</option><option value="livre">livre e lento</option></select></label>
+              <label class="campo"><span class="rot">🔄 Giro lento <em data-mostra="visual.efeito_rotacao"></em></span><input type="range" min="0" max="1" step="0.05" data-bind="visual.efeito_rotacao" data-tipo="n"></label>
+              <label class="campo"><span class="rot">🔍 Zoom que respira <em data-mostra="visual.efeito_zoom"></em></span><input type="range" min="0" max="1" step="0.05" data-bind="visual.efeito_zoom" data-tipo="n"></label>
+              <label class="campo"><span class="rot">🌊 Ondulação suave <em data-mostra="visual.efeito_ondulacao"></em></span><input type="range" min="0" max="1" step="0.05" data-bind="visual.efeito_ondulacao" data-tipo="n"></label>
+              <label class="campo"><span class="rot">🌀 Redemoinho <em data-mostra="visual.efeito_redemoinho"></em></span><input type="range" min="0" max="1" step="0.05" data-bind="visual.efeito_redemoinho" data-tipo="n"></label>
+              <label class="campo"><span class="rot">✖ Giros cruzados <em data-mostra="visual.efeito_cruzamento"></em></span><input type="range" min="0" max="1" step="0.05" data-bind="visual.efeito_cruzamento" data-tipo="n"></label>
+              <label class="campo"><span class="rot">🎨 Pulso de cor <em data-mostra="visual.efeito_cor"></em></span><input type="range" min="0" max="1" step="0.05" data-bind="visual.efeito_cor" data-tipo="n"></label>
+              <div class="linha"><button class="bt mini" data-efx="hipnose">🌀 hipnose clássica</button><button class="bt mini" data-efx="viagem">🚀 viagem</button><button class="bt mini" data-efx="suave">🍃 bem suave</button><button class="bt mini" data-efx="zero">↺ sem efeitos</button></div>
+            </div>
+            <div class="painel col">
+              <label class="campo">2ª camada (mistura de luz)<select data-bind="visual.camada2" id="sel-camada2"></select></label>
+              <label class="campo"><span class="rot">Força da 2ª camada <em data-mostra="visual.mistura2"></em></span><input type="range" min="0" max="1" step="0.05" data-bind="visual.mistura2" data-tipo="n"></label>
+              <div id="box-mandala" class="col">
+                <label class="campo">Estilo da mandala (46)<select data-bind="mandala.estilo" id="sel-estilo"></select></label>
+                <label class="campo">Fundo da mandala (31)<select data-bind="mandala.fundo" id="sel-fundo"></select></label>
+                <label class="campo"><span class="rot">Profundidade 3D (inclinação) <em data-mostra="mandala.inclinacao"></em></span><input type="range" min="0" max="60" step="1" data-bind="mandala.inclinacao" data-tipo="n" id="rg-inclinacao"></label>
+                <label class="campo">Movimento da mandala<select data-bind="mandala.movimento" id="sel-movimento"><option value="normal">normal</option><option value="reduzido">reduzido (mais lento)</option><option value="estatico">parado (sem movimento)</option></select></label>
+                <div class="linha"><button class="bt mini" id="bt-diagnostico" title="Abre a ficha técnica do estilo: vista de frente, vista inclinada, cores da paleta e medidas">🔬 Diagnóstico do estilo</button></div>
+              </div>
+              <label class="campo">Padrão do caleidoscópio<select data-bind="visual.padrao" id="sel-padrao"></select></label>
+              <label class="campo"><span class="rot">Simetria do caleidoscópio <em data-mostra="visual.simetria"></em></span><input type="range" min="3" max="24" step="1" data-bind="visual.simetria" data-tipo="n"></label>
+              <label class="campo">Guia de respiração<select data-bind="mandala.respiracao" id="sel-resp"></select></label>
+              <label class="campo">Texto das frases<select data-bind="visual.texto_estilo"><option value="neon">neon</option><option value="suave">suave</option><option value="off">sem texto</option></select></label>
+              <label class="campo">Imagem de foco<select data-bind="imagem_foco" id="sel-foco"></select></label>
+              <label class="campo"><span class="rot">Opacidade da imagem <em data-mostra="imagem_opacidade"></em></span><input type="range" min="0" max="1" step="0.05" data-bind="imagem_opacidade" data-tipo="n"></label>
+              <label class="campo"><span class="rot">⚠ Pulso de luz na batida <em data-mostra="visual.pulso_luz"></em></span><input type="range" min="0" max="0.3" step="0.01" data-bind="visual.pulso_luz" data-tipo="n" id="rg-pulso"></label>
+              <p class="dica">O pulso faz a tela respirar na frequência da dose. Deixe em 0 se tiver sensibilidade à luz.</p>
+            </div>
+          </div>
+        </div>
+        <div class="painel mt col">
+          <div class="linha" style="justify-content:space-between"><h2 style="margin:0">🎨 Galeria de padrões</h2><span class="dica" id="tl-gal-info">clique para usar na tela de transe</span></div>
+          <div class="linha tl-abas" id="tl-abas">
+            <button class="bt mini on" data-aba="estilos">🌸 Estilos</button>
+            <button class="bt mini" data-aba="fundos">🌀 Fundos</button>
+            <button class="bt mini" data-aba="salvos">⭐ Meus padrões</button>
+            <button class="bt mini" data-aba="desenhos">🖌 Meus desenhos</button>
+          </div>
+          <div class="linha tl-grupos" id="tl-grupos"></div>
+          <div class="tl-galeria" id="tl-galeria"></div>
+        </div>
+
+        <div class="painel mt col">
+          <h2>✨ Gerador de padrões</h2>
+          <p class="dica">Cria padrões novos a partir dos que já existem. Gostou de algum? Clique em ⭐ para salvar: ele entra em “Meus padrões” e pode ser usado em qualquer sessão.</p>
+          <div class="tl-gerador">
+            <div class="tl-base"><img id="tl-base-img" alt=""><div><small class="dica">padrão de partida</small><b id="tl-base-nome">—</b><small class="dica">clique num padrão da galeria para trocar</small></div></div>
+            <div class="col" style="gap:10px">
+              <div class="linha tl-modos" id="tl-modos">
+                <button class="bt mini on" data-modo="variar">🔄 Variações deste</button>
+                <button class="bt mini" data-modo="aleatorio">🎲 Aleatório</button>
+                <button class="bt mini" data-modo="cruzar">🧬 Cruzar com outro</button>
+              </div>
+              <label class="campo" id="tl-outro-box" style="display:none">Segundo padrão<select id="tl-outro"></select></label>
+              <label class="campo"><span class="rot">Quanto muda <em id="tl-forca-v">0.35</em></span><input type="range" min="0.05" max="1" step="0.05" value="0.35" id="tl-forca"></label>
+              <label class="troca"><input type="checkbox" id="tl-var-fundo" checked><i></i>variar o fundo junto</label>
+              <div class="linha"><button class="bt neon" id="tl-gerar">✨ Gerar 8 padrões</button><span class="dica" id="tl-ger-msg"></span></div>
+            </div>
+          </div>
+          <div class="tl-galeria" id="tl-gerados"></div>
+        </div>
+
+        <div class="painel mt col">
+          <h2>🎬 Vídeo de transe para o YouTube</h2>
+          <p class="dica">Grava em MP4 (H.264 + AAC, o formato que o YouTube recomenda) e cria junto a capa 1280×720 e o texto da descrição. Nada é enviado: os arquivos ficam na pasta de vídeos para você postar.</p>
+          <div class="grade g2">
+            <div class="col" style="gap:10px">
+              <label class="campo">Título do vídeo<input type="text" id="yt-titulo" maxlength="90" placeholder="ex.: Transe Theta profundo · 30 min"></label>
+              <div class="linha tl-modos" id="yt-modo">
+                <button class="bt mini on" data-yt="tela">🌀 Só tela + frequência</button>
+                <button class="bt mini" data-yt="sessao">🗣 Sessão completa (com voz)</button>
+              </div>
+              <label class="campo" id="yt-dur-box"><span class="rot">Duração <em id="yt-dur-v">10 min</em></span><input type="range" min="1" max="180" step="1" value="10" id="yt-dur"></label>
+              <div class="linha tl-modos" id="yt-res">
+                <button class="bt mini on" data-res="1080p">1080p</button><button class="bt mini" data-res="4k">4K</button><button class="bt mini" data-res="720p">720p</button>
+              </div>
+              <p class="dica" id="yt-estimativa"></p>
+              <div class="linha"><button class="bt neon" id="yt-gravar">🎬 Gravar vídeo para o YouTube</button><button class="bt perigo" id="yt-cancelar" style="display:none">✖ cancelar</button></div>
+              <div class="vz-banco-barra"><i id="yt-barra"></i></div>
+              <span class="dica" id="yt-msg"></span>
+            </div>
+            <div class="col" style="gap:10px">
+              <div class="tela yt-capa"><img id="yt-capa" alt="capa"><span class="selo">capa 1280×720</span></div>
+              <label class="campo">Descrição pronta para colar<textarea id="yt-desc" rows="8" readonly placeholder="aparece aqui quando o vídeo terminar"></textarea></label>
+              <div class="linha" id="yt-links"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ DESENHO ============ -->
+      <section class="pagina" id="pg-desenho">
+        <h1>🎨 Desenho de <span class="gr">Padrões</span></h1>
+        <p class="sub">Desenhe com espelho radial na tela inteira, aberta até os cantos. O padrão vira caleidoscópio vivo, sem círculo, na tela de transe e nas imagens.</p>
+        <div class="prancheta">
+          <div class="painel"><div class="desenho-box"><canvas id="tela-desenho" width="900" height="900"></canvas><canvas id="guias-desenho" width="900" height="900"></canvas></div></div>
+          <div class="painel col">
+            <label class="campo"><span class="rot">Gomos de simetria <em id="ds-sim-v">8</em></span><input type="range" id="ds-sim" min="1" max="24" value="8"></label>
+            <label class="troca"><input type="checkbox" id="ds-espelho" checked><i></i>espelhar cada gomo</label>
+            <label class="troca"><input type="checkbox" id="ds-guias" checked><i></i>mostrar guias (não aparecem no padrão)</label>
+            <label class="campo"><span class="rot">Espessura <em id="ds-esp-v">6</em></span><input type="range" id="ds-esp" min="1" max="40" value="6"></label>
+            <label class="troca"><input type="checkbox" id="ds-brilho" checked><i></i>brilho neon</label>
+            <label class="troca"><input type="checkbox" id="ds-arco"><i></i>pincel arco-íris</label>
+            <h3>Cores</h3><div class="cores" id="ds-cores"></div>
+            <input type="color" id="ds-cor" value="#2ef2ff" style="width:100%;height:36px;border-radius:10px;border:1px solid var(--borda);background:none">
+            <div class="linha"><button class="bt mini" id="ds-borracha">🧽 borracha</button><button class="bt mini" id="ds-desfazer">↶ desfazer</button><button class="bt mini perigo" id="ds-limpar">limpar</button></div>
+            <div class="linha"><button class="bt mini" id="ds-aleatorio">🎲 rabisco mágico</button></div>
+            <input type="text" id="ds-nome" placeholder="nome do padrão" value="meu padrao">
+            <button class="bt neon" id="ds-salvar">💾 Salvar e usar no caleidoscópio</button>
+          </div>
+        </div>
+        <div class="painel mt"><h2>Seus padrões</h2><div class="galeria" id="gal-padroes"></div></div>
+      </section>
+
+      <!-- ============ IMAGENS ============ -->
+      <section class="pagina" id="pg-imagens">
+        <h1>🖼 Criar <span class="gr">Imagens</span></h1>
+        <p class="sub">Imagens de foco em alta resolução: fractais, geometria sagrada e arte procedural.</p>
+        <div class="grade gauto" id="lista-geradores"></div>
+        <div class="grade g2 mt">
+          <div class="painel col">
+            <label class="campo">Paleta<select id="im-paleta"></select></label>
+            <div class="linha"><label class="campo" style="flex:1">Semente<input type="number" id="im-semente" value="7"></label><button class="bt" id="im-dado" style="margin-top:18px">🎲</button></div>
+            <label class="campo"><span class="rot">Complexidade <em id="im-comp-v">0.5</em></span><input type="range" id="im-comp" min="0" max="1" step="0.05" value="0.5"></label>
+            <label class="campo">Resolução<select id="im-res"></select></label>
+            <label class="campo">Padrão (para o caleidoscópio)<select id="im-padrao"></select></label>
+            <button class="bt neon grande" id="im-gerar">✨ Gerar imagem</button>
+          </div>
+          <div class="painel col"><div class="tela"><img id="im-resultado" alt=""><span class="selo" id="im-info">resultado</span></div>
+            <div class="linha"><button class="bt" id="im-usar" disabled>🎯 Usar como imagem de foco</button></div></div>
+        </div>
+        <div class="painel mt"><h2>Galeria</h2><div class="galeria" id="gal-imagens"></div></div>
+      </section>
+
+      <!-- ============ EXPORTAR ============ -->
+      <section class="pagina" id="pg-exportar">
+        <h1>🎬 <span class="gr">Exportar</span></h1>
+        <p class="sub">Áudio para ouvir em qualquer lugar ou vídeo completo em alta qualidade. Use vários núcleos do processador.</p>
+        <div class="grade g2">
+          <div class="painel col"><h2>🎧 Áudio da sessão</h2>
+            <div class="seg" id="ex-fmt"><button data-v="mp3" class="on">MP3</button><button data-v="m4a">M4A</button><button data-v="wav">WAV (sem perda)</button></div>
+            <button class="bt neon grande" id="ex-audio">🎧 Exportar áudio</button></div>
+          <div class="painel col"><h2>🎬 Vídeo da sessão</h2>
+            <div class="seg" id="ex-res"><button data-v="720p">720p</button><button data-v="1080p" class="on">1080p</button><button data-v="vertical">Vertical 1080×1920</button><button data-v="4k">4K (lento)</button></div>
+            <div class="seg" id="ex-fps"><button data-v="24">24 fps</button><button data-v="30" class="on">30 fps</button></div>
+            <div class="seg" id="ex-qual"><button data-v="boa">boa</button><button data-v="alta" class="on">alta</button><button data-v="maxima">máxima</button></div>
+            <div class="dica" id="ex-estimativa"></div>
+            <button class="bt neon grande" id="ex-video">🎬 Exportar vídeo</button></div>
+        </div>
+        <div class="painel mt" id="ex-job" style="display:none">
+          <div class="linha"><b id="ex-job-tit">Trabalhando…</b><span class="espaco"></span><button class="bt mini perigo" id="ex-cancelar">cancelar</button></div>
+          <div class="barra mt"><i id="ex-barra"></i></div>
+          <div class="dica mt" id="ex-msg"></div>
+        </div>
+        <div class="grade g2 mt">
+          <div class="painel"><h2>Vídeos</h2><div class="lista-saida" id="ex-videos"></div></div>
+          <div class="painel"><h2>Áudios</h2><div class="lista-saida" id="ex-audios"></div></div>
+        </div>
+      </section>
+
+      <!-- ============ BIBLIOTECA ============ -->
+      <section class="pagina" id="pg-biblioteca">
+        <h1>📚 <span class="gr">Biblioteca</span></h1>
+        <p class="sub">Todas as suas sessões salvas. Apagar manda para a lixeira da pasta <kbd>sessoes\_lixeira</kbd>.</p>
+        <div class="grade gauto2" id="lista-sessoes"></div>
+      </section>
+
+      <!-- ============ APRENDIZADO ============ -->
+      <section class="pagina" id="pg-aprendizado">
+        <h1>🧠 <span class="gr">Aprendizado</span></h1>
+        <p class="sub">Depois de cada transe, dê uma nota. O laboratório cruza as notas com cada escolha e passa a sugerir o que funciona para você.</p>
+        <div class="grade g3">
+          <div class="painel"><div class="numero" id="ap-total">0<small>sessões avaliadas</small></div></div>
+          <div class="painel"><div class="numero" id="ap-media">–<small>pontuação média</small></div></div>
+          <div class="painel col"><button class="bt neon" id="ap-sugerir">🔮 Sugerir a próxima sessão</button><div class="dica" id="ap-sug"></div></div>
+        </div>
+        <div class="painel mt"><h2>Avaliar a sessão atual</h2><button class="bt" id="ap-avaliar">⭐ Avaliar agora</button></div>
+        <div class="grade g2 mt" id="ap-rankings"></div>
+        <div class="painel mt col">
+          <div class="linha" style="justify-content:space-between"><h2 style="margin:0">🧬 Grafo de aprendizado</h2><span class="dica" id="gr-info"></span></div>
+          <p class="dica">Por baixo do programa, tudo o que você usa vira nós e arestas, no mesmo formato do cérebro do Nerael (nós de capacidade, arestas com peso, acertos e falhas, região HIPNOLAB): teste de sensibilidade, teclas durante o transe, notas, exportações, padrões salvos, pronúncia conferida e voz escolhida. Depois esse pedaço é encaixado no cérebro com a experiência junto.</p>
+          <div class="grade gr-grade">
+            <canvas id="gr-cv" class="gr-cv"></canvas>
+            <div class="col" style="gap:8px">
+              <button class="bt neon" id="gr-pulso">⚡ Pulso: o que o grafo recomenda</button>
+              <div id="gr-sug" class="gr-sug"><span class="dica">Clique para o grafo acender os efeitos bons e correr as arestas até as variáveis.</span></div>
+            </div>
+          </div>
+          <div id="gr-top" class="gr-top"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<!-- ============ PLAYER ============ -->
+<div id="player">
+  <img id="pl-img" alt="">
+  <video id="pl-video" playsinline></video>
+  <div class="frase-viva" id="pl-frase"></div>
+  <div class="pl-feedback" id="pl-feedback"></div>
+  <div class="carregando" id="pl-carregando"><div><div class="vortice"></div><p id="pl-msg">Preparando a voz e o som…</p><div class="barra" id="pl-progresso" style="width:min(420px,80vw);margin:10px auto"><i></i></div><p class="dica">Na primeira vez a voz é gravada frase por frase; depois fica guardada e abre na hora.</p></div></div>
+  <audio id="pl-audio"></audio>
+  <div class="controles">
+    <button class="bt" id="pl-pausa">⏸</button>
+    <span class="chip" id="pl-tempo">0:00</span>
+    <div class="barra" id="pl-barra"><i></i></div>
+    <div class="seg" id="pl-modo"><button data-v="vivo" class="on">ao vivo</button><button data-v="cinema">cinema (mais fluido)</button></div>
+    <span class="dica pl-dica" title="Segure mais tempo = mais forte. Vira aprendizado.">A S D F ajuda · J K L Ç atrapalha · <b id="pl-fb-n">0</b></span>
+    <button class="bt" id="pl-tela">⛶</button>
+    <button class="bt perigo" id="pl-sair">✕ sair <kbd>Esc</kbd></button>
+  </div>
+</div>
+
+<!-- ============ MODAL AVALIAR ============ -->
+<div class="fundo-modal" id="modal-avaliar">
+  <div class="painel modal col">
+    <h2>Como foi o transe?</h2>
+    <div class="estrelas" id="av-estrelas"></div>
+    <label class="campo"><span class="rot">Profundidade sentida <em id="av-prof-v">5</em></span><input type="range" id="av-prof" min="1" max="10" value="5"></label>
+    <textarea id="av-coment" placeholder="algo que gostou ou não (opcional)"></textarea>
+    <div class="linha"><button class="bt neon" id="av-enviar">Enviar nota</button><button class="bt" id="av-fechar">agora não</button></div>
+  </div>
+</div>
+
+<div id="toasts"></div>
+<div id="tocando" style="display:none"><span id="tocando-nome">🔊 prévia</span><button class="bt mini" id="tocando-parar">⏹ parar</button></div>
+<div id="aviso-motor" style="display:none">⚠️ O motor do HIPNO·LAB não está respondendo. Se você fechou a janela preta, abra o <b>INICIAR.bat</b> de novo.</div>
+<canvas id="confete"></canvas>
+<script src="/web/icones.js"></script>
+<script src="/web/app.js"></script>
+</body>
+</html>
