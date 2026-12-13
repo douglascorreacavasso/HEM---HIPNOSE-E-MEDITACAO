@@ -44,3 +44,11 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 - Módulo `preferencias/`: mandala estática, orientação textual e pausa silenciosa, 30 segundos, interrupção manual e ao ocultar a página, avaliação de conforto, atenção e vontade de repetir (1–5). Não mede hipnotizabilidade ou transe; não é instrumento clínico. Duas avaliações por opção antes de comparar; desconforto exclui a opção da recomendação. Empates preservados.
 - PT-BR/EN, exportação JSON voluntária, sem armazenamento persistente ou envio de respostas. Acessível pelo INDEX. Sem áudio automático ou luzes piscando.
 - Homologação parcial: APROVADO — 3009 verificações de lógica JavaScript, sendo 9 casos dirigidos e 3.000 asserções em 1.000 cenários sintéticos (combinações repetidas); não são testes de navegador. NÃO TESTADO — interface real, dispositivos, exportação no navegador, integração desktop e instalação. Nenhum release de instalador publicado. O código desktop citado em DESENHO.md não está na árvore revisada; não foi substituído.
+
+
+## 13/12/2026 — sincronização das correções de biblioteca no programa original
+
+- Base: commit `c349dad08758f4f8aed5cc9e42c71c405cd6624d`, que trouxe o aplicativo original em `PROGRAMA/`. Foram mantidos os motores existentes e recuperado o uso do ícone original no INDEX.
+- Salvamento atômico por arquivo temporário exclusivo e fsync; trava por processo, nomes únicos, edição de sessões homônimas, lixeira sem sobrescrita, restauração com validação de caminho e origem local. Interface com lixeira expansível e confirmação ao duplicar se houver alterações pendentes.
+- Evidência: a suíte de 16 testes HTTP da consolidação local (incluindo 24 salvamentos concorrentes e 12 tentativas de restaurar o mesmo arquivo) foi reexecutada com sucesso no ambiente Linux antes da portabilidade. A versão publicada é um port incremental sobre o novo commit remoto; a suíte ainda precisa ser executada nesse checkout. Interface, concorrência entre processos e instaladores: NÃO TESTADO. MultiLab e demais lotes locais ainda não foram sincronizados integralmente.
+- Regressão reproduzível: `python PROGRAMA/testes/test_biblioteca_http.py`, com dependências do programa instaladas. Usa pasta temporária, não a biblioteca real.

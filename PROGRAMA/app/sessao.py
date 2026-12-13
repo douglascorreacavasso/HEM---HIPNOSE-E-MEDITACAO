@@ -6,7 +6,7 @@ Uma sessao e um documento JSON com tudo: imagem de foco, lista de frases,
 config de mandala, config de frequencia, voz, respiracao, modo (transe/guiado).
 Isso e o "doc" que o Doug pediu pra salvar/importar/ler-todos-da-pasta.
 """
-import os, json, datetime, glob
+import os, json, datetime, glob, tempfile
 
 # limite de frases (o Doug pediu um limite)
 LIMITE_FRASES = 80   # 15/11: induções completas (chakras) passam de 40 frases
@@ -136,14 +136,30 @@ def _slug(nome):
     return base.replace(" ", "_") or "sessao"
 
 
+def gravar_json_atomico(caminho, dados):
+    """Grava em arquivo temporário exclusivo, na mesma pasta; nunca trunca o original."""
+    pasta = os.path.dirname(os.path.abspath(caminho))
+    fd, tmp = tempfile.mkstemp(prefix=".hem-", suffix=".tmp", dir=pasta)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump(dados, f, ensure_ascii=False, indent=2, allow_nan=False)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, caminho)
+    finally:
+        try:
+            os.unlink(tmp)
+        except FileNotFoundError:
+            pass
+
+
 def salvar(sessao, pasta=PASTA_SESSOES):
     """Salva a sessao como .hipnose.json na pasta. Retorna caminho."""
     os.makedirs(pasta, exist_ok=True)
     sessao["salva_em"] = datetime.datetime.now().isoformat(timespec="seconds")
     nome = _slug(sessao.get("nome", "sessao"))
     caminho = os.path.join(pasta, f"{nome}.hipnose.json")
-    with open(caminho, "w", encoding="utf-8") as f:
-        json.dump(sessao, f, ensure_ascii=False, indent=2)
+    gravar_json_atomico(caminho, sessao)
     return caminho
 
 

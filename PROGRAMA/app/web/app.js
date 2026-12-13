@@ -75,6 +75,7 @@ const ESF = {
 async function api(rota, corpo) {
   const op = corpo === undefined ? {} : { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corpo) };
   const base = rota.split("?")[0];
+  if (base === "/api/sessao/restaurar" && op.headers) op.headers["X-HEM-Action"] = "restaurar-sessao";
   const eid = corpo !== undefined && !ESF.rapidas.some((x) => base.startsWith(x)) ? ESF.inicio(base) : null;
   let ok = false;
   try { const j = await apiCru(rota, op); ok = true; return j; }
@@ -1236,17 +1237,56 @@ $("#pg-exportar").addEventListener("click", async (e) => {
 });
 
 // ------------------------------------------------------------------ BIBLIOTECA
+let bibliotecaVersao = 0;
 AO_ENTRAR.biblioteca = async () => {
+  const versao = ++bibliotecaVersao;
   const L = await api("/api/sessoes");
+  if (versao !== bibliotecaVersao) return;
   $("#lista-sessoes").innerHTML = L.map((s) => `<div class="carta ${s.arquivo === ARQ ? "on" : ""}"><span class="em">${s.modo === "guiado" ? "🕉" : "🌀"}</span><b>${esc(s.nome)}</b>
       <small>${s.n_frases} frases · ${esc((s.salva_em || "").replace("T", " "))}</small>
       <div class="linha mt"><button class="bt mini" data-abrir="${esc(s.arquivo)}">abrir</button><button class="bt mini" data-dup="${esc(s.arquivo)}">duplicar</button><button class="bt mini perigo" data-apagar="${esc(s.arquivo)}">lixeira</button></div></div>`).join("") || `<div class="painel dica">Nenhuma sessão salva ainda.</div>`;
+  try {
+    const T = await api("/api/sessoes/lixeira");
+    if (versao !== bibliotecaVersao) return;
+    const lista = $("#lista-lixeira");
+    lista.replaceChildren();
+    for (const s of T) {
+      const card = document.createElement("div"); card.className = "carta";
+      const nome = document.createElement("b"); nome.textContent = s.nome;
+      const arquivo = document.createElement("small"); arquivo.textContent = s.arquivo.split("/").pop();
+      card.append(nome, arquivo);
+      if (s.valido) {
+        const bt = document.createElement("button"); bt.className = "bt mini";
+        bt.type = "button"; bt.dataset.restaurar = s.arquivo;
+        bt.textContent = "restaurar"; bt.title = "Recuperar sem sobrescrever";
+        card.append(bt);
+      } else {
+        const aviso = document.createElement("small"); aviso.textContent = "Arquivo inválido — preservado";
+        card.append(aviso);
+      }
+      lista.append(card);
+    }
+    if (!T.length) lista.textContent = "Lixeira vazia.";
+  } catch (er) {
+    if (versao === bibliotecaVersao) $("#lista-lixeira").textContent = "Não foi possível listar a lixeira: " + er.message;
+  }
 };
+$("#lista-lixeira").addEventListener("click", async (e) => {
+  const b = e.target.closest("[data-restaurar]");
+  if (!b || b.disabled) return;
+  b.disabled = true;
+  try {
+    await api("/api/sessao/restaurar", {arquivo: b.dataset.restaurar});
+    toast("Sessão restaurada");
+    await AO_ENTRAR.biblioteca();
+  } catch (er) { toast(esc(er.message), "erro"); }
+  finally { b.disabled = false; }
+});
 $("#lista-sessoes").addEventListener("click", async (e) => {
   const b = e.target.closest("button"); if (!b) return;
   try {
     if (b.dataset.abrir) { if (SUJO && !confirm("Descartar as mudanças não salvas?")) return; aplicarSessao(await api("/api/sessao?arquivo=" + encodeURIComponent(b.dataset.abrir)), b.dataset.abrir); toast("📂 Sessão aberta"); ir("painel"); }
-    if (b.dataset.dup) { const s = await api("/api/sessao?arquivo=" + encodeURIComponent(b.dataset.dup)); s.nome += " (cópia)"; aplicarSessao(s, null, true); await salvar(); AO_ENTRAR.biblioteca(); }
+    if (b.dataset.dup) { if (SUJO && !confirm("Descartar as mudanças não salvas?")) return; const s = await api("/api/sessao?arquivo=" + encodeURIComponent(b.dataset.dup)); s.nome += " (cópia)"; aplicarSessao(s, null, true); await salvar(); AO_ENTRAR.biblioteca(); }
     if (b.dataset.apagar && confirm("Mandar esta sessão para a lixeira?")) { await api("/api/sessao/apagar", { arquivo: b.dataset.apagar }); if (b.dataset.apagar === ARQ) ARQ = null; AO_ENTRAR.biblioteca(); }
   } catch (er) { toast(esc(er.message), "erro"); }
 });

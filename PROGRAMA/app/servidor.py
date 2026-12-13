@@ -200,35 +200,119 @@ def _novo_job(tipo, funcao):
     return jid
 
 
-def salvar_sessao(s, arquivo_atual=None):
-    """Revisao 10/11: (1) uma sessao NOVA com nome igual a outra ganha sufixo
-    _2, _3... em vez de apagar a outra; (2) RENOMEAR uma sessao move o arquivo
-    (antes ficava uma copia com o nome velho)."""
-    import datetime as _dt
-    s["salva_em"] = _dt.datetime.now().isoformat(timespec="seconds")
-    base = S._slug(s.get("nome", "sessao"))
-    atual = None
-    if arquivo_atual:
-        try:
-            atual = _seguro(str(arquivo_atual), [PASTAS["sessoes"]])
-        except ValueError:
-            atual = None
-        if atual and not os.path.isfile(atual):
-            atual = None
-    destino = os.path.join(PASTAS["sessoes"], base + ".hipnose.json")
-    if atual and os.path.normcase(destino) == os.path.normcase(atual):
-        alvo = atual
-    else:
-        alvo, k = destino, 2
-        while os.path.exists(alvo):
-            alvo = os.path.join(PASTAS["sessoes"], f"{base}_{k}.hipnose.json"); k += 1
-    tmp = alvo + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(s, f, ensure_ascii=False, indent=2)
-    os.replace(tmp, alvo)
-    if atual and os.path.normcase(atual) != os.path.normcase(alvo):
-        os.remove(atual)
+_sessao_lock = threading.RLock()
+
+
+def _arquivo_sessao(arquivo):
+    """Aceita somente documentos de sessão na raiz da biblioteca, sem links simbólicos."""
+    cam = _seguro(str(arquivo), [PASTAS["sessoes"]])
+    raiz = os.path.realpath(PASTAS["sessoes"])
+    if (os.path.normcase(os.path.realpath(os.path.dirname(cam))) != os.path.normcase(raiz)
+            or not cam.endswith(".hipnose.json") or os.path.islink(cam)):
+        raise ValueError("arquivo de sessão inválido")
+    return cam
+
+
+def _nome_disponivel_sessao(pasta, nome):
+    alvo = os.path.join(pasta, nome + ".hipnose.json")
+    k = 2
+    while os.path.lexists(alvo):
+        alvo = os.path.join(pasta, f"{nome}_{k}.hipnose.json")
+        k += 1
     return alvo
+
+
+def salvar_sessao(s, arquivo_atual=None):
+    """Serializa alterações da biblioteca neste servidor; grava antes de remover o nome antigo."""
+    with _sessao_lock:
+        s["salva_em"] = datetime.datetime.now().isoformat(timespec="seconds")
+        base = S._slug(str(s.get("nome", "sessao")))
+        atual = _arquivo_sessao(arquivo_atual) if arquivo_atual else None
+        if atual and not os.path.isfile(atual):
+            raise ValueError("sessão original não encontrada; recarregue a biblioteca")
+        destino = os.path.join(PASTAS["sessoes"], base + ".hipnose.json")
+        mesmo_nome = False
+        if atual:
+            try:
+                with open(atual, encoding="utf-8") as f:
+                    mesmo_nome = json.load(f).get("nome") == s.get("nome")
+            except (ValueError, AttributeError):
+                pass
+        if atual and (mesmo_nome or os.path.normcase(destino) == os.path.normcase(atual)):
+            alvo = atual
+        else:
+            alvo = _nome_disponivel_sessao(PASTAS["sessoes"], base)
+        S.gravar_json_atomico(alvo, s)
+        if atual and os.path.normcase(atual) != os.path.normcase(alvo):
+            os.remove(atual)
+        return alvo
+
+
+def _pasta_lixeira():
+    pasta = PASTAS["lixeira"]
+    raiz = os.path.realpath(PASTAS["sessoes"])
+    if (os.path.islink(pasta) or
+            os.path.normcase(os.path.realpath(pasta)) != os.path.normcase(os.path.join(raiz, "_lixeira"))):
+        raise ValueError("lixeira inválida")
+    return pasta
+
+
+def listar_lixeira():
+    """Lista somente arquivos regulares; não segue links nem lê fora da lixeira."""
+    with _sessao_lock:
+        pasta = _pasta_lixeira()
+        if not os.path.isdir(pasta):
+            return []
+        itens = []
+        for nome in sorted(os.listdir(pasta)):
+            cam = os.path.join(pasta, nome)
+            if not nome.endswith(".hipnose.json") or os.path.islink(cam) or not os.path.isfile(cam):
+                continue
+            item = {"arquivo": _rel(cam), "nome": nome, "valido": False}
+            try:
+                with open(cam, encoding="utf-8") as f:
+                    dados = json.load(f)
+                if not isinstance(dados, dict):
+                    raise ValueError("sessão inválida")
+                item.update(nome=str(dados.get("nome") or nome), valido=True)
+            except (OSError, ValueError, UnicodeError):
+                pass
+            itens.append(item)
+        return itens
+
+
+def restaurar_sessao(arquivo):
+    """Recupera o documento original, sem alterar o conteúdo nem sobrescrever outra sessão."""
+    with _sessao_lock:
+        pasta = _pasta_lixeira()
+        cam = _seguro(str(arquivo), [pasta])
+        if (os.path.normcase(os.path.dirname(cam)) != os.path.normcase(pasta)
+                or not cam.endswith(".hipnose.json") or os.path.islink(cam)
+                or not os.path.isfile(cam)):
+            raise ValueError("arquivo da lixeira inválido ou não encontrado")
+        with open(cam, encoding="utf-8") as f:
+            dados = json.load(f)
+        if not isinstance(dados, dict):
+            raise ValueError("sessão inválida; arquivo preservado na lixeira")
+        nome = os.path.basename(cam)[:-len(".hipnose.json")]
+        alvo = _nome_disponivel_sessao(PASTAS["sessoes"], nome)
+        # Mesmo volume: renomeação atômica. A trava protege os pedidos deste processo.
+        os.rename(cam, alvo)
+        return {"ok": True, "arquivo": _rel(alvo)}
+
+
+def apagar_sessao(arquivo):
+    """Move para lixeira sem sobrescrever sessões anteriormente excluídas."""
+    with _sessao_lock:
+        cam = _arquivo_sessao(arquivo)
+        if not os.path.isfile(cam):
+            return {"ok": True}
+        lixeira = _pasta_lixeira()
+        os.makedirs(lixeira, exist_ok=True)
+        nome = os.path.basename(cam)[:-len(".hipnose.json")]
+        alvo = _nome_disponivel_sessao(lixeira, nome)
+        shutil.move(cam, alvo)
+        return {"ok": True, "lixeira": _rel(alvo)}
 
 
 def _sessao_completa(s):
@@ -991,13 +1075,15 @@ class Handler(BaseHTTPRequestHandler):
                 return self._json(status())
             if r == "/api/sessao/nova":
                 return self._json(S.sessao_nova(q.get("nome", "Nova Sessão")))
+            if r == "/api/sessoes/lixeira":
+                return self._json(listar_lixeira())
             if r == "/api/sessoes":
                 lst = S.listar()
                 for it in lst:
                     it["arquivo"] = _rel(it.pop("caminho"))
                 return self._json(lst)
             if r == "/api/sessao":
-                return self._json(_sessao_completa(S.carregar(_seguro(q.get("arquivo", ""), [PASTAS["sessoes"]]))))
+                return self._json(_sessao_completa(S.carregar(_arquivo_sessao(q.get("arquivo", "")))))
             if r == "/api/roteiro/chakras/cantado":
                 out = []
                 for fr in CH.roteiro_meditacao_cantada(int(q.get("rep", 3))):
@@ -1100,11 +1186,17 @@ class Handler(BaseHTTPRequestHandler):
                 s = _sessao_completa(p.get("sessao") or {})
                 cam = salvar_sessao(s, p.get("arquivo"))
                 return self._json({"arquivo": _rel(cam), "sessao": s})
+            if r == "/api/sessao/restaurar":
+                porta = self.server.server_address[1]
+                host = self.headers.get("Host", "")
+                if (host not in (f"127.0.0.1:{porta}", f"localhost:{porta}")
+                        or self.headers.get("Origin") != "http://" + host
+                        or self.headers.get("X-HEM-Action") != "restaurar-sessao"
+                        or self.headers.get("Content-Type", "").split(";")[0].strip().lower() != "application/json"):
+                    return self._json({"erro": "Ação permitida somente na interface local"}, 403)
+                return self._json(restaurar_sessao(p.get("arquivo", "")))
             if r == "/api/sessao/apagar":
-                cam = _seguro(str(p.get("arquivo", "")), [PASTAS["sessoes"]])
-                if os.path.isfile(cam):
-                    shutil.move(cam, os.path.join(PASTAS["lixeira"], os.path.basename(cam)))
-                return self._json({"ok": True})
+                return self._json(apagar_sessao(p.get("arquivo", "")))
             if r == "/api/sessao/magica":
                 return self._json(sessao_magica(p))
             if r == "/api/roteiro":
