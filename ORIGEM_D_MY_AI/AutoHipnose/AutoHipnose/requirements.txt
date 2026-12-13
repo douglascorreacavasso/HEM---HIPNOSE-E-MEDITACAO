@@ -1,0 +1,14 @@
+# === Estudio de Auto-Hipnose - dependencias ===
+# Nucleo (obrigatorio):
+pillow>=10.0
+numpy>=1.24
+imageio>=2.31
+imageio-ffmpeg>=0.4.9
+
+# Voz offline (Windows SAPI5). Se falhar, o programa roda sem voz:
+pyttsx3>=2.90
+
+# Audio ao vivo multiplataforma (OPCIONAL).
+# No Windows ha o winsound nativo como fallback, entao isto e opcional.
+# Se der erro de compilacao, pode ignorar sem problema.
+# simpleaudio>=1.0.4
