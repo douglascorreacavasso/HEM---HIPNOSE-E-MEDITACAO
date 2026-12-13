@@ -1,0 +1,4 @@
+Origem: https://github.com/vbresan/MindfulnessMeditation
+Licença: MIT
+Baixado em: 17/11/2026 18:52 (zip do GitHub, sem executar nada)
+An android app for guided mindfulness meditation.

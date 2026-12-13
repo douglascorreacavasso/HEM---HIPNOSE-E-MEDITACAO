@@ -1,0 +1,14 @@
+.DS_Store
+.vscode
+
+bin/
+
+*.spsq
+*.spsc
+
+scripts/generated
+
+cmd/synapseq/synapseq.syso
+
+wasm/wasm_exec.js
+wasm/*.wasm

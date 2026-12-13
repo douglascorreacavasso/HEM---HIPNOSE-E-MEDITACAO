@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review SPSQ"
+  short_description: "Audit existing SynapSeq files read-only"
+  default_prompt: "Use $review-spsq to audit this existing SynapSeq sequence and produce a read-only report."

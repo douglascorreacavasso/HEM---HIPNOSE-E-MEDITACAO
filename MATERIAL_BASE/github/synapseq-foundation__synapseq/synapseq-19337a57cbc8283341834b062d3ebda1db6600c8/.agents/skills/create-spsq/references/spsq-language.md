@@ -1,0 +1,329 @@
+# SynapSeq SPSQ Language Reference
+
+## Contents
+
+- [File model](#file-model)
+- [Options and resources](#options-and-resources)
+- [Presets and inheritance](#presets-and-inheritance)
+- [Track forms](#track-forms)
+- [Values and limits](#values-and-limits)
+- [Timeline behavior](#timeline-behavior)
+- [Perceptual guidance](#perceptual-guidance)
+- [Complete examples](#complete-examples)
+- [Common failures](#common-failures)
+
+## File model
+
+An `.spsq` file is line-oriented and whitespace-tokenized. It has no quoted-string syntax. Blank lines are ignored.
+
+Write content in this order:
+
+1. top-level options;
+2. top-level preset declarations;
+3. tracks or overrides indented under their preset;
+4. top-level timeline entries.
+
+Options lock after the first preset, track, override, or timeline line. Presets, tracks, and overrides cannot appear after the timeline begins.
+
+Comments may appear anywhere:
+
+- `# text` is ignored structurally;
+- `## text` is also retained as sequence metadata.
+
+Names must start with an ASCII letter, contain only letters, digits, `_`, or `-`, and be at most 20 characters. Preset names are normalized to lowercase after loading; keep resource-name spelling consistent because ambiance and music lookups use their declared names. `silence` is reserved.
+
+## Options and resources
+
+Supported top-level forms:
+
+```spsq
+@samplerate 44100
+@volume 80
+@ambiance rain audio/rain
+@ambiance ocean
+@music bed audio/meditation
+@music theme
+@waveform softpulse 0 0 20 60 100 60 20 0
+@transition soft-land 0 2 12 42 78 96 100
+@extends presets/base
+```
+
+- Sample rate must be an integer greater than zero; default `44100`.
+- Volume must be an integer from `0` through `100`; default `100`.
+- The one-argument ambiance/music form uses the resource name as its path.
+- A local `@extends` path resolves to `.spsc`, not `.spsq`.
+- `.spsc` files use the same options and preset syntax but cannot contain timeline entries or another `@extends`.
+- Custom waveform definitions require 2 through 16384 decimal points in the range `0..100`. Their names are case-sensitive, unique across the merged sequence, and cannot be `sine`, `square`, `triangle`, or `sawtooth` in any letter case.
+- Custom transition definitions require 2 through 256 non-decreasing decimal points in `0..100`, beginning at `0` and ending at `100`. Names are case-sensitive, unique across the merged sequence, and cannot be `steady`, `ease-in`, `ease-out`, or `smooth` in any letter case.
+
+Local paths:
+
+- use `/`, never `\`;
+- must be relative and contain no `..` segment;
+- omit the file extension;
+- cannot contain spaces because the DSL has no quoting.
+
+Local ambiance resolves `.wav` first, then `.mp3`; WAV is preferable for seamless loops. Local music resolves `.mp3` first, then `.wav`; music is finite and does not loop automatically. Remote URLs must resolve to WAV or MP3 by extension or MIME type.
+
+Declare every ambiance, music, or custom waveform name before referencing it in a track.
+
+Custom waveform points are equally spaced around one cycle and linearly interpolated, including the segment from the final point back to the first. Values map as `0 -> -1`, `50 -> 0`, and `100 -> +1`. Use a custom waveform only when the requested shape cannot be expressed clearly with a built-in; do not add one merely for novelty.
+
+## Presets and inheritance
+
+Supported declarations:
+
+```spsq
+focus
+
+focus-base as template
+
+focus-strong from focus-base
+  track 1 amplitude +10
+```
+
+- A normal preset must contain at least one track.
+- Template presets cannot appear in the timeline.
+- `from` may reference only an earlier template preset.
+- An inherited preset cannot declare new tracks; modify inherited tracks with overrides.
+- A template itself cannot contain overrides.
+- Preset names must be unique. At most 31 user presets can coexist with built-in `silence`.
+- A preset has 16 channel slots. Direct track declarations fill them in order.
+
+Use a template only when all of these are true:
+
+- at least two playable presets reuse the same base;
+- the base contains multiple tracks whose declaration order and types stay aligned;
+- each derived preset changes only a few supported parameters.
+
+Prefer direct preset declarations when there is only one variant, the preset has one simple track, most values would be overridden, or tracks/effect types need to be added, removed, or replaced. Templates reduce meaningful duplication; they are not the default way to declare every related preset.
+
+Override syntax is:
+
+```text
+  track INDEX KIND VALUE
+```
+
+The current parser accepts `INDEX` values `1` through `15`. Override kinds are `tone`, `binaural`, `monaural`, `isochronic`, `waveform`, `pan`, `modulation`, `doppler`, `shift`, `smooth`, `amplitude`, and `intensity`.
+
+Numeric overrides beginning with `+` or `-` are relative to the template value; unsigned values replace it. `track N amplitude VALUE` updates both channels, while `track N left VALUE` and `track N right VALUE` update one channel. The override must match the inherited track: for example, `smooth` requires noise, `binaural` requires a binaural track, and `pan` requires an existing pan effect. Waveform values are absolute built-in or declared custom names, not numeric.
+
+## Track forms
+
+Indent every track with exactly two ASCII spaces.
+
+### Tones
+
+```spsq
+  tone 220 amplitude 15
+  tone 220 amplitude left 15 right 10
+  tone 220 binaural 10 amplitude 15
+  tone 220 binaural left-right 10 amplitude 15
+  tone 220 binaural right-left 10 amplitude 15
+  tone 220 monaural 10 amplitude 15
+  tone 220 isochronic 10 amplitude 15
+  tone 220 isochronic standard 10 amplitude 15
+  tone 220 isochronic short 10 amplitude 15
+  tone 220 isochronic wide 10 amplitude 15
+  waveform triangle tone 220 binaural 10 amplitude 15
+  tone 220 effect pan 0.2 intensity 50 amplitude 15
+  tone 220 effect shift 10 intensity 25 amplitude 15
+  tone 220 binaural 10 effect doppler 0.8 intensity 40 amplitude 15
+  tone 220 binaural 10 effect shift 4 intensity 20 amplitude 15
+```
+
+Built-in waveforms are `sine` (default), `square`, `triangle`, and `sawtooth`; a declared custom waveform name is accepted in the same position. Tone effects are `pan`, `modulation`, `doppler`, and `shift`. When present, tokens must occur in the shown order: optional beat, optional effect, `intensity`, then `amplitude`.
+
+The waveform shapes pure, binaural, and monaural oscillators. On isochronic tracks, the same waveform shapes both the carrier and gate in `standard`/`short`; `wide` uses it only for the carrier. It also shapes pan, modulation, and doppler motion. Compatible timeline changes morph between custom and built-in tables while retaining phase. Sharp custom segments can add harmonics and aliasing because tables are not band-limited.
+
+`amplitude VALUE` sets both channels. `amplitude left LEFT right RIGHT` sets final channel percentages independently; `left` always requires `right`. Both values range from `0` through `100` and are applied after effects.
+
+**Binaural modifiers**
+
+Syntax: `tone 220 binaural [left-right|right-left] 10 amplitude 15`. The optional modifier precedes the non-negative beat value. Omitted/left-right gives 225 Hz left and 215 Hz right; right-left swaps them. These orientation modifiers are accepted only in binaural declarations. Numeric inherited overrides preserve the mode. Different modes use boundary crossfades; silence fades preserve the active mode. Effects process the resulting pair normally.
+
+**Isochronic modes**
+
+Syntax: `tone 220 isochronic [standard|short|wide] 10 amplitude 15`. The optional modifier precedes the non-negative beat rate. Omitted and `standard` preserve the existing audio exactly. `short` compresses one entire standard envelope cycle into the first half of each beat cycle, multiplies its gain by 0.75, and is silent during the second half. A smoothstep window fades each boundary over 8% of the compressed interval. Carrier waveform/frequency, beat rate and session duration are unchanged. No loudness compensation is applied; perceived subtlety depends on waveform and composition. Effects continue to process the generated signal; `effect modulation` is unchanged.
+
+Modifiers are exclusive to isochronic declarations, including `.spsc`; unknown, repeated or misplaced tokens and missing beat values are errors. Numeric inherited overrides preserve the mode and do not accept modifier tokens. Matching modes interpolate normally, mode changes use existing boundary crossfades (up to 30 seconds on each available side), and silence fades preserve the active mode. Monaural declarations do not accept tone modifiers.
+
+**Isochronic wide**
+
+`tone 220 isochronic wide 10 amplitude 15` uses a fixed envelope independent of the waveform: sound occupies 75% of each cycle and the remaining 25% is silent. Each edge uses a smoothstep fade over 8% of the sound window, with a full-gain plateau between them. Waveform still defines the carrier, including custom waveforms; carrier pitch, pulse rate, and duration stay unchanged. There is no loudness compensation. Standard remains the default; standard, short and effect modulation are unchanged.
+
+### Noise
+
+```spsq
+  noise white amplitude 10
+  noise pink smooth 20 amplitude 15
+  noise brown effect pan 0.1 intensity 30 amplitude 12
+  noise pink smooth 30 effect modulation 0.2 intensity 35 amplitude 12
+  noise pink smooth 30 effect shift 8 intensity 20 amplitude 12
+```
+
+Noise colors are `white`, `pink`, and `brown`. Noise effects are `pan`, `modulation`, and `shift`; `doppler` is not accepted. If both are used, `smooth` precedes `effect`.
+
+### Ambiance and music
+
+```spsq
+  ambiance rain amplitude 20
+  ambiance rain effect pan 0.1 intensity 40 amplitude 20
+	ambiance rain effect doppler 0.8 intensity 40 amplitude 20
+  ambiance rain effect shift 10 intensity 25 amplitude 20
+  music bed amplitude 15
+  music bed effect modulation 0.1 intensity 25 amplitude 15
+	music bed effect doppler 0.8 intensity 40 amplitude 15
+  music bed effect shift 8 intensity 20 amplitude 15
+```
+
+Ambiance and music support `pan`, `modulation`, `doppler`, and `shift`. Their source name must match an `@ambiance` or `@music` declaration. A waveform prefix does not reshape external PCM, but it shapes waveform-driven pan, modulation, and Doppler playback-speed movement. `doppler` preserves source stereo, gives each track an independent cursor, and varies speed by up to plus or minus 5 percent at full intensity; returning to fixed speed retains position, ambiance continues looping, and music can end slightly earlier or later. `shift` ignores the waveform because it uses fixed sine/cosine quadrature.
+
+For `pan`, intensity is the dry/wet percentage: `0` preserves the original stereo signal and `100` applies the full waveform-driven pan. For `shift`, the effect value is the total separation in Hz. The wet left side moves by `+value/2` and the wet right side by `-value/2`; intensity is the dry/wet percentage. The wet pair is derived from mono. On a pure sine, fully wet shift approaches a pair with the declared separation; partial intensity retains the dry carrier. Non-sine harmonics each move by a fixed Hz offset. Monaural and isochronic tracks shift their complete mono signal. On binaural tracks, the dry portion preserves the original pair while the wet portion combines both channels before shifting and may produce multiple components. On white noise, the result may be heard mainly as stereo decorrelation. Prefer modest values and intensity because complex material can become colored and frequency-band edges can alias.
+
+## Values and limits
+
+- Floats must be ordinary decimal tokens. Scientific notation, `NaN`, and `Inf` are rejected.
+- Amplitude and effect intensity: `0` through `100` percent.
+- Carrier and beat/resonance: greater than or equal to `0`.
+- Binaural and monaural beat values must be less than twice the carrier so the lower component remains positive.
+- Noise smoothness: `0` through `100`.
+- Effect values: greater than or equal to `0`.
+- A direct preset can allocate at most 16 tracks. Keep a template at 15 or fewer if all tracks may need overrides because override index 16 is not accepted by the current parser.
+
+The parser validates ranges, not psychoacoustic suitability. Choose modest amplitudes and parameter motion unless the user specifies exact settings.
+
+## Timeline behavior
+
+Timeline form:
+
+```text
+HH:MM:SS PRESET [TRANSITION [STEPS]]
+```
+
+Example:
+
+```spsq
+00:00:00 silence smooth
+00:00:20 focus smooth 1
+00:10:00 silence
+```
+
+- Use exactly two digits for each field.
+- Hours range from `00` to `23`; minutes and seconds range from `00` to `59`.
+- The first entry must be `00:00:00`; every later timestamp must strictly increase.
+- A valid sequence needs at least two timeline entries.
+- Timeline entries must reference existing, non-template presets. Built-in `silence` is always available.
+- Transitions are `steady` (default), `ease-in`, `ease-out`, `smooth`, or a declared custom transition name.
+
+The transition and steps on one timeline entry control the interval from that entry toward the next entry. Values interpolate across compatible tracks aligned by channel/declaration order.
+
+Steps create an alternating forward/backward trajectory with `2 * steps + 1` legs before arriving at the next state. Every leg requires at least five seconds, and steps have a hard cap of 12. For an interval of `D` seconds:
+
+```text
+max steps = min(12, max(0, floor((floor(D / 5) - 1) / 2)))
+```
+
+Examples: 10 seconds permits `0`, 15 seconds permits `1`, 25 seconds permits `2`, and 55 seconds permits `5`.
+
+`silence -> active` and `active -> silence` become fade-compatible boundaries. Incompatible source types, effects, ambiance names, or music names on the same channel use automatic per-channel crossfades of up to 30 seconds on each available side. `active -> off` and `off -> active` use equivalent boundary fades. No timeline entries are inserted.
+
+A custom transition linearly interpolates between its equally spaced points for compatible changes and silence fades. It is reapplied to every `steps` leg. Automatic incompatible-channel crossfades remain linear.
+
+For generated sessions, use built-in `silence` only at the timeline boundaries:
+
+- put it first when the session should fade in;
+- put it last when the session should fade out;
+- never write consecutive `silence` entries;
+- do not use `silence` as a duration marker or an intermediate bridge between active presets.
+
+Because a transition belongs to the entry where it is written and targets the next entry, start an ending fade by repeating the active preset, then target one final `silence`:
+
+```spsq
+00:00:00 silence smooth
+00:01:00 relax-deep
+00:14:00 relax-deep smooth
+00:15:00 silence
+```
+
+Here the sequence holds `relax-deep` until `00:14:00`, then fades to silence over the final minute. Writing `00:14:00 silence` followed by `00:15:00 silence` would instead create a redundant silent-to-silent interval; the preceding transition would already have reached silence at `00:14:00`.
+
+## Perceptual guidance
+
+- Binaural uses different left/right frequencies and is most meaningful with headphones.
+- Monaural mixes nearby tones into a physically present amplitude beat.
+- Isochronic gates one tone on and off for a pronounced pulse.
+- White noise is brightest; pink is more balanced; brown emphasizes lower frequencies.
+- Higher noise `smooth` values reduce moment-to-moment roughness without changing noise color.
+- `pan` moves the stereo position, `modulation` varies amplitude, `doppler` adds subtle pitch motion, and `shift` creates opposing frequency offsets from a mono-derived wet signal.
+- `steady` changes uniformly, `ease-in` starts gently, `ease-out` settles gently, and `smooth` eases at both ends.
+
+Use these as descriptive design tools, not medical claims.
+
+## Complete examples
+
+### Minimal sequence
+
+```spsq
+@volume 70
+
+focus
+  tone 220 binaural 10 amplitude 15
+  noise pink smooth 20 amplitude 10
+
+00:00:00 silence smooth
+00:00:20 focus
+00:04:40 focus smooth
+00:05:00 silence
+```
+
+The repeated `focus` marks the beginning of the fade-out. The one final `silence` is both the fade target and the sequence end.
+
+### Template and overrides
+
+```spsq
+base-focus as template
+  tone 220 binaural 8 amplitude 12
+  noise pink smooth 25 amplitude 8
+
+focus-low from base-focus
+  track 1 binaural 6
+
+focus-high from base-focus
+  track 1 binaural 12
+  track 2 amplitude +2
+
+00:00:00 silence smooth
+00:00:20 focus-low smooth
+00:05:00 focus-high smooth
+00:09:40 focus-low smooth
+00:10:00 silence
+```
+
+### Custom waveform
+
+```spsq
+@waveform softpulse 0 0 20 60 100 60 20 0
+
+focus
+  waveform softpulse tone 200 isochronic 10 amplitude 20
+
+00:00:00 focus
+00:05:00 focus
+```
+
+## Common failures
+
+- A top-level `tone`, `noise`, `ambiance`, `music`, or `track` line: indent it with exactly two spaces under a preset.
+- An option below a preset: move every option to the top.
+- A path such as `audio/rain.wav`: remove the local extension (`audio/rain`).
+- An empty preset: add a track or inherit from a populated template.
+- Tracks under a `from` preset: replace them with valid overrides or use a direct preset.
+- A template in the timeline: create a non-template preset with `from`.
+- A single timeline timestamp: add an end state; the last timestamp defines sequence duration.
+- Consecutive final `silence` entries: repeat the active preset at the intended fade start and keep only one final `silence`.
+- An intermediate `silence`: transition directly between active presets; SynapSeq handles incompatible channels with automatic boundary crossfades.
+- Excessive steps: reduce them or lengthen the following interval.
+- Unexpected extra tokens: restore the exact token order; arbitrary inline comments are not supported.
+- An unknown, duplicate, or built-in custom waveform name: declare one unique non-built-in name at the top and reference its exact spelling.
+- Spaces in paths: use a path without spaces because quoting does not exist.

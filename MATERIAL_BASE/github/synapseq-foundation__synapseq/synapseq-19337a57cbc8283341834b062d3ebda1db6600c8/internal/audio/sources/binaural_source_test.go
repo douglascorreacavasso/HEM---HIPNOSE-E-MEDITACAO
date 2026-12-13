@@ -1,0 +1,63 @@
+// Copyright (C) 2026 SynapSeq Contributors
+//
+// SPDX-License-Identifier: GPL-3.0-or-later
+
+package sources
+
+import (
+	"math"
+	"testing"
+
+	efx "github.com/synapseq-foundation/synapseq/v4/internal/audio/effects"
+	wt "github.com/synapseq-foundation/synapseq/v4/internal/audio/wavetable"
+	t "github.com/synapseq-foundation/synapseq/v4/internal/types"
+)
+
+func TestBinauralSampleUsesCompiledWaveformMorph(ts *testing.T) {
+	processor := efx.NewProcessor(44100, wt.Init())
+	source := NewBinaural(Signal{
+		Waveform:  efx.WaveformMorph{Start: wt.SawtoothID, End: wt.SawtoothID, Alpha: 0},
+		Amplitude: [2]int{4096, 2048},
+	})
+
+	left, right := source.Sample(processor, t.PhasePrecision, t.PhasePrecision)
+	wave := wt.Init()[int(wt.SawtoothID)][1]
+	if left != wave {
+		ts.Fatalf("unexpected binaural left sample: got %d, want %d", left, wave)
+	}
+	if right != wave {
+		ts.Fatalf("unexpected binaural right sample: got %d, want %d", right, wave)
+	}
+}
+
+func TestMonauralSampleUsesCompiledWaveformMorph(ts *testing.T) {
+	processor := efx.NewProcessor(44100, wt.Init())
+	source := NewMonaural(Signal{
+		Waveform:  efx.WaveformMorph{Start: wt.SineID, End: wt.SquareID, Alpha: 0.25},
+		Amplitude: [2]int{4096, 0},
+	})
+
+	got := source.Sample(processor, t.PhasePrecision, t.PhasePrecision)
+	sine := float64(wt.Init()[int(wt.SineID)][1])
+	square := float64(wt.Init()[int(wt.SquareID)][1])
+	blended := sine + (square-sine)*0.25
+	wave := int(math.Round(blended))
+	want := (wave + wave) >> 1
+	if got != want {
+		ts.Fatalf("unexpected monaural sample: got %d, want %d", got, want)
+	}
+}
+
+func TestIsochronicSampleUsesCompiledWaveformMorph(ts *testing.T) {
+	processor := efx.NewProcessor(44100, wt.Init())
+	source := NewIsochronic(Signal{
+		Waveform:  efx.WaveformMorph{Start: wt.SineID, End: wt.SquareID, Alpha: 0.25},
+		Amplitude: [2]int{4096, 0},
+	})
+
+	got := source.Sample(processor, t.PhasePrecision, 0.5)
+	want := int(float64(processor.WaveformSampleForMorph(efx.WaveformMorph{Start: wt.SineID, End: wt.SquareID, Alpha: 0.25}, t.PhasePrecision)) * 0.5)
+	if got != want {
+		ts.Fatalf("unexpected isochronic sample: got %d, want %d", got, want)
+	}
+}
