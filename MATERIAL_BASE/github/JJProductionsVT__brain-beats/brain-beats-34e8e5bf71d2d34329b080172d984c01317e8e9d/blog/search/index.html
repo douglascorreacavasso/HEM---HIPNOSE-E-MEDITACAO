@@ -1,0 +1,25 @@
+---
+layout: default
+title: Brain Beats Pro Blog Search
+description: Search research articles and studies on frequencies and brainwave entrainment.
+keywords: Brain Beats Pro blog search, binaural beats search, frequency search
+---
+<main class="text-center">
+	<h1>Brain Beats Pro Blog Search</h1>
+	<p>Search all research on frequencies.</p>
+	<div id="search-container">
+		<div class="form-group mb-3">
+			<input type="text" id="search-input" class="form-control" placeholder="Type your search here..." autocomplete="off" autofocus>
+		</div>
+		<ul id="results-container" class="list-group text-start"></ul>
+	</div>
+	<script src="{{ '/blog/js/search.js' | relative_url }}" type="text/javascript"></script>
+	<script>
+		SimpleJekyllSearch({
+			searchInput: document.getElementById('search-input'),
+			resultsContainer: document.getElementById('results-container'),
+			json: '{{ '/blog/search.json' | relative_url }}',
+			searchResultTemplate: '<li class="list-group-item list-group-item-action flex-column align-items-start"><a class="d-flex w-100 justify-content-between" href="{url}"><h5 class="mb-1">{title}</h5></a><br><small><p>{discription}</p></small><br><span class="post-meta"><small>{date}</small></span></li>'
+		});
+	</script>
+</main>

@@ -1,0 +1,4 @@
+Origem: https://github.com/jlar0che/BrainWave
+Licença: GPL-3.0
+Baixado em: 17/11/2026 18:52 (zip do GitHub, sem executar nada)
+Binaural beats audio generator and information center

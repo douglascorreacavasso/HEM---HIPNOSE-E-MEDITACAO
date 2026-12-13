@@ -1,0 +1,4 @@
+Origem: https://github.com/ksylvan/binaural-generator
+Licença: MIT
+Baixado em: 17/11/2026 18:52 (zip do GitHub, sem executar nada)
+Binaural Generator: A Python tool for creating customizable binaural beat audio with adjustable frequencies, transitions, and background noise to induce differe
