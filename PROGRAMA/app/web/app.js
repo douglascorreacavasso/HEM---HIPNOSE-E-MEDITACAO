@@ -263,6 +263,7 @@ let PAGINA = "painel";
 const AO_ENTRAR = {};
 function ir(pg) {
   if (!$("#pg-" + pg)) return;
+  if (PAGINA === "sensib" && pg !== "sensib") cancelarTeste();
   PAGINA = pg;
   $$(".pagina").forEach((p) => p.classList.toggle("ativa", p.id === "pg-" + pg));
   $$(".nav").forEach((b) => b.classList.toggle("ativo", b.dataset.ir === pg));
@@ -1390,6 +1391,7 @@ $("#ap-avaliar").onclick = abrirAvaliacao;
 const PL = { on: false, dados: null, modo: "vivo", job: null, url: null, inicio: 0, w: 768, h: 432 };
 async function abrirPlayer() {
   if (PL.on) return;
+  cancelarTeste();
   PL.on = true; PL.inicio = Date.now();
   carregarSensacoes().catch(() => { });
   const P = $("#player"); P.classList.add("on");
@@ -1649,6 +1651,37 @@ $("#cl-melhorar").onclick = async () => {
 // Mão esquerda A S D F = ajuda · mão direita J K L Ç = atrapalha · Enter = nada mudou
 // Grau = tempo segurando (toque 3, 1 s ~6, 2 s+ 10) · 1..5 = nota do trecho · ⌫ desfaz · Espaço pausa
 const SB = { dados: null, marcas: [], notas: {}, sensacoes: null, on: false, url: null, segurando: {}, ultimaNota: -1, pedindo: -1 };
+const cicloSB = criarCicloSensibilidade();
+let sbJob = null;
+function soltarTeclasTeste() {
+  for (const [tipo, s] of Object.entries(SB.segurando)) {
+    cancelAnimationFrame(s.raf); acender(tipo, false);
+  }
+  SB.segurando = {}; mostrarForca(0);
+}
+function pararMidiaTeste() {
+  SB.on = false;
+  const a = $("#sb-audio"); a.pause(); a.removeAttribute("src"); a.load();
+  if (SB.url) { URL.revokeObjectURL(SB.url); SB.url = null; }
+  $("#sb-img").removeAttribute("src");
+  $("#sb-nota").classList.remove("on");
+  soltarTeclasTeste();
+}
+function cancelarJobTeste(id) {
+  if (id) api("/api/job/cancelar", {id}).catch(() => {});
+}
+function cancelarTeste() {
+  if (cicloSB.estado() === "idle") { soltarTeclasTeste(); return; }
+  cicloSB.cancelar(); cancelarJobTeste(sbJob); sbJob = null;
+  pararMidiaTeste(); SB.dados = null;
+  $("#sb-preparar").disabled = false; $("#sb-fim").disabled = false;
+  $("#sb-barra").style.display = "none";
+  $("#sb-palco").style.display = "none";
+  $("#sb-inicio").style.display = "";
+  $("#sb-msg").textContent = "Teste interrompido. Nenhuma nova análise solicitada.";
+}
+window.addEventListener("blur", soltarTeclasTeste);
+window.addEventListener("pagehide", cancelarTeste);
 let COR_SENS = {};
 const TECLA_SENS = {};   // "a" -> "relaxei"
 function grauPorSegurar(s) { return Math.max(1, Math.min(10, Math.round(3 + s * 3.5))); }
@@ -1723,31 +1756,65 @@ function desenharLinha() {
 }
 $("#sb-linha").onclick = (e) => { if (!SB.dados) return; const r = e.currentTarget.getBoundingClientRect(); $("#sb-audio").currentTime = (e.clientX - r.left) / r.width * SB.dados.dur; };
 $("#sb-preparar").onclick = async () => {
+  if (PL.on) { toast("Encerre a sessão principal antes de iniciar o teste.", "erro"); return; }
+  const id = cicloSB.iniciar(); if (id === null) return;
   const b = $("#sb-preparar"); b.disabled = true; $("#sb-barra").style.display = "";
+  const incluirPulso = $("#sb-pulso").checked;
   try {
-    const job = (await api("/api/sensibilidade/preparar", { incluir_pulso: $("#sb-pulso").checked })).job;
-    SB.dados = await esperarJob(job, (j) => { $("#sb-barra i").style.width = Math.max(4, j.progresso * 100) + "%"; $("#sb-msg").textContent = j.msg; });
+    const job = (await api("/api/sensibilidade/preparar", {incluir_pulso: incluirPulso})).job;
+    if (!cicloSB.vigente(id)) { cancelarJobTeste(job); return; }
+    sbJob = job;
+    const dados = await esperarJob(job, (j) => {
+      if (!cicloSB.vigente(id)) return;
+      $("#sb-barra i").style.width = Math.max(4, j.progresso * 100) + "%";
+      $("#sb-msg").textContent = j.msg;
+    });
+    if (!cicloSB.ativar(id)) return;
+    sbJob = null; SB.dados = dados; SB.incluirPulso = incluirPulso;
     SB.marcas = []; SB.notas = {}; SB.on = true; SB.ultimaNota = -1; SB.pedindo = -1;
     $("#sb-inicio").style.display = "none"; $("#sb-palco").style.display = ""; $("#sb-resultado").style.display = "none";
-    const a = $("#sb-audio"); a.src = SB.dados.audio; await a.play().catch(() => toast("Clique em ▶ para começar", ""));
-    desenharMarcas(); loopTeste();
-  } catch (e) { toast(esc(e.message), "erro"); }
-  b.disabled = false; $("#sb-barra").style.display = "none";
+    $("#sb-pausa").textContent = "⏸ pausar";
+    const a = $("#sb-audio"); a.src = dados.audio;
+    try { await a.play(); } catch (e) {
+      if (cicloSB.vigente(id)) { $("#sb-pausa").textContent = "▶ continuar"; toast("Clique em ▶ para começar", ""); }
+    }
+    if (!cicloSB.vigente(id)) return;
+    desenharMarcas(); loopTeste(id);
+  } catch (e) {
+    if (cicloSB.vigente(id)) { cancelarTeste(); toast(esc(e.message), "erro"); }
+  } finally {
+    if (cicloSB.vigente(id)) { $("#sb-barra").style.display = "none"; }
+  }
 };
-function pausarTeste() { const a = $("#sb-audio"); if (a.paused) { a.play(); $("#sb-pausa").innerHTML = "⏸ pausar"; } else { a.pause(); $("#sb-pausa").innerHTML = "▶ continuar"; } }
+function pausarTeste() {
+  if (!SB.on || cicloSB.estado() !== "active") return;
+  const a = $("#sb-audio"), id = cicloSB.id();
+  if (a.paused) {
+    a.play().then(() => { if (cicloSB.vigente(id)) $("#sb-pausa").textContent = "⏸ pausar"; })
+      .catch(() => { if (cicloSB.vigente(id)) toast("Não foi possível reproduzir o áudio.", "erro"); });
+  } else { a.pause(); $("#sb-pausa").textContent = "▶ continuar"; }
+}
 $("#sb-pausa").onclick = pausarTeste;
-async function loopTeste() {
+$("#sb-cancelar").onclick = cancelarTeste;
+$("#sb-cancelar-preparo").onclick = cancelarTeste;
+async function loopTeste(id) {
   const a = $("#sb-audio"), img = $("#sb-img");
-  while (SB.on && PAGINA === "sensib") {
+  while (cicloSB.vigente(id) && SB.on && PAGINA === "sensib") {
     const t = a.currentTime || 0, k = trechoEm(t), dentro = t - k * SB.dados.duracao_trecho;
     try {
       const r = await fetch(`/api/sensibilidade/quadro.jpg?id=${SB.dados.id}&t=${t.toFixed(2)}&w=768&h=432`);
-      if (r.ok) { const u = URL.createObjectURL(await r.blob()); img.src = u; if (SB.url) URL.revokeObjectURL(SB.url); SB.url = u; }
+      if (!cicloSB.vigente(id) || !SB.on) return;
+      if (r.ok) {
+        const blob = await r.blob();
+        if (!cicloSB.vigente(id) || !SB.on) return;
+        const u = URL.createObjectURL(blob); img.src = u;
+        if (SB.url) URL.revokeObjectURL(SB.url); SB.url = u;
+      }
     } catch (e) { await new Promise((r) => setTimeout(r, 300)); }
+    if (!cicloSB.vigente(id) || !SB.on) return;
     const rot = $("#sb-cego").checked ? "" : " · " + (SB.dados.rotulos ? SB.dados.rotulos[k] : "");
     $("#sb-trecho").textContent = `trecho ${k + 1} de ${SB.dados.segs.length}${rot}`;
     $("#sb-tempo").textContent = fmt(t) + " / " + fmt(SB.dados.dur);
-    // pergunta a nota nos últimos 4 s de cada trecho e nos 1,5 s seguintes
     if ($("#sb-pedir-nota").checked) {
       const alvo = dentro > SB.dados.duracao_trecho - 4 ? k : (dentro < 1.5 && k > 0 ? k - 1 : -1);
       if (alvo >= 0 && SB.notas[alvo] === undefined) {
@@ -1790,13 +1857,20 @@ document.addEventListener("keyup", (e) => {
 });
 $("#sb-fim").onclick = () => analisarTeste();
 async function analisarTeste() {
-  if (!SB.dados) return;
-  SB.on = false; $("#sb-audio").pause(); $("#sb-nota").classList.remove("on");
-  try {
-    const pf = await api("/api/sensibilidade/analisar", { id: SB.dados.id, marcas: SB.marcas, notas: SB.notas, incluir_pulso: $("#sb-pulso").checked });
-    mostrarPerfil(pf, false); confete();
-  } catch (e) { toast(esc(e.message), "erro"); }
+  const id = cicloSB.id();
+  if (!SB.dados || !cicloSB.analisar(id)) return;
+  const payload = { id: SB.dados.id, marcas: SB.marcas.slice(), notas: {...SB.notas}, incluir_pulso: SB.incluirPulso };
+  pararMidiaTeste();
+  $("#sb-fim").disabled = true;
   $("#sb-palco").style.display = "none"; $("#sb-inicio").style.display = "";
+  $("#sb-msg").textContent = "Analisando respostas…";
+  try {
+    const pf = await api("/api/sensibilidade/analisar", payload);
+    if (cicloSB.vigente(id)) { mostrarPerfil(pf, false); confete(); }
+  } catch (e) { if (cicloSB.vigente(id)) toast(esc(e.message), "erro"); }
+  finally {
+    if (cicloSB.finalizar(id)) { $("#sb-fim").disabled = false; SB.dados = null; $("#sb-preparar").disabled = false; $("#sb-msg").textContent = ""; }
+  }
 }
 const NOME_FATOR = { faixa: "Faixa da batida", portadora: "Portadora", tipo: "Tipo de batida", ruido: "Ruído", paisagem: "Paisagem", volume: "Volume", visual: "Tela / efeito" };
 function mostrarPerfil(pf, antigo) {
@@ -1899,7 +1973,13 @@ const NOMES_AUDIO = { "voz-audio": "🗣 teste da voz", "dose-audio": "💊 pré
 let TOCANDO = null;
 document.addEventListener("play", (e) => {
   const el = e.target;
-  if (!(el instanceof HTMLMediaElement) || ["pl-audio", "pl-video", "sb-audio"].includes(el.id)) return;
+  if (!(el instanceof HTMLMediaElement)) return;
+  const principal = ["pl-audio", "pl-video", "sb-audio"].includes(el.id);
+  if (principal) {
+    for (const o of $$("audio, video")) if (o !== el && !["pl-audio", "pl-video", "sb-audio"].includes(o.id) && !o.paused) o.pause();
+    return;
+  }
+  if (PL.on || SB.on) { el.pause(); return; }
   for (const o of $$("audio, video")) if (o !== el && !["pl-audio", "pl-video", "sb-audio"].includes(o.id) && !o.paused) o.pause();
   TOCANDO = el;
   $("#tocando-nome").textContent = NOMES_AUDIO[el.id] || "🔊 prévia";

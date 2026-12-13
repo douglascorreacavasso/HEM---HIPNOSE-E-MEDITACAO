@@ -52,3 +52,11 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 - Salvamento atômico por arquivo temporário exclusivo e fsync; trava por processo, nomes únicos, edição de sessões homônimas, lixeira sem sobrescrita, restauração com validação de caminho e origem local. Interface com lixeira expansível e confirmação ao duplicar se houver alterações pendentes.
 - Evidência: a suíte de 16 testes HTTP da consolidação local (incluindo 24 salvamentos concorrentes e 12 tentativas de restaurar o mesmo arquivo) foi reexecutada com sucesso no ambiente Linux antes da portabilidade. A versão publicada é um port incremental sobre o novo commit remoto; a suíte ainda precisa ser executada nesse checkout. Interface, concorrência entre processos e instaladores: NÃO TESTADO. MultiLab e demais lotes locais ainda não foram sincronizados integralmente.
 - Regressão reproduzível: `python PROGRAMA/testes/test_biblioteca_http.py`, com dependências do programa instaladas. Usa pasta temporária, não a biblioteca real.
+
+
+## 13/12/2026 — controle de ciclo do teste de sensibilidade
+
+- Correção de reprodução após sair da tela: geração por teste invalida respostas atrasadas de preparação, quadro e análise. Cancelamento solicita interrupção do job de preparação quando seu ID é conhecido, sem prometer interromper trabalho já concluído. Interromper o teste não envia novas avaliações; uma análise já enviada pode concluir e gravar no servidor.
+- Pausa e limpeza de mídia/URLs temporárias e teclas pressionadas; evita prévias concorrentes durante teste ou sessão principal. Mantém os motores e o desenho existentes.
+- APROVADO: 100010 asserções de estado em 10.000 ciclos sintéticos e casos dirigidos, executadas sobre o módulo serializado; sintaxe do app.js verificada. Reproduzir com `node PROGRAMA/testes/test_ciclo_sensibilidade.js`.
+- NÃO TESTADO: DOM real, áudio, webview, cancelamento HTTP efetivo, integração desktop e instaladores. O teste verifica a lógica de geração, não a execução de todos os fluxos da interface.

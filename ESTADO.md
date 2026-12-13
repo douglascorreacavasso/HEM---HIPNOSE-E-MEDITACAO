@@ -11,6 +11,7 @@
 - **Relatórios:** `C:\Users\Douglas\Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso` (pastas com a data e o nome do projeto).
 
 ### Histórico (mais novo em cima)
+- 13/12: correção do ciclo do teste de sensibilidade, interrupção explícita, rejeição de respostas atrasadas e exclusão de prévias concorrentes; testes sintéticos reproduzíveis.
 - 13/12: sincronização da biblioteca de sessões do programa original em PROGRAMA, com salvamento atômico, restauração da lixeira e ícone original no INDEX. Ver documentos/DOCUMENTACAO.md.
 - 13/12: bancada web experimental de preferências (visual, texto, pausa), avaliação voluntária, comparação conservadora e exportação JSON; INDEX corrigido e README criado. Homologação parcial registrada em documentos/DOCUMENTACAO.md.
 - 06/12: avaliação do beta tester Ti (rodadas 2 e 3) importada no grafo; rodada 4 refeita com as correções (16 vozes x 10 tons, melhor de 3 por pedaço pela escuta, pausa na vírgula, menos forçada). A de 30/11 ficou em vozes_100_rodada4\_rodada4_antes_Ti_06dez. Ficha do executor hipnolab_vozes_rodada4_corrigida_06dez.

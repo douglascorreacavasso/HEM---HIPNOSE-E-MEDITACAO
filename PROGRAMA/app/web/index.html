@@ -137,7 +137,7 @@
             <label class="troca"><input type="checkbox" id="sb-pedir-nota" checked><i></i>perguntar a nota no fim de cada trecho</label>
             <label class="troca"><input type="checkbox" id="sb-pulso"><i></i>incluir um trecho com pulso de luz (deixe desligado se tiver sensibilidade à luz)</label>
           </div>
-          <div class="linha mt"><button class="bt neon grande" id="sb-preparar">▶ Preparar e começar o teste</button><span class="dica" id="sb-msg"></span></div>
+          <div class="linha mt"><button class="bt neon grande" id="sb-preparar">▶ Preparar e começar o teste</button><button class="bt" id="sb-cancelar-preparo" title="Cancelar preparação ou análise pendente na tela">Cancelar</button><span class="dica" id="sb-msg"></span></div>
           <div class="barra mt" id="sb-barra" style="display:none"><i></i></div>
         </div>
 
@@ -149,7 +149,7 @@
                 <div class="sb-flash" id="sb-flash"></div>
               </div>
               <canvas class="grafico" id="sb-linha" width="900" height="120" style="height:90px;cursor:pointer"></canvas>
-              <div class="linha"><button class="bt" id="sb-pausa">⏸ pausar</button><span class="chip" id="sb-tempo">0:00</span><span class="espaco"></span><button class="bt neon" id="sb-fim">🧠 Terminar e analisar</button></div>
+              <div class="linha"><button class="bt" id="sb-pausa">⏸ pausar</button><span class="chip" id="sb-tempo">0:00</span><span class="espaco"></span><button class="bt perigo" id="sb-cancelar" title="Interromper sem enviar nova análise">Interromper</button><button class="bt neon" id="sb-fim">🧠 Terminar e analisar</button></div>
             </div>
             <div class="painel col">
               <h2>Agora: o que você sente?</h2>
@@ -687,6 +687,7 @@
 <div id="aviso-motor" style="display:none">⚠️ O motor do HIPNO·LAB não está respondendo. Se você fechou a janela preta, abra o <b>INICIAR.bat</b> de novo.</div>
 <canvas id="confete"></canvas>
 <script src="/web/icones.js"></script>
+<script src="/web/ciclo_sensibilidade.js"></script>
 <script src="/web/app.js"></script>
 </body>
 </html>
