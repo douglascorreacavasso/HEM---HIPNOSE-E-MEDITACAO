@@ -60,3 +60,10 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 - Pausa e limpeza de mídia/URLs temporárias e teclas pressionadas; evita prévias concorrentes durante teste ou sessão principal. Mantém os motores e o desenho existentes.
 - APROVADO: 100010 asserções de estado em 10.000 ciclos sintéticos e casos dirigidos, executadas sobre o módulo serializado; sintaxe do app.js verificada. Reproduzir com `node PROGRAMA/testes/test_ciclo_sensibilidade.js`.
 - NÃO TESTADO: DOM real, áudio, webview, cancelamento HTTP efetivo, integração desktop e instaladores. O teste verifica a lógica de geração, não a execução de todos os fluxos da interface.
+
+
+## 13/12/2026 — ciclo da reprodução principal e cinema
+
+- Gerações independentes da sessão e do modo descartam preparações, renderizações e quadros atrasados; pedidos de cancelamento quando o ID chega após saída. A consulta periódica de job pode encerrar quando a geração deixa de ser vigente. Sem garantia de cancelamento de processamento já iniciado no servidor.
+- Posição preservada entre modos, inclusive zero; avanço/retrocesso invalida quadros antigos; liberação de URLs e mídia no fechamento; confirmação de reprodução e retorno ao modo vivo em falha de cinema. Mantidos os dois pedidos de quadro em paralelo e o desenho original.
+- APROVADO: 31 asserções em oito cenários do código real do player com DOM, mídia e HTTP simulados; sintaxe JavaScript. Reproduzir: `node PROGRAMA/testes/test_player.js`. Não é teste de navegador, áudio real, qualidade de vídeo ou instalação.

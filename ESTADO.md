@@ -11,6 +11,7 @@
 - **Relatórios:** `C:\Users\Douglas\Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso` (pastas com a data e o nome do projeto).
 
 ### Histórico (mais novo em cima)
+- 13/12: reprodução principal e cinema com gerações independentes, cancelamento, proteção contra resultados atrasados e correção do retrocesso; teste automatizado do player.
 - 13/12: correção do ciclo do teste de sensibilidade, interrupção explícita, rejeição de respostas atrasadas e exclusão de prévias concorrentes; testes sintéticos reproduzíveis.
 - 13/12: sincronização da biblioteca de sessões do programa original em PROGRAMA, com salvamento atômico, restauração da lixeira e ícone original no INDEX. Ver documentos/DOCUMENTACAO.md.
 - 13/12: bancada web experimental de preferências (visual, texto, pausa), avaliação voluntária, comparação conservadora e exportação JSON; INDEX corrigido e README criado. Homologação parcial registrada em documentos/DOCUMENTACAO.md.

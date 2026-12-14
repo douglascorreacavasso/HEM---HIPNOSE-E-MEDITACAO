@@ -97,11 +97,13 @@ function motorCaiu(caiu) {
   const b = $("#aviso-motor"); if (!b) return;
   b.style.display = FALHAS_PING >= 2 ? "" : "none";
 }
-async function esperarJob(id, aoProgresso) {
+async function esperarJob(id, aoProgresso, vigente = () => true) {
   const chave = "job" + id;
   try {
     for (;;) {
+      if (!vigente()) return null;
       const j = await api("/api/job?id=" + id);
+      if (!vigente()) return null;
       if (aoProgresso) aoProgresso(j);
       ESF.real(chave, j.progresso, j.msg);           // 07/12: a esfera mostra a porcentagem real do trabalho
       if (j.pronto) { if (j.erro) throw new Error(j.erro); return j.resultado; }
@@ -1388,42 +1390,98 @@ $("#av-enviar").onclick = async () => {
 $("#ap-avaliar").onclick = abrirAvaliacao;
 
 // ------------------------------------------------------------------ PLAYER
-const PL = { on: false, dados: null, modo: "vivo", job: null, url: null, inicio: 0, w: 768, h: 432 };
+const PL = { on: false, dados: null, modo: "vivo", ativo: null, job: null, modoJob: null, pendente: null, url: null, inicio: 0, w: 768, h: 432, run: 0, rev: 0, seek: 0, sessao: null, pos: 0 };
+function playerVigente(run, rev) { return PL.on && PL.run === run && (rev === undefined || PL.rev === rev); }
+function cancelarJobPlayer(id) { if (id) api("/api/job/cancelar", {id}).catch(() => {}); }
+function liberarQuadroPlayer() {
+  if (PL.url) { URL.revokeObjectURL(PL.url); PL.url = null; }
+  $("#pl-img").removeAttribute("src");
+}
+function limparMidiaPlayer(el) { el.pause(); el.removeAttribute("src"); el.load(); }
+function posicaoPlayer() {
+  const el = PL.ativo === "cinema" ? $("#pl-video") : PL.ativo === "vivo" ? $("#pl-audio") : null;
+  return el && Number.isFinite(el.currentTime) ? el.currentTime : PL.pos;
+}
+async function tocarPlayer(el, run, rev) {
+  if (!playerVigente(run, rev)) return false;
+  try {
+    await el.play();
+    if (!playerVigente(run, rev)) return false;
+    if (!PL.inicio) PL.inicio = Date.now();
+    $("#pl-carregando").style.display = "none";
+    $("#pl-pausa").textContent = "⏸";
+    return true;
+  } catch (e) {
+    if (!playerVigente(run, rev)) return false;
+    $("#pl-carregando").style.display = "";
+    $("#pl-msg").innerHTML = '<button class="bt neon grande" id="pl-comecar">▶ Começar</button>';
+    $("#pl-comecar").onclick = () => tocarPlayer(el, run, rev);
+    $("#pl-pausa").textContent = "▶";
+    return false;
+  }
+}
 async function abrirPlayer() {
   if (PL.on) return;
   cancelarTeste();
-  PL.on = true; PL.inicio = Date.now();
-  carregarSensacoes().catch(() => { });
-  const P = $("#player"); P.classList.add("on");
+  const run = ++PL.run;
+  PL.on = true; PL.inicio = 0; PL.dados = null; PL.ativo = null; PL.job = null; PL.modoJob = null; PL.pendente = null; PL.pos = 0;
+  PL.sessao = JSON.parse(JSON.stringify(S));
+  PL.w = 768; PL.h = 432; PL.seek++;
+  carregarSensacoes().catch(() => {});
+  $("#player").classList.add("on");
   $("#pl-carregando").style.display = ""; $("#pl-msg").textContent = "Preparando a voz e o som…";
+  $("#pl-progresso i").style.width = "0%";
   $("#pl-video").style.display = "none"; $("#pl-img").style.display = ""; $("#pl-frase").style.opacity = 0;
-  try { await document.documentElement.requestFullscreen(); } catch (e) { }
+  $("#pl-pausa").textContent = "▶";
+  try { await document.documentElement.requestFullscreen(); } catch (e) {}
+  if (!playerVigente(run)) return;
   seg($("#pl-modo"), PL.modo, trocarModo);
   try {
-    PL.job = (await api("/api/player/preparar", { sessao: S })).job;
-    PL.dados = await esperarJob(PL.job, (j) => { $("#pl-msg").textContent = j.msg || "preparando…"; $("#pl-progresso i").style.width = Math.max(3, j.progresso * 100) + "%"; });
-    if (!PL.on) return;
-    const a = $("#pl-audio"); a.src = PL.dados.audio;
-    $("#pl-carregando").style.display = "none";
-    try { await a.play(); } catch (e) { $("#pl-carregando").style.display = ""; $("#pl-msg").innerHTML = `<button class="bt neon grande" id="pl-comecar">▶ Começar</button>`; $("#pl-comecar").onclick = () => { $("#pl-carregando").style.display = "none"; a.play(); }; }
-    if (PL.modo === "cinema") trocarModo("cinema"); else loopPlayer();
-  } catch (e) { toast("Não consegui preparar: " + esc(e.message), "erro"); sairPlayer(); }
+    const job = (await api("/api/player/preparar", {sessao: PL.sessao})).job;
+    if (!playerVigente(run)) { cancelarJobPlayer(job); return; }
+    PL.job = job;
+    const dados = await esperarJob(job, (j) => {
+      if (!playerVigente(run)) return;
+      $("#pl-msg").textContent = j.msg || "preparando…";
+      $("#pl-progresso i").style.width = Math.max(3, j.progresso * 100) + "%";
+    }, () => playerVigente(run));
+    if (!playerVigente(run)) return;
+    PL.job = null; PL.dados = dados;
+    $("#pl-audio").src = dados.audio;
+    await trocarModo(PL.modo);
+  } catch (e) {
+    if (playerVigente(run)) { toast("Não consegui preparar: " + esc(e.message), "erro"); sairPlayer(false); }
+  }
 }
-async function loopPlayer() {
-  // revisao 10/11: 2 pedidos de quadro em paralelo (antes 1 por vez: ~10 quadros/s)
-  const a = $("#pl-audio"), img = $("#pl-img");
-  let ultimo = -1, lento = 0;
+async function loopPlayer(run, rev) {
+  // Dois pedidos em paralelo; ordem por sequência de pedido e geração de seek, não por tempo.
+  const a = $("#pl-audio"), img = $("#pl-img"), dados = PL.dados;
+  let seq = 0, ultimo = -1, lento = 0, seekAtual = PL.seek;
+  const vivo = () => playerVigente(run, rev) && PL.ativo === "vivo";
   const trab = async () => {
-    while (PL.on && PL.modo === "vivo") {
-      if (a.paused) { fraseViva(a.currentTime || 0); tempoViva(a.currentTime || 0); await new Promise((r) => setTimeout(r, 150)); continue; }
-      const t = (a.currentTime || 0) + 0.06, t0 = performance.now();
+    while (vivo()) {
+      if (a.ended) { sairPlayer(); return; }
+      if (a.paused) {
+        fraseViva(a.currentTime || 0); tempoViva(a.currentTime || 0);
+        await new Promise(r => setTimeout(r, 150)); continue;
+      }
+      if (seekAtual !== PL.seek) { seekAtual = PL.seek; ultimo = -1; }
+      const pedido = ++seq, seek = PL.seek, t = (a.currentTime || 0) + 0.06, t0 = performance.now();
       try {
-        const r = await fetch(`/api/quadro.jpg?id=${PL.dados.previa}&t=${t.toFixed(3)}&w=${PL.w}&h=${PL.h}&texto=0&q=80`);
+        const r = await fetch('/api/quadro.jpg?id='+encodeURIComponent(dados.previa)+'&t='+t.toFixed(3)+'&w='+PL.w+'&h='+PL.h+'&texto=0&q=80');
+        if (!vivo()) return;
         if (r.ok) {
-          const b = await r.blob();
-          if (t > ultimo) { ultimo = t; const u = URL.createObjectURL(b); img.src = u; if (PL.url) URL.revokeObjectURL(PL.url); PL.url = u; }
+          const blob = await r.blob();
+          if (!vivo()) return;
+          if (seek === PL.seek && pedido > ultimo) {
+            ultimo = pedido;
+            const u = URL.createObjectURL(blob);
+            if (PL.url) URL.revokeObjectURL(PL.url);
+            PL.url = u; img.src = u;
+          }
         }
-      } catch (e) { await new Promise((r) => setTimeout(r, 300)); }
+      } catch (e) { await new Promise(r => setTimeout(r, 300)); }
+      if (!vivo()) return;
       if (performance.now() - t0 > 160 && ++lento > 10 && PL.w > 640) { PL.w = 640; PL.h = 360; lento = 0; }
       fraseViva(a.currentTime || 0); tempoViva(a.currentTime || 0);
     }
@@ -1431,59 +1489,95 @@ async function loopPlayer() {
   await Promise.all([trab(), trab()]);
 }
 function fraseViva(t) {
-  const segs = PL.dados?.segs || [], f = segs.find((s) => s.ini <= t && t < s.ini + s.dur);
+  const segs = PL.dados?.segs || [], f = segs.find(s => s.ini <= t && t < s.ini + s.dur);
   const el = $("#pl-frase");
-  if (S.visual.texto_estilo === "off") { el.style.opacity = 0; return; }
+  if (PL.sessao?.visual?.texto_estilo === "off") { el.style.opacity = 0; return; }
   if (f) { if (el.dataset.t !== f.texto) { el.textContent = f.texto; el.dataset.t = f.texto; } el.style.opacity = 1; } else el.style.opacity = 0;
 }
 function tempoViva(t) {
   const d = PL.dados?.dur || 1;
   $("#pl-tempo").textContent = fmt(t) + " / " + fmt(d);
-  $("#pl-barra i").style.width = Math.min(100, t / d * 100) + "%";
-  if (t >= d - 0.3 && $("#pl-audio").ended) sairPlayer();
+  $("#pl-barra i").style.width = Math.min(100, Math.max(0, t / d * 100)) + "%";
 }
 async function trocarModo(v) {
-  PL.modo = v;
-  if (!PL.dados) return;
-  const a = $("#pl-audio"), vid = $("#pl-video");
+  if (!PL.on || !["vivo", "cinema"].includes(v)) return;
+  if (!PL.dados) { PL.modo = v; return; }
+  if (PL.ativo === v || PL.pendente === v) return;
+  const run = PL.run, rev = ++PL.rev;
+  const pos = posicaoPlayer(), a = $("#pl-audio"), vid = $("#pl-video");
+  PL.pos = pos; PL.modo = v; PL.ativo = null; PL.pendente = v; PL.seek++;
+  cancelarJobPlayer(PL.modoJob); PL.modoJob = null;
+  a.pause(); limparMidiaPlayer(vid); vid.style.display = "none"; liberarQuadroPlayer();
+  const vigente = () => playerVigente(run, rev);
   if (v === "cinema") {
-    a.pause();
     $("#pl-carregando").style.display = ""; $("#pl-msg").textContent = "Renderizando o modo cinema (vídeo 480p)…";
     try {
-      const job = (await api("/api/exportar", { sessao: S, tipo: "video", resolucao: "previa", fps: 24, qualidade: "boa", cache: true })).job;
-      PL.job = job;
-      const r = await esperarJob(job, (j) => $("#pl-msg").textContent = `Modo cinema: ${Math.round(j.progresso * 100)}% — ${j.msg}`);
-      if (!PL.on || PL.modo !== "cinema") return;
-      $("#pl-carregando").style.display = "none"; $("#pl-img").style.display = "none"; vid.style.display = ""; $("#pl-frase").style.opacity = 0;
-      vid.src = r.url; vid.currentTime = a.currentTime || 0; await vid.play();
-      (function q() { if (PL.on && PL.modo === "cinema") { tempoViva(vid.currentTime); if (vid.ended) sairPlayer(); else requestAnimationFrame(q); } })();
-    } catch (e) { toast(esc(e.message), "erro"); PL.modo = "vivo"; seg($("#pl-modo"), "vivo", trocarModo); a.play(); loopPlayer(); }
+      const job = (await api("/api/exportar", {sessao: PL.sessao, tipo: "video", resolucao: "previa", fps: 24, qualidade: "boa", cache: true})).job;
+      if (!vigente()) { cancelarJobPlayer(job); return; }
+      PL.modoJob = job;
+      const r = await esperarJob(job, j => {
+        if (vigente()) $("#pl-msg").textContent = 'Modo cinema: '+Math.round(j.progresso*100)+'% — '+j.msg;
+      }, vigente);
+      if (!vigente()) return;
+      PL.modoJob = null;
+      $("#pl-img").style.display = "none"; vid.style.display = ""; $("#pl-frase").style.opacity = 0;
+      vid.src = r.url; vid.currentTime = pos; PL.ativo = "cinema"; PL.pendente = null;
+      await tocarPlayer(vid, run, rev);
+      if (!vigente()) return;
+      (function q() {
+        if (vigente() && PL.ativo === "cinema") {
+          tempoViva(vid.currentTime);
+          if (vid.ended) sairPlayer(); else requestAnimationFrame(q);
+        }
+      })();
+    } catch (e) {
+      if (!vigente()) return;
+      toast(esc(e.message), "erro");
+      PL.modoJob = null; PL.ativo = null; PL.pendente = null;
+      seg($("#pl-modo"), "vivo", trocarModo);
+      await trocarModo("vivo");
+    }
   } else {
-    const t = vid.currentTime || a.currentTime; vid.pause(); vid.style.display = "none"; $("#pl-img").style.display = ""; $("#pl-carregando").style.display = "none";
-    a.currentTime = t; a.play(); loopPlayer();
+    $("#pl-img").style.display = ""; $("#pl-carregando").style.display = "none";
+    a.currentTime = pos; PL.ativo = "vivo"; PL.pendente = null;
+    await tocarPlayer(a, run, rev);
+    if (vigente()) loopPlayer(run, rev);
   }
 }
 function pausarPlayer() {
-  const a = PL.modo === "cinema" ? $("#pl-video") : $("#pl-audio");
-  if (a.paused) { a.play(); $("#pl-pausa").textContent = "⏸"; } else { a.pause(); $("#pl-pausa").textContent = "▶"; }
+  if (!PL.on || !PL.ativo) return;
+  const a = PL.ativo === "cinema" ? $("#pl-video") : $("#pl-audio");
+  if (a.paused) tocarPlayer(a, PL.run, PL.rev);
+  else { a.pause(); $("#pl-pausa").textContent = "▶"; }
 }
-function sairPlayer() {
+function sairPlayer(avaliar = true) {
   if (!PL.on) return;
-  PL.on = false;
-  const a = $("#pl-audio"), v = $("#pl-video");
-  a.pause(); v.pause(); a.removeAttribute("src"); v.removeAttribute("src"); a.load(); v.load();
-  if (PL.job) api("/api/job/cancelar", { id: PL.job }).catch(() => { });
+  const duracao = PL.inicio ? (Date.now() - PL.inicio) / 1000 : 0;
+  PL.on = false; PL.run++; PL.rev++; PL.seek++; PL.ativo = null;
+  limparMidiaPlayer($("#pl-audio")); limparMidiaPlayer($("#pl-video")); liberarQuadroPlayer();
+  cancelarJobPlayer(PL.job); cancelarJobPlayer(PL.modoJob);
+  PL.job = null; PL.modoJob = null; PL.pendente = null; PL.dados = null; PL.sessao = null; PL.inicio = 0;
   $("#player").classList.remove("on");
-  try { if (document.fullscreenElement) document.exitFullscreen(); } catch (e) { }
-  if ((Date.now() - PL.inicio) / 1000 > 45) abrirAvaliacao();
+  try { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch (e) {}
+  if (avaliar !== false && duracao > 45) abrirAvaliacao();
 }
 $("#pl-sair").onclick = sairPlayer;
 $("#pl-pausa").onclick = pausarPlayer;
-$("#pl-tela").onclick = () => { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => { }); };
-$("#pl-barra").onclick = (e) => {
-  const r = e.currentTarget.getBoundingClientRect(), f = (e.clientX - r.left) / r.width, d = PL.dados?.dur || 0;
-  const el = PL.modo === "cinema" ? $("#pl-video") : $("#pl-audio"); el.currentTime = f * d;
+$("#pl-tela").onclick = () => { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); };
+$("#pl-barra").onclick = e => {
+  if (!PL.on || !PL.ativo || !PL.dados) return;
+  const r = e.currentTarget.getBoundingClientRect();
+  if (!(r.width > 0)) return;
+  const d = PL.dados.dur, f = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+  if (!Number.isFinite(d) || d <= 0 || !Number.isFinite(f)) return;
+  PL.seek++;
+  const el = PL.ativo === "cinema" ? $("#pl-video") : $("#pl-audio");
+  el.currentTime = f * d; PL.pos = el.currentTime;
+  if (PL.ativo === "vivo") { liberarQuadroPlayer(); fraseViva(el.currentTime); }
+  tempoViva(el.currentTime);
 };
+$("#pl-audio").addEventListener("seeking", () => { PL.seek++; });
+window.addEventListener("pagehide", () => sairPlayer(false));
 $("#bt-transe").onclick = abrirPlayer;
 $("#bt-transe2").onclick = abrirPlayer;
 
