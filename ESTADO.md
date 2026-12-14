@@ -11,6 +11,7 @@
 - **Relatórios:** `C:\Users\Douglas\Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso` (pastas com a data e o nome do projeto).
 
 ### Histórico (mais novo em cima)
+- 14/12: avaliação vinculada à sessão reproduzida, bloqueio de envio duplicado e preservação do formulário em falhas.
 - 14/12: histórico de avaliações protegido contra corrupção e perda; sugestões bloqueadas sem histórico válido, com testes de concorrência e falhas.
 - 14/12: salvamento de sessões protegido contra respostas atrasadas, duplicação de pedidos e perda do rascunho ao fechar.
 - 14/12: prévia das mandalas com gerações, cancelamento de quadros, pausa real e recuperação de ID expirado.

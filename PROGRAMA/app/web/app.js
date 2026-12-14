@@ -1511,23 +1511,63 @@ $("#ap-sugerir").onclick = async () => {
   } catch(e) { toast(esc(e.message), "erro"); }
   finally { b.disabled = indisponivel; }
 };
-let AV = { nota: 4 };
-function abrirAvaliacao() {
-  window.HEMTutorial?.close(false);
-  $("#av-estrelas").innerHTML = [1, 2, 3, 4, 5].map((n) => `<button data-n="${n}">⭐</button>`).join("");
-  const pinta = () => $$("#av-estrelas button").forEach((b) => b.classList.toggle("on", +b.dataset.n <= AV.nota));
-  $$("#av-estrelas button").forEach((b) => b.onclick = () => { AV.nota = +b.dataset.n; pinta(); blip(500 + AV.nota * 90, .06, .03); });
-  pinta(); $("#modal-avaliar").classList.add("on");
+let AV = { nota: 4, sessao: null, enviando: false };
+function controlesAvaliacao(bloquear) {
+  for (const id of ["av-enviar", "av-fechar", "av-prof", "av-coment"]) $("#" + id).disabled = bloquear;
+  $$("#av-estrelas button").forEach(b => b.disabled = bloquear);
 }
-$("#av-prof").oninput = (e) => $("#av-prof-v").textContent = e.target.value;
-$("#av-fechar").onclick = () => $("#modal-avaliar").classList.remove("on");
+function abrirAvaliacao(sessao = S) {
+  if (!sessao || AV.sessao || AV.enviando) return false;
+  AV.sessao = JSON.parse(JSON.stringify(sessao));
+  window.HEMTutorial?.close(false);
+  AV.nota = 4;
+  $("#av-prof").value = "5"; $("#av-prof-v").textContent = "5";
+  $("#av-coment").value = "";
+  $("#av-sessao").textContent = AV.sessao.nome || "Sessão sem nome";
+  $("#av-status").textContent = "";
+  $("#av-estrelas").innerHTML = [1, 2, 3, 4, 5].map(n => `<button type="button" data-n="${n}" aria-label="Nota ${n} de 5">⭐</button>`).join("");
+  const pinta = () => $$("#av-estrelas button").forEach(b => {
+    b.classList.toggle("on", +b.dataset.n <= AV.nota);
+    b.setAttribute("aria-pressed", String(+b.dataset.n === AV.nota));
+  });
+  $$("#av-estrelas button").forEach(b => b.onclick = () => {
+    if (AV.enviando) return;
+    AV.nota = +b.dataset.n; pinta(); blip(500 + AV.nota * 90, .06, .03);
+  });
+  pinta(); controlesAvaliacao(false);
+  $("#modal-avaliar").classList.add("on");
+  return true;
+}
+function fecharAvaliacao() {
+  if (AV.enviando) return false;
+  AV.sessao = null;
+  $("#modal-avaliar").classList.remove("on");
+  $("#av-coment").value = "";
+  $("#av-status").textContent = "";
+  return true;
+}
+$("#av-prof").oninput = e => $("#av-prof-v").textContent = e.target.value;
+$("#av-fechar").onclick = fecharAvaliacao;
 $("#av-enviar").onclick = async () => {
-  try { await api("/api/avaliar", { sessao: S, nota: AV.nota, profundidade: +$("#av-prof").value, comentario: $("#av-coment").value }); toast("🧠 Anotado! Vou usar isso nas próximas sugestões.", "ok"); }
-  catch (e) { toast(esc(e.message), "erro"); }
-  $("#modal-avaliar").classList.remove("on"); $("#av-coment").value = "";
-  if (PAGINA === "aprendizado") AO_ENTRAR.aprendizado();
+  if (!AV.sessao || AV.enviando) return false;
+  AV.enviando = true; controlesAvaliacao(true);
+  $("#av-status").textContent = "Registrando avaliação…";
+  try {
+    await api("/api/avaliar", { sessao: AV.sessao, nota: AV.nota, profundidade: +$("#av-prof").value, comentario: $("#av-coment").value });
+  } catch (e) {
+    $("#av-status").textContent = "Não foi possível confirmar a gravação: " + e.message + ". Confira o histórico antes de reenviar.";
+    return false;
+  } finally {
+    AV.enviando = false; controlesAvaliacao(false);
+  }
+  fecharAvaliacao();
+  toast("🧠 Avaliação registrada.", "ok");
+  if (PAGINA === "aprendizado") {
+    Promise.resolve(AO_ENTRAR.aprendizado()).catch(e => toast(esc(e.message), "erro"));
+  }
+  return true;
 };
-$("#ap-avaliar").onclick = abrirAvaliacao;
+$("#ap-avaliar").onclick = () => abrirAvaliacao(S);
 
 // ------------------------------------------------------------------ PLAYER
 const PL = { on: false, dados: null, modo: "vivo", ativo: null, job: null, modoJob: null, pendente: null, url: null, inicio: 0, w: 768, h: 432, run: 0, rev: 0, seek: 0, sessao: null, pos: 0 };
@@ -1695,6 +1735,7 @@ function pausarPlayer() {
 function sairPlayer(avaliar = true) {
   if (!PL.on) return;
   const duracao = PL.inicio ? (Date.now() - PL.inicio) / 1000 : 0;
+  const sessaoAvaliada = PL.sessao;
   PL.on = false; PL.run++; PL.rev++; PL.seek++; PL.ativo = null;
   limparMidiaPlayer($("#pl-audio")); limparMidiaPlayer($("#pl-video")); liberarQuadroPlayer();
   cancelarJobPlayer(PL.job); cancelarJobPlayer(PL.modoJob);
@@ -1702,7 +1743,7 @@ function sairPlayer(avaliar = true) {
   $("#player").classList.remove("on");
   if (PAGINA === "telas") PREVIA.activate();
   try { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch (e) {}
-  if (avaliar !== false && duracao > 45) abrirAvaliacao();
+  if (avaliar !== false && duracao > 45 && sessaoAvaliada) abrirAvaliacao(sessaoAvaliada);
 }
 $("#pl-sair").onclick = sairPlayer;
 $("#pl-pausa").onclick = pausarPlayer;

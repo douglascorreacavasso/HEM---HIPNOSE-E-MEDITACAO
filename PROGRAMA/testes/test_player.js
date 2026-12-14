@@ -27,10 +27,10 @@ async function testar(source) {
     };
     const esperarJob=(id,cb,valid)=>{const q=deferred();jobs.set(id,{q,cb,valid});return q.promise;};
     const fetch=()=>{const q=deferred();frames.push(q);return q.promise;};
-    const preview=[];
-    const deps={$,api,esperarJob,fetch,PAGINA:"telas",PREVIA:{activate:()=>preview.push("activate"),deactivate:()=>preview.push("deactivate")},window:{addEventListener(){}},document:{documentElement:{requestFullscreen:async()=>{}},fullscreenElement:null},S:{visual:{}},cancelarTeste(){},carregarSensacoes:async()=>{},seg(){},toast(){},esc:String,fmt:String,abrirAvaliacao(){},requestAnimationFrame:fn=>raf.push(fn),URL:{createObjectURL:b=>"blob:"+b,revokeObjectURL:u=>revoked.push(u)},performance:{now:()=>0},setTimeout:()=>0};
+    const preview=[], avaliacoes=[];
+    const deps={$,api,esperarJob,fetch,PAGINA:"telas",PREVIA:{activate:()=>preview.push("activate"),deactivate:()=>preview.push("deactivate")},window:{addEventListener(){}},document:{documentElement:{requestFullscreen:async()=>{}},fullscreenElement:null},S:{visual:{}},cancelarTeste(){},carregarSensacoes:async()=>{},seg(){},toast(){},esc:String,fmt:String,abrirAvaliacao(s){avaliacoes.push(s);},requestAnimationFrame:fn=>raf.push(fn),URL:{createObjectURL:b=>"blob:"+b,revokeObjectURL:u=>revoked.push(u)},performance:{now:()=>0},setTimeout:()=>0};
     const build=new Function(...Object.keys(deps),source+"\nreturn {PL,abrirPlayer,sairPlayer,trocarModo,pausarPlayer};");
-    return {...build(...Object.values(deps)),$,calls,jobs,requests,raf,frames,revoked,preview};
+    return {...build(...Object.values(deps)),$,calls,jobs,requests,raf,frames,revoked,preview,avaliacoes};
   }
   const dados=(name)=>({audio:name+".wav",previa:name,dur:100,segs:[]});
   const abrir=async(e,n)=>{const p=e.abrirPlayer();await flush();const req=e.requests.at(-1);check(req.path==="/api/player/preparar","preparação");req.q.resolve({job:n});await flush();e.jobs.get(n).q.resolve(dados(n));await p;return e;};
@@ -51,6 +51,7 @@ async function testar(source) {
   // 8. Pausa sem mídia ativa durante preparação não inicia áudio.
   {const e=ambiente();const p=e.abrirPlayer();await flush();e.pausarPlayer();check(e.$("#pl-audio").plays===0,"sem tocar durante preparo");e.sairPlayer(false);e.requests[0].q.resolve({job:"cancel"});await p;}
   {const e=await abrir(ambiente(),"previa");check(e.preview.join() === "deactivate", "suspender prévia ao abrir");e.sairPlayer(false);check(e.preview.join() === "deactivate,activate", "retomar prévia ao sair");}
+  {const e=await abrir(ambiente(),"avaliada");e.PL.sessao.nome="Sessão reproduzida";e.PL.inicio=Date.now()-46000;e.sairPlayer();check(e.avaliacoes.length===1,"avaliação oferecida");check(e.avaliacoes[0].nome==="Sessão reproduzida","avaliação recebe snapshot reproduzido");check(e.PL.sessao===null,"player liberado");}
   return assertions;
 }
 
