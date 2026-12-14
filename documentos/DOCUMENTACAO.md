@@ -67,3 +67,9 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 - Gerações independentes da sessão e do modo descartam preparações, renderizações e quadros atrasados; pedidos de cancelamento quando o ID chega após saída. A consulta periódica de job pode encerrar quando a geração deixa de ser vigente. Sem garantia de cancelamento de processamento já iniciado no servidor.
 - Posição preservada entre modos, inclusive zero; avanço/retrocesso invalida quadros antigos; liberação de URLs e mídia no fechamento; confirmação de reprodução e retorno ao modo vivo em falha de cinema. Mantidos os dois pedidos de quadro em paralelo e o desenho original.
 - APROVADO: 31 asserções em oito cenários do código real do player com DOM, mídia e HTTP simulados; sintaxe JavaScript. Reproduzir: `node PROGRAMA/testes/test_player.js`. Não é teste de navegador, áudio real, qualidade de vídeo ou instalação.
+
+
+## 14/12/2026 — preferências por objetivo e recuperação de histórico
+
+- Bancada web independente: geral, relaxamento, concentração e descanso; comparação e desconforto isolados por objetivo. Exportação JSON schema 2, leitura do schema 1 como histórico geral, validação integral antes de substituir mediante confirmação. Limites: 10.000 respostas e 2 MiB na interface. Não mistura preferência autorrelatada com profundidade de transe ou evidência clínica. Sem upload ou persistência automática.
+- APROVADO: 60026 asserções em 10.000 cenários sintéticos e casos dirigidos; sintaxe JS verificada. Reproduzir: `node preferencias/test_engine.js`. NÃO TESTADO: interface em navegador, seletor de arquivos real e integração com grafo desktop. Nenhum motor desktop alterado.
