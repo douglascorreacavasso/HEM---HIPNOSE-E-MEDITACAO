@@ -128,3 +128,10 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 - Executado com Python 3.13.5 e Pillow 12.3.0: 28 receitas + 15 variações, dois tempos (0 e 3 s), duas inclinações (0 e 55 graus), 240×240, Dourado Real. 86 cenas passaram no diagnóstico geométrico e 172 pares de imagens foram idênticos byte a byte. 125.374 peças desenhadas por versão ao todo. Suíte 2/2 aprovada, em 4,141 s. Reproduzir: `python PROGRAMA/testes/test_catalogo_mandala.py`.
 - Medição exploratória local, com cenas pré-construídas, incluindo diagnóstico e desenho: 2,217 s na referência e 1,466 s na otimização (aprox. 34% menor tempo). Uma única medição por versão, não representa FPS ou desempenho do programa completo. Hashes do motor mandala3d.py reconstruído e do módulo de referência conferidos com o GitHub; arquivos novos conferidos antes da publicação.
 - NÃO TESTADO: todas as 30 paletas, outras sementes e tempos, resolução alta, WebView2, GPU, sincronização audiovisual ou instalação. Não é detecção geral de interseções.
+
+
+## 14/12/2026 — modo aula interativo no desktop
+
+- Botão Modo aula na barra superior; 16 etapas com instruções, destaque de controles, progresso, voltar, avançar, mostrar a tela e fechar/ESC. O guia navega pelas telas existentes sem clicar nas ações, gerar sessões, iniciar testes, reproduzir mídia, salvar ou exportar. Navegação silenciosa do guia; fechamento automático ao iniciar reprodução, sensibilidade ou avaliação. Não guarda progresso nem dados pessoais.
+- APROVADO: 5109 asserções executadas sobre o módulo de estado serializado, 1.000 ciclos de abertura/avanço/retorno/fechamento, todos os 16 IDs de destino e páginas existentes no HTML, limites de navegação e bloqueio durante operações. Sintaxe JS verificada. Reproduzir: `node PROGRAMA/testes/test_guia.js`.
+- NÃO TESTADO: navegador ou WebView2 real, rolagem e posição visual do painel, acessibilidade por leitor de tela, integração gráfica e instaladores. A navegação usa os callbacks originais das páginas, que podem carregar dados ou gerar prévias visuais; não é um modo de sandbox. Nenhum motor removido.

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HIPNO·LAB</title>
 <link rel="stylesheet" href="/web/app.css">
+<link rel="stylesheet" href="/web/guia.css">
 <link rel="icon" type="image/png" href="/web/icone.png">
 </head>
 <body>
@@ -50,6 +51,7 @@
       <span class="chip" id="chip-dose">dose</span>
       <span class="chip" id="chip-salvo">salvo</span>
       <span class="espaco"></span>
+      <button class="bt" type="button" id="guia-abrir" aria-controls="guia-painel" title="Instruções passo a passo">🎓 Modo aula</button>
       <button class="bt" id="bt-salvar" title="Ctrl+S">💾 Salvar</button>
       <button class="bt" data-ir="exportar">🎬 Exportar</button>
       <button class="bt neon" id="bt-transe">▶ Entrar em transe</button>
@@ -688,6 +690,14 @@
   </div>
 </div>
 
+<aside id="guia-painel" hidden aria-labelledby="guia-titulo" aria-label="Modo aula">
+  <div class="linha"><b>🎓 Guia do HIPNO·LAB</b><span class="espaco"></span><button type="button" class="bt mini" id="guia-fechar" aria-label="Fechar guia">✕</button></div>
+  <div id="guia-progresso" class="dica"></div>
+  <progress id="guia-barra" value="0" max="16" aria-label="Progresso do guia"></progress>
+  <div aria-live="polite"><h2 id="guia-titulo"></h2><p id="guia-texto"></p></div>
+  <p class="dica">O destaque indica o controle. Nenhuma ação é executada por você. Pressione Esc para fechar.</p>
+  <div class="linha guia-acoes"><button type="button" class="bt mini" id="guia-voltar">← Voltar</button><button type="button" class="bt mini" id="guia-mostrar">Mostrar tela</button><button type="button" class="bt neon mini" id="guia-avancar">Avançar →</button></div>
+</aside>
 <div id="toasts"></div>
 <div id="tocando" style="display:none"><span id="tocando-nome">🔊 prévia</span><button class="bt mini" id="tocando-parar">⏹ parar</button></div>
 <div id="aviso-motor" style="display:none">⚠️ O motor do HIPNO·LAB não está respondendo. Se você fechou a janela preta, abra o <b>INICIAR.bat</b> de novo.</div>
@@ -695,5 +705,7 @@
 <script src="/web/icones.js"></script>
 <script src="/web/ciclo_sensibilidade.js"></script>
 <script src="/web/app.js"></script>
+<script src="/web/guia.js"></script>
+<script src="/web/guia-ui.js"></script>
 </body>
 </html>

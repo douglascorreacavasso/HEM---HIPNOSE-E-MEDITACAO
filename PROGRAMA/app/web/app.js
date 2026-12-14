@@ -264,16 +264,17 @@ function atualizarChips() {
 // ------------------------------------------------------------------ navegacao
 let PAGINA = "painel";
 const AO_ENTRAR = {};
-function ir(pg) {
+function ir(pg, silencioso = false) {
   if (!$("#pg-" + pg)) return;
   if (PAGINA === "sensib" && pg !== "sensib") cancelarTeste();
   PAGINA = pg;
   $$(".pagina").forEach((p) => p.classList.toggle("ativa", p.id === "pg-" + pg));
   $$(".nav").forEach((b) => b.classList.toggle("ativo", b.dataset.ir === pg));
   $("#conteudo").scrollTo({ top: 0, behavior: "instant" });
-  blip(520 + Math.random() * 200, .05, .025);
+  if (!silencioso) blip(520 + Math.random() * 200, .05, .025);
   if (AO_ENTRAR[pg]) AO_ENTRAR[pg]();
   LS.gravar("pagina", pg);
+  window.HEMTutorial?.onNavigate(pg);
 }
 document.addEventListener("click", (ev) => {
   const b = ev.target.closest("[data-ir]");
@@ -1422,6 +1423,7 @@ $("#ap-sugerir").onclick = async () => {
 };
 let AV = { nota: 4 };
 function abrirAvaliacao() {
+  window.HEMTutorial?.close(false);
   $("#av-estrelas").innerHTML = [1, 2, 3, 4, 5].map((n) => `<button data-n="${n}">⭐</button>`).join("");
   const pinta = () => $$("#av-estrelas button").forEach((b) => b.classList.toggle("on", +b.dataset.n <= AV.nota));
   $$("#av-estrelas button").forEach((b) => b.onclick = () => { AV.nota = +b.dataset.n; pinta(); blip(500 + AV.nota * 90, .06, .03); });
@@ -1470,6 +1472,7 @@ async function tocarPlayer(el, run, rev) {
 }
 async function abrirPlayer() {
   if (PL.on) return;
+  window.HEMTutorial?.close(false);
   cancelarTeste();
   const run = ++PL.run;
   PL.on = true; PL.inicio = 0; PL.dados = null; PL.ativo = null; PL.job = null; PL.modoJob = null; PL.pendente = null; PL.pos = 0;
@@ -1898,6 +1901,7 @@ function desenharLinha() {
 }
 $("#sb-linha").onclick = (e) => { if (!SB.dados) return; const r = e.currentTarget.getBoundingClientRect(); $("#sb-audio").currentTime = (e.clientX - r.left) / r.width * SB.dados.dur; };
 $("#sb-preparar").onclick = async () => {
+  window.HEMTutorial?.close(false);
   if (PL.on) { toast("Encerre a sessão principal antes de iniciar o teste.", "erro"); return; }
   const id = cicloSB.iniciar(); if (id === null) return;
   const b = $("#sb-preparar"); b.disabled = true; $("#sb-barra").style.display = "";
