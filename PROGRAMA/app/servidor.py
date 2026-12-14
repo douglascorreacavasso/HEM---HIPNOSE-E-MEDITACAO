@@ -34,6 +34,7 @@ import estudio_voz as EVZ
 import padroes_gerador as PG
 import youtube as YT
 import grafo_aprendizado as GA
+import preferencias_grafo as PGRAF
 import ouvido_fonemas as OF
 
 
@@ -1141,6 +1142,12 @@ class Handler(BaseHTTPRequestHandler):
                 return self._json(_listar(PASTAS["musicas"], {".mp3", ".wav", ".ogg", ".m4a", ".flac", ".aac", ".opus", ".wma"}))
             if r == "/api/aprendizado":
                 return self._json(AP.estatisticas())
+            if r == "/api/grafo/praticas":
+                porta = self.server.server_address[1]
+                if (self.headers.get("Host", "") not in (f"127.0.0.1:{porta}", f"localhost:{porta}")
+                        or self.headers.get("X-HEM-Action") != "preferencias-pratica"):
+                    return self._json({"erro": "Ação permitida somente na interface local"}, 403)
+                return self._json(PGRAF.atual())
             if r == "/api/grafo":
                 return self._json(GA.estatisticas())
             if r == "/api/minha_voz":
@@ -1170,6 +1177,18 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         u = urlparse(self.path)
         try:
+            if u.path == "/api/grafo/praticas":
+                porta = self.server.server_address[1]
+                host = self.headers.get("Host", "")
+                if (host not in (f"127.0.0.1:{porta}", f"localhost:{porta}")
+                        or self.headers.get("Origin") != "http://" + host
+                        or self.headers.get("X-HEM-Action") != "preferencias-pratica"
+                        or self.headers.get("Content-Type", "").split(";")[0].strip().lower() != "application/json"):
+                    return self._json({"erro": "Ação permitida somente na interface local"}, 403)
+                n = int(self.headers.get("Content-Length") or 0)
+                if not 0 < n <= PGRAF.MAX_BYTES:
+                    return self._json({"erro": "Histórico acima do limite ou vazio"}, 400)
+                return self._json(PGRAF.importar(self._corpo()))
             if u.path == "/api/importar/enviar":
                 nome = parse_qs(u.query).get("nome", ["audio.mp3"])[0]
                 return self._json(enviar_musica(self, os.path.basename(nome), PASTAS["importados"]))

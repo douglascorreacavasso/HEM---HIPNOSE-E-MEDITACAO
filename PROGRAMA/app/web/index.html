@@ -636,6 +636,12 @@
         <div class="painel mt"><h2>Avaliar a sessão atual</h2><button class="bt" id="ap-avaliar">⭐ Avaliar agora</button></div>
         <div class="grade g2 mt" id="ap-rankings"></div>
         <div class="painel mt col">
+          <h2>Preferências de práticas breves</h2>
+          <p class="dica">Importe voluntariamente o JSON exportado pela bancada web de preferências (versões 1 e 2). O grafo guarda apenas um resumo por objetivo, sem dados brutos, sem medir transe e sem modificar sua sessão. Cada histórico é uma fotografia, não uma soma dos anteriores.</p>
+          <div class="linha"><button type="button" class="bt" id="ap-praticas-importar">Importar histórico JSON</button><input type="file" id="ap-praticas-file" accept=".json,application/json" hidden></div>
+          <div id="ap-praticas-result" aria-live="polite"></div>
+        </div>
+        <div class="painel mt col">
           <div class="linha" style="justify-content:space-between"><h2 style="margin:0">🧬 Grafo de aprendizado</h2><span class="dica" id="gr-info"></span></div>
           <p class="dica">Por baixo do programa, tudo o que você usa vira nós e arestas, no mesmo formato do cérebro do Nerael (nós de capacidade, arestas com peso, acertos e falhas, região HIPNOLAB): teste de sensibilidade, teclas durante o transe, notas, exportações, padrões salvos, pronúncia conferida e voz escolhida. Depois esse pedaço é encaixado no cérebro com a experiência junto.</p>
           <div class="grade gr-grade">

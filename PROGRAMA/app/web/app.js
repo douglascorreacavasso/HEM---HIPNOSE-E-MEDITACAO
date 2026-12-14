@@ -75,6 +75,7 @@ const ESF = {
 async function api(rota, corpo) {
   const op = corpo === undefined ? {} : { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corpo) };
   const base = rota.split("?")[0];
+  if (base === "/api/grafo/praticas") op.headers = {...op.headers, "X-HEM-Action": "preferencias-pratica"};
   if (base === "/api/sessao/restaurar" && op.headers) op.headers["X-HEM-Action"] = "restaurar-sessao";
   const eid = corpo !== undefined && !ESF.rapidas.some((x) => base.startsWith(x)) ? ESF.inicio(base) : null;
   let ok = false;
@@ -1355,7 +1356,54 @@ $("#gr-pulso").onclick = async () => {
   } catch (e) { toast(esc(e.message), "erro"); }
 };
 
+const NOMES_PRATICA = {general:"Geral",relax:"Relaxamento",focus:"Concentração",rest:"Descanso",visual:"Mandala estática",text:"Orientação textual",quiet:"Pausa silenciosa"};
+let praticaImportando = false, praticaConsulta = 0;
+function mostrarPraticas(data) {
+  const box = $("#ap-praticas-result");
+  box.replaceChildren();
+  const add = (tag, text, parent = box) => {
+    const el = document.createElement(tag); el.textContent = text; parent.append(el); return el;
+  };
+  if (!data) { add("p", "Nenhum histórico de prática importado."); return; }
+  add("p", data.total + " avaliações na fotografia atual. Históricos anteriores não são somados.");
+  for (const g of data.groups) {
+    if (!g.methods.some(m => m.n)) continue;
+    const section = add("div", "");
+    add("h3", NOMES_PRATICA[g.goal], section);
+    for (const m of g.methods) {
+      const media = m.n ? (m.total / (3*m.n)).toFixed(2) + "/5" : "—";
+      add("p", NOMES_PRATICA[m.method] + " · " + m.n + " avaliações · " + media + " · desconforto: " + m.low, section);
+    }
+    add("b", g.preferred.length ? "Preferência observada: " + g.preferred.map(m => NOMES_PRATICA[m]).join(" / ") : "Sem preferência calculada.", section);
+  }
+}
+async function carregarPraticas() {
+  const id = ++praticaConsulta;
+  try {
+    const data = await api("/api/grafo/praticas");
+    if (id === praticaConsulta) mostrarPraticas(data);
+  } catch (e) {
+    if (id === praticaConsulta) $("#ap-praticas-result").textContent = "Não foi possível ler as preferências: " + e.message;
+  }
+}
+$("#ap-praticas-importar").onclick = () => { if (!praticaImportando) $("#ap-praticas-file").click(); };
+$("#ap-praticas-file").onchange = async () => {
+  const input = $("#ap-praticas-file"), file = input.files[0]; input.value = "";
+  if (!file || praticaImportando) return;
+  praticaImportando = true; $("#ap-praticas-importar").disabled = true;
+  try {
+    if (file.size > 2 * 1024 * 1024) throw Error("Arquivo acima de 2 MiB.");
+    const doc = JSON.parse((await file.text()).replace(/^\uFEFF/,""));
+    if (!confirm("Guardar no grafo local somente o resumo deste histórico de preferências? Ele será a fotografia atual, sem somar as antigas. Não será enviado à internet nem usado para alterar sessões automaticamente.")) return;
+    const data = await api("/api/grafo/praticas", doc);
+    ++praticaConsulta; mostrarPraticas(data);
+    toast(data.reutilizado ? "Histórico já conhecido; fotografia selecionada." : "Resumo incorporado ao grafo local.", "ok");
+    carregarGrafo();
+  } catch (e) { toast(esc(e.message), "erro"); }
+  finally { praticaImportando = false; $("#ap-praticas-importar").disabled = false; }
+};
 AO_ENTRAR.aprendizado = async () => {
+  carregarPraticas();
   carregarGrafo();
   const ap = await api("/api/aprendizado");
   $("#ap-total").innerHTML = `${ap.total}<small>sessões avaliadas</small>`;

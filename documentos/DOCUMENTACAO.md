@@ -73,3 +73,10 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 
 - Bancada web independente: geral, relaxamento, concentração e descanso; comparação e desconforto isolados por objetivo. Exportação JSON schema 2, leitura do schema 1 como histórico geral, validação integral antes de substituir mediante confirmação. Limites: 10.000 respostas e 2 MiB na interface. Não mistura preferência autorrelatada com profundidade de transe ou evidência clínica. Sem upload ou persistência automática.
 - APROVADO: 60026 asserções em 10.000 cenários sintéticos e casos dirigidos; sintaxe JS verificada. Reproduzir: `node preferencias/test_engine.js`. NÃO TESTADO: interface em navegador, seletor de arquivos real e integração com grafo desktop. Nenhum motor desktop alterado.
+
+
+## 14/12/2026 — importação de preferências no grafo GEP
+
+- Aprendizado do desktop recebe, mediante confirmação, JSON das práticas breves v1/v2; o grafo guarda só contagens, somas e desconforto por objetivo e método, em nós `pratica.*`. Fotografias iguais (mesmo resumo, independentemente da ordem) são reutilizadas; históricos diferentes permanecem no grafo sem somar evidências entre fotografias. A última seleção é exibida. Não há envio externo, identificação pessoal nova ou alteração do pulso de transe.
+- Transação SQLite única para nós, arestas, episódio e referência atual; validação integral antes da gravação. A rota nova exige contexto local, cabeçalho próprio e limite de 2 MiB. Não é proteção integral de todas as rotas antigas.
+- Verificação nesta rodada: sintaxe JavaScript e ligação estática dos controles e rotas. Suíte Python adicionada (9 casos, incluindo rollback e validador GEP), ainda NÃO EXECUTADA neste ambiente: `python PROGRAMA/testes/test_preferencias_grafo.py`. Servidor, webview, SQLite real e instalação ainda precisam de homologação desta alteração.
