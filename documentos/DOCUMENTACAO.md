@@ -88,3 +88,11 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 - Reserva pyttsx3 usa arquivo temporário próprio, trava dentro do processo e limpeza em finally; disponibilidade e descrição reconhecem os motores neurais mesmo sem voz do sistema. Chamadas sem destino explícito recebem pasta temporária exclusiva; quem recebe caminhos deve remover os arquivos/pastas quando não precisar mais deles. Mantidos perfis, ajustes, fluxo de reserva e assinaturas originais.
 - APROVADO: 7/7 testes Python com workers simulados, arquivos WAV reais, 24 lotes concorrentes (48 WAVs com amostras conferidas), falhas parciais, truncamento e publicação interrompida. Sintaxe Python verificada. Reproduzir: `python PROGRAMA/testes/test_tts_isolamento.py`. Código de voz e suíte publicados conferidos com os hashes dos arquivos testados.
 - NÃO TESTADO: subprocessos reais de síntese (execução indisponível no ambiente), qualidade de voz, modelos/GPU, Windows e instaladores. Dois chamadores que escolham explicitamente o mesmo destino continuam compartilhando esse destino; a última publicação válida vence. Não houve retreinamento.
+
+
+## 14/12/2026 — dinâmica da mixagem estéreo
+
+- Corrigida a interpolação do limitador nos limites dos blocos; o ganho de cada canal permanece comum, sem modificar o balanço estéreo, e o pico amostral respeita o teto dentro da tolerância numérica. Validação de teto e tempos; lookahead limitado ao tamanho do sinal; solta zero tratada.
+- Fades agora funcionam mesmo quando a duração solicitada supera metade da sessão. A duração é limitada ao comprimento do sinal e os fades podem se sobrepor, reduzindo o nível de sessões muito curtas. Sem mudança dos controles ou valores padrão.
+- APROVADO: 7/7 testes Python/NumPy 2.3.5, incluindo 10.000 sinais estéreo sintéticos e 257 posições de pico, preservação de canais, sinais abaixo do teto, fades e parâmetros inválidos. Hashes Git dos arquivos publicados conferidos com os arquivos testados. Reproduzir: `python PROGRAMA/testes/test_audio_dinamica.py`.
+- NÃO TESTADO: escuta humana, sessões completas, hardware, picos entre amostras (true peak), exportação final ou integração MultiLab. O teste usa arrays finitos float32 e não mede percepção auditiva. Nenhum motor removido.

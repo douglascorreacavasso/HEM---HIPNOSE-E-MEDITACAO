@@ -141,8 +141,8 @@ def subliminar(texto, n, voz_modelo, log=print):
 # ------------------------------------------------------------------ final
 def fades(mix, fin, fout):
     for seg, lado in ((fin, 0), (fout, 1)):
-        k = int(max(0.0, seg) * SR)
-        if 0 < k < mix.shape[0] // 2:
+        k = min(mix.shape[0], int(max(0.0, seg) * SR))
+        if k > 0:
             r = np.linspace(0, 1, k, dtype=np.float32)[:, None] ** 1.5
             if lado == 0:
                 mix[:k] *= r
@@ -157,27 +157,37 @@ def limitador(mix, teto=0.89, ataque_ms=5.0, solta_ms=120.0):
     n = mix.shape[0]
     if n == 0:
         return mix
+    if not np.isfinite(teto) or not 0 < teto <= 1:
+        raise ValueError("teto deve estar entre 0 e 1")
+    if not np.isfinite(ataque_ms) or not np.isfinite(solta_ms) or ataque_ms < 0 or solta_ms < 0:
+        raise ValueError("tempos do limitador inválidos")
     B = 64
     m = (n + B - 1) // B
     pad = np.zeros(m * B, np.float32)
     pad[:n] = np.abs(mix).max(axis=1)
     pico = pad.reshape(m, B).max(axis=1)
     alvo = np.minimum(1.0, teto / np.maximum(pico, 1e-9))
-    viz = max(1, int(ataque_ms / 1000 * SR / B))
+    viz = min(m - 1, max(1, int(ataque_ms / 1000 * SR / B)))
     # olhar a frente: o ganho ja comeca a baixar antes do pico chegar
     ah = alvo.copy()
     for k in range(1, viz + 1):
         ah[:-k] = np.minimum(ah[:-k], alvo[k:])
-    if ah.min() >= 0.9999:
+    if ah.min() >= 1.0:
         return mix
-    r = np.exp(-B / (solta_ms / 1000 * SR))
+    r = np.exp(-B / max(1e-9, solta_ms / 1000 * SR))
     g = np.empty(m, np.float32)
     v = 1.0
     for k in range(m):
         x = ah[k]
         v = x if x < v else x + (v - x) * r
         g[k] = v
-    ganho = np.interp(np.arange(n), np.arange(m) * B + B / 2, g).astype(np.float32)
+    # Nas fronteiras, use o menor ganho dos blocos vizinhos. Assim toda a
+    # interpolação dentro de um bloco fica <= g[k] <= alvo[k], inclusive
+    # para picos no começo/fim do bloco. Os dois canais usam o mesmo ganho.
+    bordas = np.empty(m + 1, np.float32)
+    bordas[0], bordas[-1] = g[0], g[-1]
+    bordas[1:-1] = np.minimum(g[:-1], g[1:])
+    ganho = np.interp(np.arange(n), np.arange(m + 1) * B, bordas).astype(np.float32)
     mix *= ganho[:, None]
     return mix
 
