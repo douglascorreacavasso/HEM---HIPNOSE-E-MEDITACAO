@@ -21,7 +21,7 @@ Daniel do OneCore.
 
 GANCHO DE UPGRADE: Piper TTS (voz neural offline) em `sintetizar_piper()`.
 """
-import os, re, sys, json, tempfile, subprocess, wave
+import os, re, sys, json, tempfile, subprocess, wave, shutil, threading
 from xml.sax.saxutils import escape as _esc
 
 try:
@@ -147,17 +147,17 @@ def vozes_onecore():
 
 
 TEM_ONECORE = bool(vozes_onecore())
-TEM_TTS = TEM_ONECORE or TEM_PYTTSX3
+TEM_TTS = TEM_ONECORE or TEM_PYTTSX3 or TEM_XTTS or TEM_PIPER
 
 
 def descricao_motor():
     extra = (" + XTTS neural" if TEM_XTTS else "") + (" + Piper (experimental)" if TEM_PIPER else "")
     if TEM_ONECORE:
         return "OneCore: " + ", ".join(v[0] for v in vozes_onecore()) + extra
-    if TEM_ONECORE:
-        return "OneCore: " + ", ".join(v[0] for v in vozes_onecore())
+    if TEM_XTTS or TEM_PIPER:
+        return "Voz local:" + extra.removeprefix(" +") + (" + pyttsx3 (reserva)" if TEM_PYTTSX3 else "")
     if TEM_PYTTSX3:
-        return "SAPI5 (pyttsx3) - sem voz masculina pt-BR"
+        return "pyttsx3 (voz do sistema)"
     return "sem voz (nenhum motor)"
 
 
@@ -251,25 +251,84 @@ def duracao_wav(caminho):
         return 0.0
 
 
+def _wav_valido(caminho):
+    """Confere cabeçalho PCM e quantidade real de amostras, sem carregar tudo."""
+    try:
+        with wave.open(str(caminho), "rb") as w:
+            frames = w.getnframes()
+            if frames <= 0 or w.getframerate() <= 0:
+                return False
+            restante = frames * w.getnchannels() * w.getsampwidth()
+            while restante:
+                bloco = w.readframes(min(65536, frames))
+                if not bloco:
+                    return False
+                restante -= len(bloco)
+            return restante == 0
+    except (OSError, EOFError, wave.Error, ValueError):
+        return False
+
+
+def _publicar_wav(origem, destino):
+    """Publica somente um WAV validado; arquivo anterior fica intacto se falhar."""
+    if not _wav_valido(origem):
+        return None
+    destino = os.fspath(destino)
+    pasta = os.path.dirname(os.path.abspath(destino))
+    fd, tmp = tempfile.mkstemp(prefix=".hem-voz-", suffix=".wav", dir=pasta)
+    os.close(fd)
+    try:
+        shutil.copyfile(origem, tmp)
+        os.replace(tmp, destino)
+        return destino
+    finally:
+        try:
+            os.unlink(tmp)
+        except FileNotFoundError:
+            pass
+
+
+def _executar_lote_worker(trabalho, itens, comando, timeout, etiqueta):
+    """Um manifesto e uma área de saída exclusivos por chamada, inclusive no XTTS."""
+    if not itens:
+        return []
+    with tempfile.TemporaryDirectory(prefix="hem-tts-") as pasta:
+        registros = trabalho if isinstance(trabalho, list) else trabalho["itens"]
+        if len(registros) != len(itens):
+            raise ValueError("lote de voz inconsistente")
+        preparados = [dict(r, saida=os.path.join(pasta, f"voz_{i:04d}.wav"))
+                      for i, r in enumerate(registros)]
+        payload = preparados if isinstance(trabalho, list) else dict(trabalho, itens=preparados)
+        manifesto = os.path.join(pasta, "lote.json")
+        with open(manifesto, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False)
+        try:
+            r = subprocess.run([*comando, manifesto], capture_output=True, text=True,
+                               timeout=timeout, creationflags=_SEM_JANELA)
+            for ln in (r.stdout or "").splitlines():
+                if ln.startswith(("ERRO|", "TRAVA|")):
+                    print(etiqueta, ln)
+            if r.returncode:
+                print(etiqueta, "worker encerrou com código", r.returncode)
+        except subprocess.TimeoutExpired:
+            print(etiqueta, "tempo limite; aproveitando apenas WAVs completos")
+        res = []
+        for r, (_, destino) in zip(preparados, itens):
+            try:
+                res.append(_publicar_wav(r["saida"], destino))
+            except OSError as e:
+                print(etiqueta, "falha ao publicar WAV:", e)
+                res.append(None)
+        return res
+
+
 # ------------------------------------------------------------- OneCore lote
 def _lote_onecore(itens, modelo, velocidade, volume, tom_extra=0):
     perfil = PERFIS.get(modelo, PERFIS["masculina_hipnose"])
     trabalho = [dict(ssml=_ssml(tx, perfil, velocidade, volume, tom_extra), saida=sd)
                 for tx, sd in itens]
-    arq = os.path.join(tempfile.gettempdir(), "_hipnose_lote_tts.json")
-    with open(arq, "w", encoding="utf-8") as f:
-        json.dump(trabalho, f, ensure_ascii=False)
-    for _, sd in itens:
-        if os.path.exists(sd):
-            os.remove(sd)
-    r = subprocess.run([_PS_EXE, "-NoProfile", "-ExecutionPolicy", "Bypass",
-                        "-File", _PS1, "-Lote", arq], capture_output=True,
-                       text=True, timeout=60 + 30 * len(itens), creationflags=_SEM_JANELA)
-    for ln in r.stdout.splitlines():
-        if ln.startswith("ERRO|"):
-            print("[tts]", ln)
-    return [sd if os.path.exists(sd) and os.path.getsize(sd) > 44 else None
-            for _, sd in itens]
+    return _executar_lote_worker(trabalho, itens, [_PS_EXE, "-NoProfile", "-ExecutionPolicy", "Bypass",
+                                  "-File", _PS1, "-Lote"], 60 + 30 * len(itens), "[tts]")
 
 
 # ------------------------------------------------------------- Piper (neural)
@@ -281,22 +340,8 @@ def _lote_piper(itens, modelo, velocidade):
     ls = max(0.6, min(3.0, ls))
     trabalho = {"modelo": perfil["modelo"],
                 "itens": [dict(texto=_pronuncia(_neural(tx)), saida=sd, length_scale=ls) for tx, sd in itens]}
-    arq = os.path.join(tempfile.gettempdir(), "_hipnose_lote_piper.json")
-    with open(arq, "w", encoding="utf-8") as f:
-        json.dump(trabalho, f, ensure_ascii=False)
-    for _, sd in itens:
-        if os.path.exists(sd):
-            os.remove(sd)
-    r = subprocess.run([PIPER_PY, _PIPER_WORKER, arq], capture_output=True, text=True,
-                       timeout=120 + 20 * len(itens), creationflags=_SEM_JANELA)
-    for ln in (r.stdout or "").splitlines():
-        if ln.startswith("ERRO|"):
-            print("[tts piper]", ln)
-    try:
-        os.remove(arq)
-    except Exception:
-        pass
-    return [sd if os.path.exists(sd) and os.path.getsize(sd) > 44 else None for _, sd in itens]
+    return _executar_lote_worker(trabalho, itens, [PIPER_PY, _PIPER_WORKER],
+                                  120 + 20 * len(itens), "[tts piper]")
 
 
 # ------------------------------------------------------------- XTTS (neural, pesado)
@@ -309,22 +354,8 @@ def _lote_xtts(itens, modelo, velocidade, espera_trava=180):
     lote = {"speaker": perfil["speaker"], "velocidade": vel, "pasta_modelo": XTTS_PASTA, "espera_trava": espera_trava,
             "temperatura": 0.65, "repeticao": 5.0, "top_p": 0.85,   # o "natural" que o doug mais aprovou
             "itens": [dict(texto=_pronuncia(_neural(tx)), saida=sd) for tx, sd in itens]}
-    arq = os.path.join(tempfile.gettempdir(), "_hipnose_lote_xtts.json")
-    with open(arq, "w", encoding="utf-8") as f:
-        json.dump(lote, f, ensure_ascii=False)
-    for _, sd in itens:
-        if os.path.exists(sd):
-            os.remove(sd)
-    r = subprocess.run([XTTS_PY, _XTTS_WORKER, arq], capture_output=True, text=True,
-                       timeout=espera_trava + 300 + 40 * len(itens), creationflags=_SEM_JANELA)
-    for ln in (r.stdout or "").splitlines():
-        if ln.startswith("ERRO|") or ln.startswith("TRAVA|"):
-            print("[tts xtts]", ln)
-    try:
-        os.remove(arq)
-    except Exception:
-        pass
-    return [sd if os.path.exists(sd) and os.path.getsize(sd) > 44 else None for _, sd in itens]
+    return _executar_lote_worker(lote, itens, [XTTS_PY, _XTTS_WORKER],
+                                  espera_trava + 300 + 40 * len(itens), "[tts xtts]")
 
 
 # ------------------------------------------------------------- SAPI5 reserva
@@ -344,24 +375,40 @@ def _escolher_voz(engine, genero):
     return alvo
 
 
+_SAPI_LOCK = threading.Lock()
+
+
 def _sapi5_para_wav(texto, modelo, velocidade, volume, caminho_wav):
+    # pyttsx3 pode reutilizar a mesma instância global do driver.
+    with _SAPI_LOCK:
+        return _sapi5_para_wav_impl(texto, modelo, velocidade, volume, caminho_wav)
+
+
+def _sapi5_para_wav_impl(texto, modelo, velocidade, volume, caminho_wav):
     if not TEM_PYTTSX3:
         return None
     perfil = PERFIS.get(modelo, PERFIS["masculina_hipnose"])
+    eng = None
     try:
-        eng = pyttsx3.init()
-        vid = _escolher_voz(eng, perfil["genero"])
-        if vid:
-            eng.setProperty("voice", vid)
-        eng.setProperty("rate", max(60, int(velocidade) + perfil["vel"]))
-        eng.setProperty("volume", max(0.0, min(1.0, float(volume) + perfil["vol"])))
-        eng.save_to_file(texto_limpo(texto), caminho_wav)
-        eng.runAndWait()
-        eng.stop()
-        if os.path.exists(caminho_wav) and os.path.getsize(caminho_wav) > 44:
-            return caminho_wav
+        with tempfile.TemporaryDirectory(prefix="hem-sapi-") as pasta:
+            tmp = os.path.join(pasta, "voz.wav")
+            eng = pyttsx3.init()
+            vid = _escolher_voz(eng, perfil["genero"])
+            if vid:
+                eng.setProperty("voice", vid)
+            eng.setProperty("rate", max(60, int(velocidade) + perfil["vel"]))
+            eng.setProperty("volume", max(0.0, min(1.0, float(volume) + perfil["vol"])))
+            eng.save_to_file(texto_limpo(texto), tmp)
+            eng.runAndWait()
+            return _publicar_wav(tmp, caminho_wav)
     except Exception as e:
         print("[tts] falha SAPI5:", e)
+    finally:
+        if eng is not None:
+            try:
+                eng.stop()
+            except Exception:
+                pass
     return None
 
 
@@ -369,7 +416,7 @@ def _sapi5_para_wav(texto, modelo, velocidade, volume, caminho_wav):
 def sintetizar_lote(textos, modelo="masculina_hipnose", velocidade=135, volume=0.9,
                     pasta=None, tom_extra=0):
     """Sintetiza varias falas de uma vez. Retorna lista de caminhos WAV (ou None)."""
-    pasta = pasta or tempfile.gettempdir()
+    pasta = pasta or tempfile.mkdtemp(prefix="hem-vozes-")
     itens = [(t, os.path.join(pasta, f"_voz_{i:03d}.wav")) for i, t in enumerate(textos)]
     if not itens:
         return []
@@ -405,7 +452,7 @@ def sintetizar_para_wav(texto, modelo="masculina_hipnose", velocidade=135,
                         volume=0.9, caminho_wav=None, tom_extra=0):
     """Uma fala -> WAV. Retorna o caminho ou None."""
     if caminho_wav is None:
-        caminho_wav = os.path.join(tempfile.gettempdir(), "hipnose_fala.wav")
+        caminho_wav = os.path.join(tempfile.mkdtemp(prefix="hem-fala-"), "hipnose_fala.wav")
     motor = PERFIS.get(modelo, {}).get("motor")
     if motor in ("piper", "xtts"):
         try:
@@ -440,16 +487,17 @@ def listar_vozes_sistema():
 
 def falar_agora(texto, modelo="masculina_hipnose", velocidade=135, volume=0.9):
     """Fala direto no alto-falante (bloqueante)."""
-    wav = sintetizar_para_wav(texto, modelo, velocidade, volume,
-                              os.path.join(tempfile.gettempdir(), "_falar_agora.wav"))
-    if not wav:
-        return False
-    try:
-        import winsound
-        winsound.PlaySound(wav, winsound.SND_FILENAME)
-        return True
-    except Exception:
-        return False
+    with tempfile.TemporaryDirectory(prefix="hem-falar-") as pasta:
+        wav = sintetizar_para_wav(texto, modelo, velocidade, volume,
+                                  os.path.join(pasta, "fala.wav"))
+        if not wav:
+            return False
+        try:
+            import winsound
+            winsound.PlaySound(wav, winsound.SND_FILENAME)
+            return True
+        except Exception:
+            return False
 
 
 # ----------------- GANCHOS DE UPGRADE ------------------------------------------

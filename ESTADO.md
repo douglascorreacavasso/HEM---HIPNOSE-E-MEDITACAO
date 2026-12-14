@@ -11,6 +11,7 @@
 - **Relatórios:** `C:\Users\Douglas\Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso` (pastas com a data e o nome do projeto).
 
 ### Histórico (mais novo em cima)
+- 14/12: isolamento dos lotes TTS OneCore/Piper/XTTS e reserva pyttsx3, validação PCM e publicação atômica dos WAVs; sete testes de regressão.
 - 14/12: importação voluntária do resumo de práticas breves ao GEP do desktop, sem duplicar fotografias nem interferir no pulso de transe.
 - 14/12: bancada web com objetivos separados, importação validada de histórico, compatibilidade com JSON antigo e testes de regressão.
 - 13/12: reprodução principal e cinema com gerações independentes, cancelamento, proteção contra resultados atrasados e correção do retrocesso; teste automatizado do player.
