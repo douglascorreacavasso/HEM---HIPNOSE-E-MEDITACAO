@@ -11,6 +11,7 @@
 - **Relatórios:** `C:\Users\Douglas\Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso` (pastas com a data e o nome do projeto).
 
 ### Histórico (mais novo em cima)
+- 14/12: transições de música em loop por ganho complementar, decodificação limitada à sessão e análise completa de picos/RMS; testes NumPy e FFmpeg.
 - 14/12: correção do limitador estéreo e dos fades em sessões curtas; sete testes de dinâmica com NumPy.
 - 14/12: isolamento dos lotes TTS OneCore/Piper/XTTS e reserva pyttsx3, validação PCM e publicação atômica dos WAVs; sete testes de regressão.
 - 14/12: importação voluntária do resumo de práticas breves ao GEP do desktop, sem duplicar fotografias nem interferir no pulso de transe.

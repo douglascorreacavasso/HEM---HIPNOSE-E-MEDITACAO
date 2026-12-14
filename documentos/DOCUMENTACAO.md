@@ -96,3 +96,11 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 - Fades agora funcionam mesmo quando a duração solicitada supera metade da sessão. A duração é limitada ao comprimento do sinal e os fades podem se sobrepor, reduzindo o nível de sessões muito curtas. Sem mudança dos controles ou valores padrão.
 - APROVADO: 7/7 testes Python/NumPy 2.3.5, incluindo 10.000 sinais estéreo sintéticos e 257 posições de pico, preservação de canais, sinais abaixo do teto, fades e parâmetros inválidos. Hashes Git dos arquivos publicados conferidos com os arquivos testados. Reproduzir: `python PROGRAMA/testes/test_audio_dinamica.py`.
 - NÃO TESTADO: escuta humana, sessões completas, hardware, picos entre amostras (true peak), exportação final ou integração MultiLab. O teste usa arrays finitos float32 e não mede percepção auditiva. Nenhum motor removido.
+
+
+## 14/12/2026 — emendas de música e medição de canais
+
+- Substituída a soma de amostras nas emendas por crossfade de ganho complementar (até 0,5 s, limitado a metade da faixa). Preserva o estéreo, evita sobreposição tripla e limita o pico da emenda ao pico do material original por canal. A duração da sessão e o modo sem loop permanecem inalterados.
+- FFmpeg decodifica apenas até a duração pedida, sem entrada interativa; valida tamanho de PCM e valores finitos. A análise usa todos os intervalos de cada canal, inclusive a última amostra, e RMS com todas as amostras em blocos.
+- APROVADO: 7/7 testes Python, 5.000 variações sintéticas de loop, decodificação real FFmpeg de WAV estéreo com nome Unicode, teste de pico na cauda e RMS. Reproduzir: `python PROGRAMA/testes/test_audio_loop.py`. Hashes dos blobs conferidos com os arquivos testados localmente.
+- NÃO TESTADO: avaliação auditiva, outros codecs, sessões longas completas e instaladores. Decodificação continua em memória; o crossfade altera a cadência da repetição, não constitui sincronização musical por BPM. Nenhuma mudança nos parâmetros de indução.

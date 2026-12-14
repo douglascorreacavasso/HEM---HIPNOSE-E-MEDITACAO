@@ -92,32 +92,47 @@ def envelope_voz(faixa, ataque_s=0.08, solta_s=0.9):
 
 
 # ------------------------------------------------------------------ musica
-def carregar_musica(caminho, n, loop=True):
-    """Decodifica qualquer audio com o ffmpeg local -> (n,2) float32."""
-    if not caminho or not os.path.exists(caminho) or n <= 0:
-        return None
-    import imageio_ffmpeg
-    ff = imageio_ffmpeg.get_ffmpeg_exe()
-    r = subprocess.run([ff, "-v", "error", "-i", caminho, "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"],
-                       capture_output=True, creationflags=0x08000000 if os.name == "nt" else 0)
-    if r.returncode != 0 or not r.stdout:
-        return None
-    a = np.frombuffer(r.stdout, np.float32).reshape(-1, 2)
-    if a.shape[0] == 0:
+def _preencher_musica(a, n, loop=True):
+    """Preenche a duração com emendas de ganho complementar, sem somar picos."""
+    if a.shape[0] == 0 or n <= 0:
         return None
     if a.shape[0] >= n:
         return a[:n].copy()
     out = np.zeros((n, 2), np.float32)
-    if loop:
-        k = 0
-        x = int(0.5 * SR)  # emenda com cruzamento de 0,5 s
-        while k < n:
-            m = min(a.shape[0], n - k)
-            out[k:k + m] += a[:m]
-            k += max(1, a.shape[0] - x)
-    else:
-        out[:a.shape[0]] = a
+    tamanho = a.shape[0]
+    out[:tamanho] = a
+    if not loop:
+        return out
+    # No máximo meia faixa: evita sobreposição tripla em clipes muito curtos.
+    x = min(int(0.5 * SR), tamanho // 2)
+    if x:
+        rampa = np.linspace(0, 1, x, dtype=np.float32)[:, None] if x > 1 else np.full((1, 1), 0.5, np.float32)
+    fim = tamanho
+    while fim < n:
+        inicio = fim - x
+        m = min(tamanho, n - inicio)
+        if x:
+            out[inicio:fim] = out[inicio:fim] * (1 - rampa) + a[:x] * rampa
+        out[fim:inicio + m] = a[x:m]
+        fim = inicio + m
     return out
+
+
+def carregar_musica(caminho, n, loop=True):
+    """Decodifica áudio local -> (n,2) float32; limita leitura à duração solicitada."""
+    if not caminho or not os.path.isfile(caminho) or n <= 0:
+        return None
+    import imageio_ffmpeg
+    ff = imageio_ffmpeg.get_ffmpeg_exe()
+    r = subprocess.run([ff, "-nostdin", "-v", "error", "-i", caminho, "-t", f"{n / SR:.9f}",
+                        "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"],
+                       capture_output=True, creationflags=0x08000000 if os.name == "nt" else 0)
+    if r.returncode != 0 or not r.stdout or len(r.stdout) % 8:
+        return None
+    a = np.frombuffer(r.stdout, dtype="<f4").reshape(-1, 2)
+    if not np.isfinite(a).all():
+        return None
+    return _preencher_musica(a, n, loop)
 
 
 def subliminar(texto, n, voz_modelo, log=print):
@@ -225,18 +240,23 @@ def analisar(canais, mix, pontos=600):
     """Forma de onda por canal (picos), niveis em dB e espectrograma (PNG em bytes)."""
     n = mix.shape[0]
     out = {"duracao": round(n / SR, 1), "onda": {}, "niveis": {}}
-    passo = max(1, n // pontos)
+    if not isinstance(pontos, (int, np.integer)) or pontos <= 0:
+        raise ValueError("pontos deve ser um inteiro positivo")
     for nome, a in list(canais.items()) + [("total", mix)]:
-        if a is None:
+        if a is None or a.shape[0] == 0:
             continue
-        m = (a.shape[0] // passo) * passo
-        if m == 0:
-            continue
-        pk = np.abs(a[:m]).max(axis=1).reshape(-1, passo).max(axis=1)
-        out["onda"][nome] = [round(float(v), 3) for v in pk[:pontos]]
-        rms = float(np.sqrt(np.mean(a[:m:7] ** 2))) + 1e-12
+        tamanho = a.shape[0]
+        # Cada faixa tem seus próprios intervalos, cobrindo inclusive a cauda.
+        limites = np.linspace(0, tamanho, min(pontos, tamanho) + 1, dtype=np.int64)
+        pk = np.maximum.reduceat(np.abs(a).max(axis=1), limites[:-1])
+        out["onda"][nome] = [round(float(v), 3) for v in pk]
+        energia = 0.0
+        for inicio in range(0, tamanho, 65536):
+            bloco = a[inicio:inicio + 65536].astype(np.float64)
+            energia += float(np.sum(bloco * bloco))
+        rms = np.sqrt(energia / a.size) + 1e-12
         out["niveis"][nome] = {"rms_db": round(20 * np.log10(rms), 1),
-                               "pico_db": round(20 * np.log10(float(np.abs(a).max()) + 1e-12), 1)}
+                               "pico_db": round(20 * np.log10(float(pk.max()) + 1e-12), 1)}
     out["espectrograma_png"] = espectrograma(mix)
     return out
 
