@@ -11,6 +11,7 @@
 - **Relatórios:** `C:\Users\Douglas\Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso` (pastas com a data e o nome do projeto).
 
 ### Histórico (mais novo em cima)
+- 14/12: otimização das normais, homologação do catálogo 3D (43 modelos, 172 pares de quadros idênticos).
 - 14/12: normal de faces das mandalas 3D com recuperação de vértices coincidentes, diagnóstico geométrico e limites de variações.
 - 14/12: correção dos inicializadores Windows/Linux/macOS, conferência rápida das dependências e diagnóstico sem instalação.
 - 14/12: transições de música em loop por ganho complementar, decodificação limitada à sessão e análise completa de picos/RMS; testes NumPy e FFmpeg.

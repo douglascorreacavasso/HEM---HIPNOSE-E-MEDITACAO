@@ -11,20 +11,27 @@ def normal_face(pts):
     Retorna None para contorno degenerado ou coordenada não finita.
     """
     n = len(pts)
-    if n < 3 or any(len(p) != 3 or not all(math.isfinite(v) for v in p) for p in pts):
+    if n < 3:
         return None
+    for p in pts:
+        if len(p) != 3 or not (math.isfinite(p[0]) and math.isfinite(p[1]) and math.isfinite(p[2])):
+            return None
     a, b, c = pts[0], pts[n // 3], pts[2 * n // 3]
-    u = tuple(b[i] - a[i] for i in range(3))
-    v = tuple(c[i] - a[i] for i in range(3))
-    x, y, z = (u[1]*v[2]-u[2]*v[1], u[2]*v[0]-u[0]*v[2], u[0]*v[1]-u[1]*v[0])
+    ax, ay, az = a
+    ux, uy, uz = b[0] - ax, b[1] - ay, b[2] - az
+    vx, vy, vz = c[0] - ax, c[1] - ay, c[2] - az
+    x, y, z = uy*vz-uz*vy, uz*vx-ux*vz, ux*vy-uy*vx
     # A área global também detecta contornos que se cancelam.
+    # Cada vértice é transladado uma única vez, sem listas temporárias.
     nx = ny = nz = 0.0
-    for p, q in zip(pts, pts[1:] + pts[:1]):
-        px, py, pz = (p[i] - a[i] for i in range(3))
-        qx, qy, qz = (q[i] - a[i] for i in range(3))
+    px = py = pz = 0.0
+    for q in pts[1:]:
+        qx, qy, qz = q[0] - ax, q[1] - ay, q[2] - az
         nx += py*qz - pz*qy
         ny += pz*qx - px*qz
         nz += px*qy - py*qx
+        px, py, pz = qx, qy, qz
+    # A última aresta termina na origem transladada; seu produto é zero.
     area = math.hypot(nx, ny, nz)
     if not math.isfinite(area) or area < 1e-12:
         return None

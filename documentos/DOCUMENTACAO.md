@@ -120,3 +120,11 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 - Validação das quinze variações do catálogo antes de gerar a cena. As 28 receitas, 15 estratégias, paletas, iluminação e câmera foram mantidas. A validação não é um detector geral de autointerseção ou um Z-buffer; contornos não planos com cancelamento de área vetorial podem ser descartados.
 - APROVADO: 6/6 testes do módulo geométrico em Python, incluindo 10.000 rotações determinísticas, 30.000 asserções nessas rotações, faces coincidentes/colineares, degeneradas e limites de variação. Reproduzir: `python PROGRAMA/testes/test_geometria_mandala.py`. Hashes do módulo e da suíte conferidos com os executados localmente.
 - NÃO TESTADO: renderização das 43 cenas reais, desempenho por quadro, imagens antes/depois, interface e instalação. A ligação no motor foi revisada no código, não executada nesta rodada.
+
+
+## 14/12/2026 — otimização e regressão visual do catálogo 3D
+
+- Reduzidas alocações e operações repetidas no cálculo das normais, mantendo a seleção histórica de três vértices e a validação da área do contorno. Nenhuma receita, paleta ou ajuste de câmera alterado.
+- Executado com Python 3.13.5 e Pillow 12.3.0: 28 receitas + 15 variações, dois tempos (0 e 3 s), duas inclinações (0 e 55 graus), 240×240, Dourado Real. 86 cenas passaram no diagnóstico geométrico e 172 pares de imagens foram idênticos byte a byte. 125.374 peças desenhadas por versão ao todo. Suíte 2/2 aprovada, em 4,141 s. Reproduzir: `python PROGRAMA/testes/test_catalogo_mandala.py`.
+- Medição exploratória local, com cenas pré-construídas, incluindo diagnóstico e desenho: 2,217 s na referência e 1,466 s na otimização (aprox. 34% menor tempo). Uma única medição por versão, não representa FPS ou desempenho do programa completo. Hashes do motor mandala3d.py reconstruído e do módulo de referência conferidos com o GitHub; arquivos novos conferidos antes da publicação.
+- NÃO TESTADO: todas as 30 paletas, outras sementes e tempos, resolução alta, WebView2, GPU, sincronização audiovisual ou instalação. Não é detecção geral de interseções.
