@@ -10,13 +10,57 @@ sugestoes para explorar algo ainda pouco testado.
 
 Dados em: <programa>/dados/aprendizado.json
 """
-import os, json, datetime, random, threading, tempfile, hashlib, re
+import os, json, datetime, random, threading, tempfile, hashlib, re, time, errno
+from contextlib import contextmanager
 
 _RAIZ = os.environ.get("AUTOHIPNOSE_RAIZ") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARQ = os.path.join(_RAIZ, "dados", "aprendizado.json")
 _trava = threading.Lock()
 
 CARACTERISTICAS = ["dose", "camada", "voz", "velocidade", "paisagem", "tema", "estilo"]
+
+
+@contextmanager
+def _trava_arquivo(timeout=10.0):
+    """Serializa escritores cooperantes, inclusive de processos diferentes."""
+    caminho = os.path.abspath(ARQ) + ".lock"
+    try:
+        os.makedirs(os.path.dirname(caminho), exist_ok=True)
+        f = open(caminho, "a+b")
+    except OSError as e:
+        raise RuntimeError("Não foi possível abrir a trava do histórico.") from e
+    with f:
+        if os.name == "nt":
+            import msvcrt
+            def adquirir():
+                f.seek(0)
+                msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+            def liberar():
+                f.seek(0)
+                msvcrt.locking(f.fileno(), msvcrt.LK_UNLCK, 1)
+        else:
+            import fcntl
+            def adquirir():
+                fcntl.flock(f.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+            def liberar():
+                fcntl.flock(f.fileno(), fcntl.LOCK_UN)
+        limite = time.monotonic() + timeout
+        while True:
+            try:
+                adquirir()
+                break
+            except OSError as e:
+                if e.errno not in (errno.EACCES, errno.EAGAIN, errno.EDEADLK, errno.EINTR):
+                    raise RuntimeError("Falha ao bloquear o histórico.") from e
+                restante = limite - time.monotonic()
+                if restante <= 0:
+                    raise RuntimeError("Histórico ocupado por outra instância. Tente novamente.") from e
+                time.sleep(min(0.05, restante))
+        try:
+            yield
+        finally:
+            liberar()
+    # Não excluir o arquivo .lock: outro processo pode ter aberto o mesmo inode.
 
 
 def _ler():
@@ -99,7 +143,7 @@ def registrar_avaliacao(sessao, nota, profundidade, comentario="", id_avaliacao=
     reg = dict(data=datetime.datetime.now().isoformat(timespec="seconds"),
                sessao=sessao.get("nome", "?"), nota=nota, profundidade=profundidade,
                comentario=str(comentario)[:300], **caracteristicas_da_sessao(sessao))
-    with _trava:
+    with _trava, _trava_arquivo():
         d = _ler()
         if id_avaliacao is not None:
             for anterior in d["avaliacoes"]:

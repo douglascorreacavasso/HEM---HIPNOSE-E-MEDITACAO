@@ -11,6 +11,7 @@
 - **Relatórios:** `C:\Users\Douglas\Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso` (pastas com a data e o nome do projeto).
 
 ### Histórico (mais novo em cima)
+- 14/12: proteção do histórico entre processos cooperantes e homologação dos testes de idempotência pendentes.
 - 14/12: identificador persistente por avaliação e reenvio do mesmo pedido; repetição não reforça o grafo.
 - 14/12: avaliação vinculada à sessão reproduzida, bloqueio de envio duplicado e preservação do formulário em falhas.
 - 14/12: histórico de avaliações protegido contra corrupção e perda; sugestões bloqueadas sem histórico válido, com testes de concorrência e falhas.
