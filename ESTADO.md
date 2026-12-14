@@ -11,6 +11,7 @@
 - **Relatórios:** `C:\Users\Douglas\Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso` (pastas com a data e o nome do projeto).
 
 ### Histórico (mais novo em cima)
+- 14/12: cache de voz v2 separado por motor, registro do motor por fala e preservação do áudio em falhas de cache.
 - 14/12: validação PCM do cache de voz e publicação atômica para player/exportação.
 - 14/12: proteção do histórico entre processos cooperantes e homologação dos testes de idempotência pendentes.
 - 14/12: identificador persistente por avaliação e reenvio do mesmo pedido; repetição não reforça o grafo.

@@ -32,15 +32,16 @@ class CacheVoz(unittest.TestCase):
         self.s = {'voz': {'ativa': True, 'modelo':'teste', 'eco':0}, 'frases':[{'texto':'Olá'}]}
         vel, tom, vol = V.params_da_frase(self.s['voz'], 0, 1)
         key = V.chave_fala('Olá', 'teste', vel, vol, tom)
-        self.c = self.root/'cache'/'voz'/(key+'.wav')
+        self.c = self.root/'cache'/'voz_v2'/'piper'/(key+'.wav')
         self.b = self.root/'dados'/'falas_verificadas'/'teste'/(key+'.wav')
         self.calls = []
         self.pastas = []
-        def synth(textos, modelo, vel, vol, pasta, tom_extra=0):
+        def synth(textos, modelo, vel, vol, pasta, tom_extra=0, motores=None):
             self.calls.append(textos); self.pastas.append(Path(pasta).parent)
             p = Path(pasta)/'out.wav'; wav(p)
+            if motores is not None: motores.append('piper')
             return [str(p)]
-        self.tts = SimpleNamespace(TEM_TTS=True, PERFIS={}, texto_limpo=lambda x:x, sintetizar_lote=synth)
+        self.tts = SimpleNamespace(TEM_TTS=True, PERFIS={}, texto_limpo=lambda x:x, sintetizar_lote=synth, motor_preferido=lambda _: 'piper')
         p = patch.object(E, 'TTS', self.tts); p.start(); self.addCleanup(p.stop)
 
     def render(self):
@@ -83,7 +84,7 @@ class CacheVoz(unittest.TestCase):
         self.assertEqual(self.c.read_bytes(),original)
 
     def test_sintese_falha_limpa_temporarios(self):
-        def falhar(textos,modelo,vel,vol,pasta,tom_extra=0):
+        def falhar(textos,modelo,vel,vol,pasta,tom_extra=0,motores=None):
             self.pastas.append(Path(pasta).parent)
             raise RuntimeError('simulado')
         self.tts.sintetizar_lote=falhar
@@ -91,7 +92,7 @@ class CacheVoz(unittest.TestCase):
         self.assertFalse(self.pastas[0].exists())
 
     def test_resultado_invalido_nao_publicado(self):
-        def falhar(textos,modelo,vel,vol,pasta,tom_extra=0):
+        def falhar(textos,modelo,vel,vol,pasta,tom_extra=0,motores=None):
             p=Path(pasta)/'out.wav'; p.write_bytes(b'invalido'); return [str(p)]
         self.tts.sintetizar_lote=falhar
         self.assertEqual(self.render(),{})

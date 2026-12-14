@@ -413,38 +413,55 @@ def _sapi5_para_wav_impl(texto, modelo, velocidade, volume, caminho_wav):
 
 
 # ------------------------------------------------------------- API publica
+def motor_preferido(modelo):
+    """Motor esperado para o cache; não confunde modelo ausente com reserva."""
+    if modelo in XTTS_VOZES:
+        return "xtts"
+    if modelo in NEURAIS:
+        return "piper"
+    perfil = PERFIS.get(modelo)
+    if perfil is None:
+        return None
+    return perfil.get("motor") or ("onecore" if TEM_ONECORE else "sapi5")
+
+
 def sintetizar_lote(textos, modelo="masculina_hipnose", velocidade=135, volume=0.9,
-                    pasta=None, tom_extra=0):
-    """Sintetiza varias falas de uma vez. Retorna lista de caminhos WAV (ou None)."""
+                    pasta=None, tom_extra=0, motores=None):
+    """Retorna caminhos WAV; opcionalmente preenche a lista de motores por fala."""
     pasta = pasta or tempfile.mkdtemp(prefix="hem-vozes-")
     itens = [(t, os.path.join(pasta, f"_voz_{i:03d}.wav")) for i, t in enumerate(textos)]
-    if not itens:
-        return []
     res = [None] * len(itens)
-    if PERFIS.get(modelo, {}).get("motor") == "xtts":
+    usados = [None] * len(itens)
+    if motores is not None:
+        motores.clear()
+    motor = PERFIS.get(modelo, {}).get("motor")
+    if itens and motor in ("xtts", "piper"):
         try:
-            res = _lote_xtts(itens, modelo, velocidade)
+            worker = _lote_xtts if motor == "xtts" else _lote_piper
+            for i, r in zip(range(len(itens)), worker(itens, modelo, velocidade)):
+                if r:
+                    res[i], usados[i] = r, motor
         except Exception as e:
-            print("[tts] XTTS falhou, indo para OneCore:", e)
-    if PERFIS.get(modelo, {}).get("motor") == "piper":
-        try:
-            res = _lote_piper(itens, modelo, velocidade)
-        except Exception as e:
-            print("[tts] Piper falhou, indo para OneCore:", e)
+            print("[tts] voz neural falhou, indo para OneCore:", e)
     if TEM_ONECORE and any(r is None for r in res):
         try:
             faltam = [i for i, r in enumerate(res) if r is None]
             reserva = modelo
-            if PERFIS.get(modelo, {}).get("motor") in ("piper", "xtts"):
+            if motor in ("piper", "xtts"):
                 reserva = "feminina" if PERFIS[modelo].get("genero") == "female" else "masculina_hipnose"
             sub = _lote_onecore([itens[i] for i in faltam], reserva, velocidade, volume, tom_extra)
             for i, r in zip(faltam, sub):
-                res[i] = r
+                if r:
+                    res[i], usados[i] = r, "onecore"
         except Exception as e:
             print("[tts] OneCore falhou, indo para SAPI5:", e)
     for i, (tx, sd) in enumerate(itens):
         if res[i] is None:
-            res[i] = _sapi5_para_wav(tx, modelo, velocidade, volume, sd)
+            r = _sapi5_para_wav(tx, modelo, velocidade, volume, sd)
+            if r:
+                res[i], usados[i] = r, "sapi5"
+    if motores is not None:
+        motores.extend(usados)
     return res
 
 

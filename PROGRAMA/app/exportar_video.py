@@ -199,10 +199,11 @@ def _sintetizar_frases(sessao, log=print):
     cantos = [k for k, fr in enumerate(frases) if int(fr.get("canto", 0) or 0) > 0 and fr.get("mantra")]
     if not idxs and not cantos:
         return {}
-    # cache: a mesma frase com a mesma voz nao e sintetizada de novo (pasta
-    # temporaria apagada quando o servidor abre/fecha)
-    cache = os.path.join(os.environ.get("AUTOHIPNOSE_CACHE") or os.path.join(tempfile.gettempdir(), "autohipnose_cache"), "voz")
-    os.makedirs(cache, exist_ok=True)
+    # Cache v2 separado por motor esperado. O cache antigo não comprova origem.
+    modelo = voz.get("modelo") or "masculina_hipnose"
+    esperado = TTS.motor_preferido(modelo)
+    cache = os.path.join(os.environ.get("AUTOHIPNOSE_CACHE") or os.path.join(tempfile.gettempdir(), "autohipnose_cache"),
+                         "voz_v2", esperado or "desconhecido")
     import estudio_audio as EA
     M = EA.mixer_da_sessao(sessao)
     tom = int(M.get("voz_tom_extra", 0) or 0)
@@ -220,6 +221,7 @@ def _sintetizar_frases(sessao, log=print):
         return EVZ.chave_fala(tx, voz.get("modelo"), vel, vol, tom + tk)
     wavs = [None] * len(idxs)
     faltam = []
+    geradas = {}
     # banco de falas VERIFICADAS (ferramentas/banco_falas.py: gravadas e conferidas
     # pelo Whisper, regravadas ate sair sem erro). Tem prioridade sobre tudo.
     raiz = os.environ.get("AUTOHIPNOSE_RAIZ") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -230,7 +232,7 @@ def _sintetizar_frases(sessao, log=print):
         c = os.path.join(cache, chave(frases[k]["texto"], k) + ".wav")
         if _wav_cache_valido(b):
             wavs[n] = b; verificadas += 1
-        elif _wav_cache_valido(c):
+        elif esperado and _wav_cache_valido(c):
             wavs[n] = c
         else:
             faltam.append(n)
@@ -251,13 +253,26 @@ def _sintetizar_frases(sessao, log=print):
                 for i0 in range(0, len(membros), LOTE):
                     parte = membros[i0:i0 + LOTE]
                     sub = tempfile.mkdtemp(prefix="g_", dir=pasta)
+                    motores = []
                     novos = TTS.sintetizar_lote([frases[idxs[n]]["texto"] for n in parte],
-                                                voz.get("modelo", "masculina_hipnose"),
-                                                vel_g, vol_g, sub, tom_extra=tom + tk_g)
-                    for n, cam in zip(parte, novos):
-                        if cam:
+                                                modelo, vel_g, vol_g, sub, tom_extra=tom + tk_g,
+                                                motores=motores)
+                    for i, (n, cam) in enumerate(zip(parte, novos)):
+                        if not cam:
+                            continue
+                        aud = _wav_para_stereo(cam)
+                        if aud is None:
+                            continue
+                        geradas[idxs[n]] = aud
+                        usado = motores[i] if i < len(motores) else None
+                        if esperado and usado == esperado:
                             destino = os.path.join(cache, chave(frases[idxs[n]]["texto"], idxs[n]) + ".wav")
-                            wavs[n] = _publicar_cache(cam, destino)
+                            try:
+                                _publicar_cache(cam, destino)
+                            except OSError as e:
+                                _p(log, None, f"Cache de voz indisponível: {e}")
+                        else:
+                            _p(log, None, f"Frase {idxs[n] + 1}: motor {usado or 'desconhecido'} em vez de {esperado or modelo}; sem cache.")
                     feitas += len(parte)
                     _p(log, 0.05 + 0.55 * feitas / len(faltam), f"Gravando a voz: {feitas} de {len(faltam)} frases...")
     else:
@@ -265,10 +280,12 @@ def _sintetizar_frases(sessao, log=print):
     eco = float(voz.get("eco", 0.25))
     falas = {}
     for k, cam in zip(idxs, wavs):
-        if not cam:
+        aud = geradas.pop(k, None)
+        if aud is None and cam:
+            aud = _wav_para_stereo(cam)
+        if aud is None and not cam:
             _p(log, None, f"A voz da frase {k + 1} falhou; ela fica só na tela.")
             continue
-        aud = _wav_para_stereo(cam)
         if aud is None:
             _p(log, None, f"WAV da frase {k + 1} ilegível; ela fica só na tela.")
             continue
