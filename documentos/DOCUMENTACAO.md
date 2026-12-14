@@ -144,3 +144,11 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 - NÃO TESTADO: navegador/WebView2 real, servidor de quadros, memória medida ou desempenho visual. Abortar a leitura do cliente não garante interrupção de renderização no servidor; preparações HTTP já enviadas podem terminar, mas não reativam a prévia. Pausa mantém a última imagem até alteração da configuração ou saída da tela.
 
 - Regressão adicional do player: 34 asserções aprovadas no código do player recuperado após o commit da prévia, com interface/mídia/HTTP simulados. Inclui suspensão e retomada da prévia ao abrir/fechar o player.
+
+
+## 14/12/2026 — integridade do editor e rascunhos durante salvamento
+
+- Um salvamento por vez na interface. Snapshot JSON independente, geração da sessão e revisão das alterações impedem que uma resposta tardia substitua o conteúdo atualmente editado. Quando a mesma sessão muda durante a gravação, mantém o novo conteúdo não salvo e atualiza apenas a referência ao arquivo confirmado pelo servidor. Uma resposta de outra sessão não altera a sessão atual. Falhas e respostas inválidas não descartam o rascunho.
+- Rascunho local com debounce de 600 ms, invalidado na troca de sessão e atualizado imediatamente ao concluir salvamento, trocar sessão, ocultar ou fechar a página. Exclusão iniciada durante salvamento é bloqueada; exclusão do arquivo ativo mantém o conteúdo editável e o rascunho.
+- APROVADO: 4040 asserções em oito cenários executando os trechos reais do editor (1.000 corridas de edição/salvamento), com DOM, storage, temporizadores e HTTP simulados. Sintaxe JS validada. Reproduzir: `node PROGRAMA/testes/test_salvamento_editor.js`.
+- NÃO TESTADO: WebView2 real, persistência local em caso de falta de espaço/permissão, encerramento abrupto do processo e múltiplas janelas ou instâncias. O salvamento já enviado pode terminar após a troca de sessão; a proteção não cancela a gravação no servidor. Não há merge automático de arquivos reabertos durante um salvamento. O segundo pedido de salvamento durante a gravação é recusado, e o usuário pode salvar novamente após a confirmação. Sem mudança no motor ou formato de sessão.

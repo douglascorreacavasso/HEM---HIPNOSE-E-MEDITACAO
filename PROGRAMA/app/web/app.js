@@ -8,6 +8,7 @@ let CAT = null;          // catalogo do servidor
 let S = null;            // sessao atual
 let ARQ = null;          // arquivo da sessao (relativo)
 let SUJO = false;
+let sessaoGeracao = 0, sessaoRevisao = 0, salvandoSessao = false;
 let STATUS = {};
 const LS = {
   ler(k, d) { try { const v = localStorage.getItem("hipnolab." + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
@@ -213,6 +214,7 @@ document.addEventListener("change", (ev) => {
 });
 
 function mudou(cam) {
+  sessaoRevisao++;
   SUJO = true;
   mostrarValores();
   atualizarChips();
@@ -230,7 +232,20 @@ function mudou(cam) {
   if (/^voz/.test(cam)) desenharVozes();
   rascunho();
 }
-const rascunho = debounce(() => LS.gravar("rascunho", { S, ARQ, t: Date.now() }), 600);
+let rascunhoTimer = null;
+function gravarRascunhoAgora() {
+  if (rascunhoTimer !== null) clearTimeout(rascunhoTimer);
+  rascunhoTimer = null;
+  LS.gravar("rascunho", SUJO && S ? { S, ARQ, t: Date.now() } : null);
+}
+function rascunho() {
+  if (rascunhoTimer !== null) clearTimeout(rascunhoTimer);
+  const g = sessaoGeracao;
+  rascunhoTimer = setTimeout(() => {
+    rascunhoTimer = null;
+    if (g === sessaoGeracao) gravarRascunhoAgora();
+  }, 600);
+}
 
 // ------------------------------------------------------------------ duracao
 function estimarFala(texto, ppm) {
@@ -307,6 +322,7 @@ function opcoes(sel, lista, comVazio) {
 
 // ------------------------------------------------------------------ sessao
 function aplicarSessao(nova, arquivo = null, sujo = false) {
+  sessaoGeracao++; sessaoRevisao = 0;
   S = nova; ARQ = arquivo; SUJO = sujo;
   S.frequencia = S.frequencia || {}; S.visual = S.visual || {}; S.mandala = S.mandala || {}; S.voz = S.voz || {};
   S.frequencia.paisagem = S.frequencia.paisagem || {};
@@ -317,14 +333,45 @@ function aplicarSessao(nova, arquivo = null, sujo = false) {
   agendarPrevia();
   if (AO_ENTRAR[PAGINA]) AO_ENTRAR[PAGINA]();
   LS.gravar("arquivo", ARQ);
+  gravarRascunhoAgora();
 }
 async function salvar() {
+  if (!S) return false;
+  if (salvandoSessao) {
+    toast("Já existe um salvamento em andamento. Aguarde a confirmação antes de salvar novamente.");
+    return false;
+  }
+  salvandoSessao = true;
+  $("#bt-salvar").disabled = true;
+  const geracao = sessaoGeracao, revisao = sessaoRevisao, arquivo = ARQ;
   try {
-    const r = await api("/api/sessao/salvar", { sessao: S, arquivo: ARQ });
-    ARQ = r.arquivo; SUJO = false; S = r.sessao; lerBinds(); atualizarChips();
-    LS.gravar("arquivo", ARQ); LS.gravar("rascunho", null);
-    toast("💾 Sessão salva em <b>" + esc(r.arquivo) + "</b>", "ok");
-  } catch (e) { toast("Não consegui salvar: " + esc(e.message), "erro"); }
+    const serial = JSON.stringify(S);
+    const r = await api("/api/sessao/salvar", { sessao: JSON.parse(serial), arquivo });
+    if (!r || typeof r.arquivo !== "string" || !r.arquivo || !r.sessao || typeof r.sessao !== "object" || Array.isArray(r.sessao)) {
+      throw Error("Resposta de salvamento inválida");
+    }
+    if (geracao !== sessaoGeracao) {
+      toast("Sessão anterior salva em <b>" + esc(r.arquivo) + "</b>. A sessão atual foi preservada.", "ok");
+      return true;
+    }
+    ARQ = r.arquivo;
+    const editada = revisao !== sessaoRevisao || serial !== JSON.stringify(S);
+    if (!editada) { S = r.sessao; SUJO = false; lerBinds(); }
+    else { SUJO = true; }
+    atualizarChips();
+    LS.gravar("arquivo", ARQ);
+    gravarRascunhoAgora();
+    if (editada) toast("Versão anterior salva. As novas alterações continuam no rascunho; salve novamente.");
+    else toast("💾 Sessão salva em <b>" + esc(r.arquivo) + "</b>", "ok");
+    return true;
+  } catch (e) {
+    if (geracao === sessaoGeracao && SUJO) gravarRascunhoAgora();
+    toast("Não consegui salvar: " + esc(e.message), "erro");
+    return false;
+  } finally {
+    salvandoSessao = false;
+    $("#bt-salvar").disabled = false;
+  }
 }
 $("#bt-salvar").onclick = salvar;
 document.addEventListener("keydown", (e) => {
@@ -1301,7 +1348,13 @@ $("#lista-sessoes").addEventListener("click", async (e) => {
   try {
     if (b.dataset.abrir) { if (SUJO && !confirm("Descartar as mudanças não salvas?")) return; aplicarSessao(await api("/api/sessao?arquivo=" + encodeURIComponent(b.dataset.abrir)), b.dataset.abrir); toast("📂 Sessão aberta"); ir("painel"); }
     if (b.dataset.dup) { if (SUJO && !confirm("Descartar as mudanças não salvas?")) return; const s = await api("/api/sessao?arquivo=" + encodeURIComponent(b.dataset.dup)); s.nome += " (cópia)"; aplicarSessao(s, null, true); await salvar(); AO_ENTRAR.biblioteca(); }
-    if (b.dataset.apagar && confirm("Mandar esta sessão para a lixeira?")) { await api("/api/sessao/apagar", { arquivo: b.dataset.apagar }); if (b.dataset.apagar === ARQ) ARQ = null; AO_ENTRAR.biblioteca(); }
+    if (b.dataset.apagar) {
+      if (salvandoSessao) { toast("Conclua o salvamento antes de excluir uma sessão.", "erro"); return; }
+      if (!confirm("Mandar esta sessão para a lixeira?")) return;
+      await api("/api/sessao/apagar", { arquivo: b.dataset.apagar });
+      if (b.dataset.apagar === ARQ) { ARQ = null; SUJO = true; sessaoRevisao++; LS.gravar("arquivo", null); atualizarChips(); gravarRascunhoAgora(); }
+      AO_ENTRAR.biblioteca();
+    }
   } catch (er) { toast(esc(er.message), "erro"); }
 });
 
@@ -2181,7 +2234,9 @@ async function atualizarStatus() {
 setInterval(() => fetch("/api/ping").then(() => motorCaiu(false)).catch(() => motorCaiu(true)), 5000);
 // revisao 15/11: no programa de Windows (janela nativa) o aviso "sair do site?" travava o
 // fechar no X. O rascunho ja fica guardado sozinho e volta ao abrir; so avisa no navegador.
-window.addEventListener("beforeunload", (e) => { if (SUJO && !window.pywebview && !navigator.userAgent.includes("pywebview")) { rascunho(); } });
+window.addEventListener("beforeunload", gravarRascunhoAgora);
+window.addEventListener("pagehide", gravarRascunhoAgora);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") gravarRascunhoAgora(); });
 
 (async function iniciar() {
   const t0abertura = performance.now();

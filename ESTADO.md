@@ -11,6 +11,7 @@
 - **Relatórios:** `C:\Users\Douglas\Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso` (pastas com a data e o nome do projeto).
 
 ### Histórico (mais novo em cima)
+- 14/12: salvamento de sessões protegido contra respostas atrasadas, duplicação de pedidos e perda do rascunho ao fechar.
 - 14/12: prévia das mandalas com gerações, cancelamento de quadros, pausa real e recuperação de ID expirado.
 - 14/12: modo aula interativo com 16 etapas, destaque de controles, navegação, retorno e encerramento livre.
 - 14/12: otimização das normais, homologação do catálogo 3D (43 modelos, 172 pares de quadros idênticos).
