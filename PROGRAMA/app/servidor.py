@@ -1309,10 +1309,15 @@ class Handler(BaseHTTPRequestHandler):
                     j["cancelar"] = True
                 return self._json({"ok": bool(j)})
             if r == "/api/avaliar":
-                s_av = _sessao_completa(p.get("sessao") or {})
-                r_av = AP.avaliar(s_av, p.get("nota", 3), p.get("profundidade", 5), p.get("comentario", ""))
-                _grafo(GA.aprender_nota, s_av, p.get("nota", 3), p.get("profundidade", 5))
-                return self._json(r_av)
+                original = p.get("sessao") or {}
+                nota, prof, comentario = p.get("nota", 3), p.get("profundidade", 5), p.get("comentario", "")
+                ident = p.get("id_avaliacao")
+                impressao = AP.impressao_pedido(original, nota, prof, comentario) if ident is not None else None
+                s_av = _sessao_completa(original)
+                r_av, novo = AP.registrar_avaliacao(s_av, nota, prof, comentario, ident, impressao=impressao)
+                if novo:
+                    _grafo(GA.aprender_nota, s_av, r_av["nota"], r_av["profundidade"])
+                return self._json(dict(r_av, reutilizada=not novo))
             if r == "/api/grafo/pulso":
                 return self._json(GA.pulso(p.get("fatores") or None))
             if r == "/api/grafo/preferencia":

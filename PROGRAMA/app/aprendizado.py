@@ -10,7 +10,7 @@ sugestoes para explorar algo ainda pouco testado.
 
 Dados em: <programa>/dados/aprendizado.json
 """
-import os, json, datetime, random, threading, tempfile
+import os, json, datetime, random, threading, tempfile, hashlib, re
 
 _RAIZ = os.environ.get("AUTOHIPNOSE_RAIZ") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARQ = os.path.join(_RAIZ, "dados", "aprendizado.json")
@@ -78,7 +78,22 @@ def caracteristicas_da_sessao(s):
     }
 
 
-def avaliar(sessao, nota, profundidade, comentario=""):
+def impressao_pedido(sessao, nota, profundidade, comentario):
+    """Impressão do pedido antes de completar os campos padrão da sessão."""
+    dados = json.dumps([sessao, nota, profundidade, comentario], sort_keys=True,
+                       ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+    return hashlib.sha256(dados.encode("utf-8")).hexdigest()
+
+
+def registrar_avaliacao(sessao, nota, profundidade, comentario="", id_avaliacao=None, *, impressao=None):
+    """Retorna (registro, novo). Identificador opcional mantém clientes antigos."""
+    if id_avaliacao is not None:
+        if not isinstance(id_avaliacao, str) or not re.fullmatch(r"[0-9a-f]{32}", id_avaliacao):
+            raise ValueError("Identificador de avaliação inválido.")
+        if impressao is None:
+            impressao = impressao_pedido(sessao, nota, profundidade, comentario)
+        if not isinstance(impressao, str) or not re.fullmatch(r"[0-9a-f]{64}", impressao):
+            raise ValueError("Impressão de avaliação inválida.")
     nota = max(1, min(5, int(nota)))
     profundidade = max(1, min(10, int(profundidade)))
     reg = dict(data=datetime.datetime.now().isoformat(timespec="seconds"),
@@ -86,9 +101,21 @@ def avaliar(sessao, nota, profundidade, comentario=""):
                comentario=str(comentario)[:300], **caracteristicas_da_sessao(sessao))
     with _trava:
         d = _ler()
+        if id_avaliacao is not None:
+            for anterior in d["avaliacoes"]:
+                if anterior.get("id_avaliacao") == id_avaliacao:
+                    if anterior.get("impressao_pedido") != impressao:
+                        raise ValueError("Este identificador já pertence a outro pedido de avaliação.")
+                    return anterior, False
+            reg.update(id_avaliacao=id_avaliacao, impressao_pedido=impressao)
         d["avaliacoes"].append(reg)
         _gravar(d)
-    return reg
+    return reg, True
+
+
+def avaliar(sessao, nota, profundidade, comentario=""):
+    """API histórica para chamadas sem identificador."""
+    return registrar_avaliacao(sessao, nota, profundidade, comentario)[0]
 
 
 def _pontuacao(r):

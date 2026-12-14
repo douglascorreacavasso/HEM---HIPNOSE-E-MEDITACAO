@@ -1511,16 +1511,18 @@ $("#ap-sugerir").onclick = async () => {
   } catch(e) { toast(esc(e.message), "erro"); }
   finally { b.disabled = indisponivel; }
 };
-let AV = { nota: 4, sessao: null, enviando: false };
+let AV = { nota: 4, sessao: null, enviando: false, pedido: null };
 function controlesAvaliacao(bloquear) {
-  for (const id of ["av-enviar", "av-fechar", "av-prof", "av-coment"]) $("#" + id).disabled = bloquear;
-  $$("#av-estrelas button").forEach(b => b.disabled = bloquear);
+  for (const id of ["av-enviar", "av-fechar"]) $("#" + id).disabled = bloquear;
+  for (const id of ["av-prof", "av-coment"]) $("#" + id).disabled = bloquear || Boolean(AV.pedido);
+  $$("#av-estrelas button").forEach(b => b.disabled = bloquear || Boolean(AV.pedido));
 }
 function abrirAvaliacao(sessao = S) {
   if (!sessao || AV.sessao || AV.enviando) return false;
   AV.sessao = JSON.parse(JSON.stringify(sessao));
   window.HEMTutorial?.close(false);
-  AV.nota = 4;
+  AV.nota = 4; AV.pedido = null;
+  $("#av-enviar").textContent = "Enviar nota";
   $("#av-prof").value = "5"; $("#av-prof-v").textContent = "5";
   $("#av-coment").value = "";
   $("#av-sessao").textContent = AV.sessao.nome || "Sessão sem nome";
@@ -1531,7 +1533,7 @@ function abrirAvaliacao(sessao = S) {
     b.setAttribute("aria-pressed", String(+b.dataset.n === AV.nota));
   });
   $$("#av-estrelas button").forEach(b => b.onclick = () => {
-    if (AV.enviando) return;
+    if (AV.enviando || AV.pedido) return;
     AV.nota = +b.dataset.n; pinta(); blip(500 + AV.nota * 90, .06, .03);
   });
   pinta(); controlesAvaliacao(false);
@@ -1540,22 +1542,35 @@ function abrirAvaliacao(sessao = S) {
 }
 function fecharAvaliacao() {
   if (AV.enviando) return false;
-  AV.sessao = null;
+  AV.sessao = null; AV.pedido = null;
   $("#modal-avaliar").classList.remove("on");
   $("#av-coment").value = "";
   $("#av-status").textContent = "";
   return true;
 }
 $("#av-prof").oninput = e => $("#av-prof-v").textContent = e.target.value;
-$("#av-fechar").onclick = fecharAvaliacao;
+$("#av-fechar").onclick = () => {
+  if (AV.pedido && !AV.enviando && !confirm("A avaliação pode já ter sido registrada. Fechar sem confirmar o resultado?")) return;
+  fecharAvaliacao();
+};
 $("#av-enviar").onclick = async () => {
   if (!AV.sessao || AV.enviando) return false;
-  AV.enviando = true; controlesAvaliacao(true);
-  $("#av-status").textContent = "Registrando avaliação…";
+  AV.enviando = true;
   try {
-    await api("/api/avaliar", { sessao: AV.sessao, nota: AV.nota, profundidade: +$("#av-prof").value, comentario: $("#av-coment").value });
+    if (!AV.pedido) {
+      const bytes = crypto.getRandomValues(new Uint8Array(16));
+      const id = Array.from(bytes, x => x.toString(16).padStart(2, "0")).join("");
+      AV.pedido = { id_avaliacao: id, sessao: AV.sessao, nota: AV.nota,
+                    profundidade: +$("#av-prof").value, comentario: $("#av-coment").value };
+    }
+    controlesAvaliacao(true);
+    $("#av-status").textContent = "Registrando avaliação…";
+    await api("/api/avaliar", AV.pedido);
   } catch (e) {
-    $("#av-status").textContent = "Não foi possível confirmar a gravação: " + e.message + ". Confira o histórico antes de reenviar.";
+    $("#av-enviar").textContent = AV.pedido ? "Confirmar novamente" : "Enviar nota";
+    $("#av-status").textContent = AV.pedido
+      ? "Não foi possível confirmar a gravação: " + e.message + ". Confira o histórico ou confirme novamente o mesmo pedido."
+      : "Não foi possível preparar a avaliação: " + e.message;
     return false;
   } finally {
     AV.enviando = false; controlesAvaliacao(false);
