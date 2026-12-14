@@ -112,3 +112,11 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 - `instalar.py --verificar-inicio` importa somente dependências obrigatórias; não instala pacotes, cria atalhos ou grava relatório. `--so-conferir` não cria ambiente ausente nem grava o relatório do instalador. A instalação completa permanece disponível explicitamente; dependências opcionais ausentes não forçam reinstalação em toda abertura. Isso não é um diagnóstico de todos os motores.
 - APROVADO: 6/6 testes Python, incluindo três execuções do Bash com intérprete simulado (ambiente pronto, reparo e falha) em caminho com espaços e exclamação; validação estática dos rótulos BAT, compilação sintática Python e bash -n. Reproduzir: `python PROGRAMA/testes/test_inicializadores.py`. Hashes dos quatro arquivos de código/teste coincidem com os testados.
 - NÃO TESTADO: CMD real no Windows, macOS, instalação limpa de pacotes, reparação de um interpretador virtual que não executa, WebView2 e EXE. O lançador C# original não foi alterado nem recompilado; continua abrindo diretamente quando encontra pythonw. Não se trata de instalador binário homologado.
+
+
+## 14/12/2026 — robustez da geometria das mandalas 3D
+
+- O cálculo de normal conserva o método anterior quando válido; caso os três vértices escolhidos coincidam ou sejam colineares, usa o vetor de área do contorno completo. Contornos com área vetorial nula ou coordenadas não finitas são descartados e sinalizados no diagnóstico. Raio de esfera não finito também é sinalizado.
+- Validação das quinze variações do catálogo antes de gerar a cena. As 28 receitas, 15 estratégias, paletas, iluminação e câmera foram mantidas. A validação não é um detector geral de autointerseção ou um Z-buffer; contornos não planos com cancelamento de área vetorial podem ser descartados.
+- APROVADO: 6/6 testes do módulo geométrico em Python, incluindo 10.000 rotações determinísticas, 30.000 asserções nessas rotações, faces coincidentes/colineares, degeneradas e limites de variação. Reproduzir: `python PROGRAMA/testes/test_geometria_mandala.py`. Hashes do módulo e da suíte conferidos com os executados localmente.
+- NÃO TESTADO: renderização das 43 cenas reais, desempenho por quadro, imagens antes/depois, interface e instalação. A ligação no motor foi revisada no código, não executada nesta rodada.

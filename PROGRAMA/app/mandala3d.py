@@ -20,6 +20,10 @@ Como funciona (separado em motores, como o manual pede):
 Requer Pillow. Sem numpy obrigatorio.
 """
 import math, random, colorsys, hashlib
+try:
+    from geometria_mandala import normal_face, indice_variacao
+except ImportError:
+    from .geometria_mandala import normal_face, indice_variacao
 
 AUREO = math.pi * (3 - math.sqrt(5))          # 137,50776 graus
 TAU = 2 * math.pi
@@ -1006,6 +1010,8 @@ _COM_N = ["Estrelas Concentricas", "Estrela + Pontos", "Teia Cristalina", "Petal
 
 def genoma_variacao(n, semente=None):
     """genoma (manual 29.2): fontes, estrategias, semente, geracao. Deterministico pela semente."""
+    if type(n) is not int or n not in ESTRATEGIAS:
+        raise ValueError("variação fora do catálogo (1–15)")
     s = 7000 + n * 131 if semente is None else int(semente)
     rng = random.Random(s)
     if n in (1, 2):
@@ -1139,13 +1145,14 @@ def cena_de(nome, t, p=None, semente=None):
     p = dict(p or {})
     if nome in RECEITAS:
         return RECEITAS[nome](t, p)
-    if nome.startswith("Variacao "):
-        return receita_variacao(int(nome.split()[-1]), t, p, semente)
+    indice = indice_variacao(nome)
+    if indice is not None:
+        return receita_variacao(indice, t, p, semente)
     raise KeyError(nome)
 
 
 def tem_receita(nome):
-    return nome in RECEITAS or (nome.startswith("Variacao ") and nome.split()[-1].isdigit())
+    return isinstance(nome, str) and (nome in RECEITAS or indice_variacao(nome) is not None)
 
 
 # ============================================================ CAMERA, LUZ E DESENHO
@@ -1170,16 +1177,11 @@ def desenhar(draw, cn, w, h, pal, t, incl_graus=0.0, giro=0.0, escala=1.0, dist=
 
     itens = []
     for pts, papel, l, al, _b in cn.faces:
+        normal = normal_face(pts)
+        if normal is None:
+            continue  # GEO-001: contorno degenerado ou inválido
+        nx, ny, nz = normal
         pr = [cam(*q) for q in pts]
-        # normal no espaco da camera (para a luz)
-        q0, q1, q2 = pts[0], pts[len(pts) // 3], pts[(2 * len(pts)) // 3]
-        ux, uy, uz = q1[0] - q0[0], q1[1] - q0[1], q1[2] - q0[2]
-        vx, vy, vz = q2[0] - q0[0], q2[1] - q0[1], q2[2] - q0[2]
-        nx, ny, nz = uy * vz - uz * vy, uz * vx - ux * vz, ux * vy - uy * vx
-        nn = math.sqrt(nx * nx + ny * ny + nz * nz)
-        if nn < 1e-12:
-            continue                                         # GEO-001: face sem area nao entra
-        nx, ny, nz = nx / nn, ny / nn, nz / nn
         nx, ny = nx * cg - ny * sg, nx * sg + ny * cg
         ny, nz = ny * ca - nz * sa, ny * sa + nz * ca
         if nz < 0:
@@ -1243,11 +1245,14 @@ def conferir_geometria(cn):
     prob = []
     for nome, lista in (("face", cn.faces), ("fio", cn.fios)):
         for item in lista:
+            if nome == "face" and normal_face(item[0]) is None:
+                prob.append("face degenerada ou com coordenada invalida")
+                continue
             for q in item[0]:
                 if any(math.isnan(v) or math.isinf(v) for v in q):
                     prob.append(nome + " com coordenada invalida"); break
     for e in cn.esferas:
-        if any(math.isnan(v) or math.isinf(v) for v in e[0]) or not (e[1] > 0):
+        if any(math.isnan(v) or math.isinf(v) for v in e[0]) or not (math.isfinite(e[1]) and e[1] > 0):
             prob.append("esfera invalida")
     return prob
 
