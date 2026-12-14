@@ -267,6 +267,7 @@ const AO_ENTRAR = {};
 function ir(pg, silencioso = false) {
   if (!$("#pg-" + pg)) return;
   if (PAGINA === "sensib" && pg !== "sensib") cancelarTeste();
+  if (PAGINA === "telas" && pg !== "telas") PREVIA.deactivate();
   PAGINA = pg;
   $$(".pagina").forEach((p) => p.classList.toggle("ativa", p.id === "pg-" + pg));
   $$(".nav").forEach((b) => b.classList.toggle("ativo", b.dataset.ir === pg));
@@ -893,19 +894,43 @@ $("#pais-ouvir").onclick = async () => {
 };
 
 // ------------------------------------------------------------------ TELAS (previa ao vivo)
-let PREVIA_ID = null, PREVIA_PAUSA = false, PREVIA_T0 = performance.now();
+let PREVIA_T0 = performance.now(), previaUrl = null, previaCont = 0, previaMedida = performance.now();
 const temMandala = () => S && (S.visual.camada === "mandala" || S.visual.camada2 === "mandala");
-const agendarPrevia = debounce(async () => {
-  try { PREVIA_ID = (await api("/api/visual/previa", { sessao: S })).id; } catch (e) { }
-}, 250);
+const PREVIA = HEMPrevia.criarPrevia({
+  schedule: (fn,ms) => setTimeout(fn,ms), cancel: id => clearTimeout(id),
+  controller: () => new AbortController(),
+  prepare: async () => (await api("/api/visual/previa", {sessao:S})).id,
+  frame: (id,signal) => {
+    const t = (performance.now() - PREVIA_T0) / 1000;
+    return fetch(`/api/quadro.jpg?id=${encodeURIComponent(id)}&t=${t.toFixed(3)}&w=640&h=360&texto=0`, {signal});
+  },
+  clear: () => {
+    $("#previa-img").removeAttribute("src");
+    if(previaUrl) URL.revokeObjectURL(previaUrl);
+    previaUrl=null; previaCont=0; previaMedida=performance.now();
+  },
+  show: blob => {
+    const u=URL.createObjectURL(blob);
+    $("#previa-img").src=u;
+    if(previaUrl)URL.revokeObjectURL(previaUrl);
+    previaUrl=u; previaCont++;
+    const agora=performance.now(), dt=agora-previaMedida;
+    if(dt>=1000){
+      $("#previa-fps").textContent=`prévia · ${(previaCont*1000/dt).toFixed(1)} qps · t=${fmt((agora-PREVIA_T0)/1000)}`;
+      previaCont=0; previaMedida=agora;
+    }
+  },
+  status: msg => { $("#previa-fps").textContent=msg; }
+});
+const agendarPrevia = () => PREVIA.refresh();
 AO_ENTRAR.telas = async () => {
+  if (!PL.on) PREVIA.activate();
   opcoes($("#sel-paleta"), CAT.paletas, "(paleta da mandala)");
   opcoes($("#sel-estilo"), CAT.estilos); opcoes($("#sel-fundo"), CAT.fundos); opcoes($("#sel-resp"), CAT.respiracoes);
   opcoes($("#sel-camada2"), [{ v: "off", t: "nenhuma" }, ...CAT.camadas.map((c) => ({ v: c.id, t: c.nome }))]);
   await listasMidia();
+  if (PAGINA !== "telas") return;
   lerBinds(); desenharCamadas(); $("#box-mandala").style.display = temMandala() ? "" : "none";
-  if (!PREVIA_ID) agendarPrevia();
-  loopPrevia();
   if (!$("#yt-titulo").value) $("#yt-titulo").placeholder = S.nome || "Sessão de transe";
   carregarGaleria(); ytEstimativa();
 };
@@ -923,22 +948,6 @@ function desenharCamadas() {
       <img class="mini" loading="lazy" src="/api/miniatura.jpg?camada=${c.id}&paleta=${pal}"><b style="font-size:12.5px">${esc(c.nome)}</b></div>`).join("");
   $$("#lista-camadas .carta").forEach((el) => el.onclick = () => { S.visual.camada = el.dataset.c; $$("#lista-camadas .carta").forEach((x) => x.classList.toggle("on", x === el)); mudou("visual.camada"); });
 }
-let LOOP_ATIVO = false;
-async function loopPrevia() {
-  if (LOOP_ATIVO) return; LOOP_ATIVO = true;
-  const img = $("#previa-img"); let n = 0, t0 = performance.now(), url = null;
-  while (PAGINA === "telas") {
-    if (PREVIA_PAUSA || !PREVIA_ID) { await new Promise((r) => setTimeout(r, 200)); continue; }
-    const t = (performance.now() - PREVIA_T0) / 1000;
-    try {
-      const r = await fetch(`/api/quadro.jpg?id=${PREVIA_ID}&t=${t.toFixed(3)}&w=640&h=360&texto=0`);
-      if (r.status === 410) { PREVIA_ID = null; agendarPrevia(); continue; }
-      if (r.ok) { const b = await r.blob(); const u = URL.createObjectURL(b); img.src = u; if (url) URL.revokeObjectURL(url); url = u; n++; }
-    } catch (e) { await new Promise((r) => setTimeout(r, 500)); }
-    if (performance.now() - t0 > 1000) { $("#previa-fps").textContent = `prévia · ${n} qps · t=${fmt(t)}`; n = 0; t0 = performance.now(); }
-  }
-  LOOP_ATIVO = false;
-}
 const PRESETS_EFX = {
   hipnose: { efeito_rotacao: .4, efeito_zoom: .5, efeito_ondulacao: 0, efeito_redemoinho: .5, efeito_cruzamento: 0, efeito_cor: 0, efeito_ritmo: "respiracao" },
   viagem: { efeito_rotacao: .6, efeito_zoom: .7, efeito_ondulacao: .4, efeito_redemoinho: .3, efeito_cruzamento: .6, efeito_cor: .4, efeito_ritmo: "batida" },
@@ -946,7 +955,7 @@ const PRESETS_EFX = {
   zero: { efeito_rotacao: 0, efeito_zoom: 0, efeito_ondulacao: 0, efeito_redemoinho: 0, efeito_cruzamento: 0, efeito_cor: 0 },
 };
 $$("[data-efx]").forEach((b) => b.onclick = () => { Object.assign(S.visual, PRESETS_EFX[b.dataset.efx]); lerBinds(); mudou("visual.efeito_rotacao"); toast("✨ Efeitos: " + b.textContent); });
-$("#previa-play").onclick = () => { PREVIA_PAUSA = !PREVIA_PAUSA; $("#previa-play").textContent = PREVIA_PAUSA ? "▶ continuar" : "⏸ pausar"; };
+$("#previa-play").onclick = () => { const pausada=PREVIA.togglePause(); $("#previa-play").textContent=pausada ? "▶ continuar" : "⏸ pausar"; };
 $("#bt-diagnostico").onclick = () => {   // 07/12 manual: modo diagnostico
   const u = `/api/mandala/diagnostico.jpg?estilo=${encodeURIComponent(S.mandala.estilo || "")}&paleta=${encodeURIComponent(palAtual())}`;
   let ov = document.getElementById("ov-diagnostico");
@@ -1473,6 +1482,7 @@ async function tocarPlayer(el, run, rev) {
 async function abrirPlayer() {
   if (PL.on) return;
   window.HEMTutorial?.close(false);
+  PREVIA.deactivate();
   cancelarTeste();
   const run = ++PL.run;
   PL.on = true; PL.inicio = 0; PL.dados = null; PL.ativo = null; PL.job = null; PL.modoJob = null; PL.pendente = null; PL.pos = 0;
@@ -1609,6 +1619,7 @@ function sairPlayer(avaliar = true) {
   cancelarJobPlayer(PL.job); cancelarJobPlayer(PL.modoJob);
   PL.job = null; PL.modoJob = null; PL.pendente = null; PL.dados = null; PL.sessao = null; PL.inicio = 0;
   $("#player").classList.remove("on");
+  if (PAGINA === "telas") PREVIA.activate();
   try { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch (e) {}
   if (avaliar !== false && duracao > 45) abrirAvaliacao();
 }
@@ -1628,7 +1639,7 @@ $("#pl-barra").onclick = e => {
   tempoViva(el.currentTime);
 };
 $("#pl-audio").addEventListener("seeking", () => { PL.seek++; });
-window.addEventListener("pagehide", () => sairPlayer(false));
+window.addEventListener("pagehide", () => { sairPlayer(false); PREVIA.deactivate(); });
 $("#bt-transe").onclick = abrirPlayer;
 $("#bt-transe2").onclick = abrirPlayer;
 
