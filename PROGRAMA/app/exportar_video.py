@@ -13,7 +13,7 @@ Fluxo:
 
 Requer: pillow, numpy, imageio, imageio-ffmpeg. (pyttsx3 opcional p/ voz)
 """
-import os, math, wave, tempfile, json
+import os, math, wave, tempfile, json, shutil
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -126,15 +126,54 @@ def _linha_do_tempo(sessao, dur_voz=None):
 
 
 # ------------------------------------------------------ AUDIO: VOZ
+def _wav_cache_valido(caminho):
+    """Aceita somente PCM16 mono/estéreo completo, compatível com o mixer."""
+    try:
+        with wave.open(caminho, "rb") as w:
+            nch, sw, fr, nf = w.getnchannels(), w.getsampwidth(), w.getframerate(), w.getnframes()
+            if nch not in (1, 2) or sw != 2 or fr <= 0 or nf <= 0:
+                return False
+            restante = nf
+            while restante:
+                n = min(restante, 65536)
+                if len(w.readframes(n)) != n * nch * sw:
+                    return False
+                restante -= n
+            return True
+    except (OSError, EOFError, ValueError, wave.Error):
+        return False
+
+
+def _publicar_cache(origem, destino):
+    """Valida a cópia temporária antes de substituir atomicamente o cache."""
+    pasta = os.path.dirname(os.path.abspath(destino))
+    os.makedirs(pasta, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(prefix=".hem-cache-", suffix=".wav", dir=pasta)
+    os.close(fd)
+    try:
+        shutil.copyfile(origem, tmp)
+        if not _wav_cache_valido(tmp):
+            return None
+        os.replace(tmp, destino)
+        return destino
+    finally:
+        try:
+            os.unlink(tmp)
+        except FileNotFoundError:
+            pass
+
+
 def _wav_para_stereo(caminho):
     """Le um WAV 16-bit (mono ou stereo) -> float32 (n,2) em SR."""
     try:
         with wave.open(caminho, "rb") as w:
             nch, sw, fr, nf = w.getnchannels(), w.getsampwidth(), w.getframerate(), w.getnframes()
+            if nch not in (1, 2) or sw != 2 or fr <= 0 or nf <= 0:
+                return None
             raw = w.readframes(nf)
-        if sw != 2:
+        if len(raw) != nf * nch * sw:
             return None
-        data = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32767.0
+        data = np.frombuffer(raw, dtype="<i2").astype(np.float32) / 32768.0
         data = data.reshape(-1, 2) if nch == 2 else np.stack([data, data], axis=1)
         return AF.reamostrar_fft(data, fr, SR)  # revisao 10/11: sem chiado metalico
     except Exception:
@@ -162,7 +201,6 @@ def _sintetizar_frases(sessao, log=print):
         return {}
     # cache: a mesma frase com a mesma voz nao e sintetizada de novo (pasta
     # temporaria apagada quando o servidor abre/fecha)
-    import hashlib, shutil
     cache = os.path.join(os.environ.get("AUTOHIPNOSE_CACHE") or os.path.join(tempfile.gettempdir(), "autohipnose_cache"), "voz")
     os.makedirs(cache, exist_ok=True)
     import estudio_audio as EA
@@ -190,9 +228,9 @@ def _sintetizar_frases(sessao, log=print):
     for n, k in enumerate(idxs):
         b = os.path.join(banco, chave(frases[k]["texto"], k) + ".wav")
         c = os.path.join(cache, chave(frases[k]["texto"], k) + ".wav")
-        if os.path.exists(b):
+        if _wav_cache_valido(b):
             wavs[n] = b; verificadas += 1
-        elif os.path.exists(c):
+        elif _wav_cache_valido(c):
             wavs[n] = c
         else:
             faltam.append(n)
@@ -201,30 +239,27 @@ def _sintetizar_frases(sessao, log=print):
         _p(log, 0.04, f"{verificadas} de {total} frases vêm do banco de falas verificadas.")
     if faltam:
         _p(log, 0.05, f"Gravando a voz: 0 de {len(faltam)} frases...")
-        pasta = tempfile.mkdtemp(prefix="hipnose_voz_")
-        # voz neural XTTS carrega o modelo a cada lote: grava tudo de uma vez
-        LOTE = len(faltam) if TTS.PERFIS.get(voz.get("modelo"), {}).get("motor") == "xtts" else 8
-        # frases com o mesmo ritmo (curva de ritmo) vao juntas no mesmo lote
-        grupos = {}
-        for n in faltam:
-            grupos.setdefault(PAR[idxs[n]], []).append(n)
-        feitas = 0
-        for (vel_g, tk_g, vol_g), membros in grupos.items():
-            for i0 in range(0, len(membros), LOTE):
-                parte = membros[i0:i0 + LOTE]
-                sub = tempfile.mkdtemp(prefix="g_", dir=pasta)
-                novos = TTS.sintetizar_lote([frases[idxs[n]]["texto"] for n in parte],
-                                            voz.get("modelo", "masculina_hipnose"),
-                                            vel_g, vol_g, sub, tom_extra=tom + tk_g)
-                for n, cam in zip(parte, novos):
-                    if cam:
-                        destino = os.path.join(cache, chave(frases[idxs[n]]["texto"], idxs[n]) + ".wav")
-                        os.makedirs(cache, exist_ok=True)   # se alguem limpou o temporario no meio
-                        shutil.move(cam, destino)
-                        wavs[n] = destino
-                feitas += len(parte)
-                _p(log, 0.05 + 0.55 * feitas / len(faltam), f"Gravando a voz: {feitas} de {len(faltam)} frases...")
-        shutil.rmtree(pasta, ignore_errors=True)
+        with tempfile.TemporaryDirectory(prefix="hipnose_voz_") as pasta:
+            # voz neural XTTS carrega o modelo a cada lote: grava tudo de uma vez
+            LOTE = len(faltam) if TTS.PERFIS.get(voz.get("modelo"), {}).get("motor") == "xtts" else 8
+            # frases com o mesmo ritmo (curva de ritmo) vao juntas no mesmo lote
+            grupos = {}
+            for n in faltam:
+                grupos.setdefault(PAR[idxs[n]], []).append(n)
+            feitas = 0
+            for (vel_g, tk_g, vol_g), membros in grupos.items():
+                for i0 in range(0, len(membros), LOTE):
+                    parte = membros[i0:i0 + LOTE]
+                    sub = tempfile.mkdtemp(prefix="g_", dir=pasta)
+                    novos = TTS.sintetizar_lote([frases[idxs[n]]["texto"] for n in parte],
+                                                voz.get("modelo", "masculina_hipnose"),
+                                                vel_g, vol_g, sub, tom_extra=tom + tk_g)
+                    for n, cam in zip(parte, novos):
+                        if cam:
+                            destino = os.path.join(cache, chave(frases[idxs[n]]["texto"], idxs[n]) + ".wav")
+                            wavs[n] = _publicar_cache(cam, destino)
+                    feitas += len(parte)
+                    _p(log, 0.05 + 0.55 * feitas / len(faltam), f"Gravando a voz: {feitas} de {len(faltam)} frases...")
     else:
         _p(log, 0.55, f"Voz das {total} frases já estava pronta.")
     eco = float(voz.get("eco", 0.25))
@@ -235,6 +270,7 @@ def _sintetizar_frases(sessao, log=print):
             continue
         aud = _wav_para_stereo(cam)
         if aud is None:
+            _p(log, None, f"WAV da frase {k + 1} ilegível; ela fica só na tela.")
             continue
         aud = EA.eq_voz(aud, float(M.get("voz_graves", 0)), float(M.get("voz_agudos", 0)))
         aud = AF.reverb_suave(aud, eco) if eco > 0 else aud
