@@ -104,3 +104,11 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 - FFmpeg decodifica apenas até a duração pedida, sem entrada interativa; valida tamanho de PCM e valores finitos. A análise usa todos os intervalos de cada canal, inclusive a última amostra, e RMS com todas as amostras em blocos.
 - APROVADO: 7/7 testes Python, 5.000 variações sintéticas de loop, decodificação real FFmpeg de WAV estéreo com nome Unicode, teste de pico na cauda e RMS. Reproduzir: `python PROGRAMA/testes/test_audio_loop.py`. Hashes dos blobs conferidos com os arquivos testados localmente.
 - NÃO TESTADO: avaliação auditiva, outros codecs, sessões longas completas e instaladores. Decodificação continua em memória; o crossfade altera a cadência da repetição, não constitui sincronização musical por BPM. Nenhuma mudança nos parâmetros de indução.
+
+
+## 14/12/2026 — inicialização e diagnóstico sem reinstalação desnecessária
+
+- Corrigidos os destinos de GOTO ausentes no INICIAR.bat. Seleção do Python 3.10+, verificação após instalação e retorno de erro quando não é possível iniciar. Mantida a janela nativa pelo pythonw quando presente. O inicializador Bash usa o mesmo fluxo, com caminhos entre aspas e conferência rápida antes de reparar.
+- `instalar.py --verificar-inicio` importa somente dependências obrigatórias; não instala pacotes, cria atalhos ou grava relatório. `--so-conferir` não cria ambiente ausente nem grava o relatório do instalador. A instalação completa permanece disponível explicitamente; dependências opcionais ausentes não forçam reinstalação em toda abertura. Isso não é um diagnóstico de todos os motores.
+- APROVADO: 6/6 testes Python, incluindo três execuções do Bash com intérprete simulado (ambiente pronto, reparo e falha) em caminho com espaços e exclamação; validação estática dos rótulos BAT, compilação sintática Python e bash -n. Reproduzir: `python PROGRAMA/testes/test_inicializadores.py`. Hashes dos quatro arquivos de código/teste coincidem com os testados.
+- NÃO TESTADO: CMD real no Windows, macOS, instalação limpa de pacotes, reparação de um interpretador virtual que não executa, WebView2 e EXE. O lançador C# original não foi alterado nem recompilado; continua abrindo diretamente quando encontra pythonw. Não se trata de instalador binário homologado.

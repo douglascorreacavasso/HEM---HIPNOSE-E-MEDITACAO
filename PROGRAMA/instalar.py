@@ -12,7 +12,8 @@ Roda com o Python do sistema (so biblioteca padrao). Ele:
   5. grava um relatorio curto e devolve 0 se o programa pode abrir.
 
 Uso:  python instalar.py            (confere e instala o que faltar)
-      python instalar.py --so-conferir
+      python instalar.py --so-conferir  (diagnóstico sem instalar ou gravar relatório)
+      python instalar.py --verificar-inicio  (somente dependências obrigatórias)
 O INICIAR.bat (Windows) e o iniciar.sh (Linux/macOS) chamam isto sozinhos.
 """
 import os, sys, subprocess, platform, shutil, json, glob, time
@@ -213,20 +214,42 @@ def criar_atalho(refazer=False):
     return bool(criados)
 
 
+def verificar_inicio():
+    """Conferência rápida: não instala, não cria atalhos e não grava relatório."""
+    if not conferir_python() or not os.path.isfile(PY_VENV):
+        diz("[aviso] Ambiente local ausente ou Python incompatível.")
+        return 1
+    for mod, _, obrig in BIBLIOTECAS:
+        if obrig and not tem_modulo(mod):
+            diz(f"[aviso] Falta dependência obrigatória: {mod}")
+            return 1
+    return 0
+
+
 def main():
+    if "--verificar-inicio" in sys.argv:
+        return verificar_inicio()
     so_conferir = "--so-conferir" in sys.argv
     t0 = time.time()
     diz("=" * 60)
     diz("  HIPNO-LAB - conferindo e instalando o que falta")
     diz("=" * 60)
-    if not conferir_python() or not criar_venv():
+    if not conferir_python():
+        return 1
+    if so_conferir:
+        if not os.path.isfile(PY_VENV):
+            diz("[aviso] Ambiente .venv ausente; execute instalar.py para criá-lo.")
+            return 1
+    elif not criar_venv():
         return 1
     if not instalar_bibliotecas(so_conferir):
         return 1
     ff = conferir_ffmpeg()
     vz = conferir_vozes()
-    if not so_conferir:
-        criar_atalho(refazer="--refazer-atalho" in sys.argv)
+    if so_conferir:
+        diz("[ok] Diagnóstico concluído sem instalar ou gravar relatório.")
+        return 0
+    criar_atalho(refazer="--refazer-atalho" in sys.argv)
     rel = dict(quando=time.strftime("%Y-%m-%d %H:%M:%S"), sistema=platform.platform(), python=platform.python_version(),
                ffmpeg=ff, voz=vz, segundos=round(time.time() - t0, 1))
     with open(MARCA, "w", encoding="utf-8") as f:
