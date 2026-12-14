@@ -10,7 +10,7 @@ sugestoes para explorar algo ainda pouco testado.
 
 Dados em: <programa>/dados/aprendizado.json
 """
-import os, json, datetime, random, threading
+import os, json, datetime, random, threading, tempfile
 
 _RAIZ = os.environ.get("AUTOHIPNOSE_RAIZ") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARQ = os.path.join(_RAIZ, "dados", "aprendizado.json")
@@ -20,19 +20,43 @@ CARACTERISTICAS = ["dose", "camada", "voz", "velocidade", "paisagem", "tema", "e
 
 
 def _ler():
+    """Somente arquivo ausente significa histórico vazio; falhas preservam os dados."""
     try:
         with open(ARQ, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except Exception:
+            d = json.load(f, parse_constant=_constante_invalida)
+    except FileNotFoundError:
         return {"avaliacoes": []}
+    except (OSError, UnicodeError, ValueError) as e:
+        raise RuntimeError("Histórico de avaliações ilegível. Arquivo preservado; faça uma cópia antes de reparar.") from e
+    if not isinstance(d, dict) or not isinstance(d.get("avaliacoes"), list):
+        raise RuntimeError("Formato do histórico de avaliações inválido. Arquivo preservado.")
+    for r in d["avaliacoes"]:
+        if (not isinstance(r, dict) or type(r.get("nota")) is not int
+                or not 1 <= r["nota"] <= 5 or type(r.get("profundidade")) is not int
+                or not 1 <= r["profundidade"] <= 10):
+            raise RuntimeError("Histórico contém avaliação inválida. Arquivo preservado.")
+    return d
+
+
+def _constante_invalida(valor):
+    raise ValueError("Número JSON inválido")
 
 
 def _gravar(d):
-    os.makedirs(os.path.dirname(ARQ), exist_ok=True)
-    tmp = ARQ + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(d, f, ensure_ascii=False, indent=1)
-    os.replace(tmp, ARQ)
+    pasta = os.path.dirname(os.path.abspath(ARQ))
+    os.makedirs(pasta, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(prefix=".aprendizado-", suffix=".tmp", dir=pasta)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False, indent=1, allow_nan=False)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, ARQ)
+    finally:
+        try:
+            os.unlink(tmp)
+        except FileNotFoundError:
+            pass
 
 
 def caracteristicas_da_sessao(s):
@@ -73,7 +97,10 @@ def _pontuacao(r):
 
 
 def estatisticas():
-    d = _ler()
+    try:
+        d = _ler()
+    except RuntimeError as e:
+        return {"total": 0, "media": None, "por": {}, "ultimas": [], "aviso": str(e)}
     av = d["avaliacoes"]
     if not av:
         return {"total": 0, "media": None, "por": {}, "ultimas": []}
@@ -98,9 +125,14 @@ def sugestao(opcoes, semente=None):
     """opcoes: {caracteristica: [valores possiveis]}. Devolve escolha por item."""
     rng = random.Random(semente)
     est = estatisticas()
+    if not est["total"]:
+        return {"sugestao": {}, "motivo": {}, "explorando": False, "total": 0,
+                "aviso": est.get("aviso", "Ainda não há avaliações para fundamentar uma sugestão.")}
     sug, motivo = {}, {}
     explorar = rng.random() < 0.2
     for c, valores in opcoes.items():
+        if not valores:
+            continue
         ranking = {x["valor"]: x for x in est["por"].get(c, [])}
         testados = [v for v in valores if str(v) in ranking]
         if testados and not explorar:

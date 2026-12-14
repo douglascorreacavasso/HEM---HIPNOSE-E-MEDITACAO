@@ -435,10 +435,16 @@ def sessao_magica(p):
         sg = AP.sugestao({"dose": D.DOSES_NOMES, "camada": list(TT.CAMADAS),
                           "voz": list(TTS.PERFIS) if TTS else ["masculina_hipnose"]})
         if sg["total"] > 0:
-            s["frequencia"]["dose"] = sg["sugestao"]["dose"]
-            s["visual"]["camada"] = sg["sugestao"]["camada"]
-            s["voz"]["modelo"] = sg["sugestao"]["voz"]
+            escolhas = sg["sugestao"]
+            if "dose" in escolhas:
+                s["frequencia"]["dose"] = escolhas["dose"]
+            if "camada" in escolhas:
+                s["visual"]["camada"] = escolhas["camada"]
+            if "voz" in escolhas:
+                s["voz"]["modelo"] = escolhas["voz"]
             motivo = sg["motivo"]
+        elif sg.get("aviso"):
+            motivo["aprendizado"] = sg["aviso"]
     if p.get("usar_perfil"):
         pf = SB.ler_perfil()
         if pf:

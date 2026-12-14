@@ -403,9 +403,13 @@ AO_ENTRAR.painel = async () => {
     const tudo = [...sd.videos.map((v) => ({ ...v, ic: "🎬" })), ...sd.audios.map((v) => ({ ...v, ic: "🎧" }))].sort((a, b) => b.data.localeCompare(a.data)).slice(0, 5);
     $("#painel-saidas").innerHTML = tudo.length ? tudo.map((v) => `<div class="saida"><span>${v.ic}</span><span class="n">${esc(v.nome)}</span><a class="bt mini" href="${v.url}" target="_blank">▶</a></div>`).join("") : "<span>nada ainda — vá em 🎬 Exportar</span>";
     const ap = await api("/api/aprendizado");
-    if (ap.total > 0) {
+    if (ap.aviso) {
+      $("#painel-sugestao").textContent = ap.aviso;
+    } else if (ap.total > 0) {
       const top = (c) => (ap.por[c] || [])[0];
       $("#painel-sugestao").innerHTML = `Com ${ap.total} avaliações, o que mais funcionou: <br>💊 <b>${esc(top("dose")?.valor)}</b> · <b>${esc(nomeValor("camada", top("camada")?.valor))}</b> · <b>${esc(nomeValor("voz", top("voz")?.valor))}</b>`;
+    } else {
+      $("#painel-sugestao").textContent = "Ainda não há avaliações para fundamentar uma sugestão.";
     }
   } catch (e) { }
 };
@@ -1469,19 +1473,43 @@ AO_ENTRAR.aprendizado = async () => {
   carregarPraticas();
   carregarGrafo();
   const ap = await api("/api/aprendizado");
-  $("#ap-total").innerHTML = `${ap.total}<small>sessões avaliadas</small>`;
+  $("#ap-sugerir").disabled = Boolean(ap.aviso || !ap.total);
+  $("#ap-total").innerHTML = `${ap.aviso ? "—" : ap.total}<small>sessões avaliadas</small>`;
+  if (ap.aviso) {
+    $("#ap-sug").textContent = ap.aviso;
+    $("#ap-media").textContent = "—";
+    $("#ap-rankings").textContent = ap.aviso;
+    return;
+  }
+  $("#ap-sug").textContent = ap.total ? "" : "Ainda não há avaliações para fundamentar uma sugestão.";
   $("#ap-media").innerHTML = `${ap.media ?? "–"}<small>pontuação média (0-100)</small>`;
   $("#ap-rankings").innerHTML = Object.entries(ap.por || {}).map(([c, lst]) => `<div class="painel"><h2>${NOMES_CAR[c] || c}</h2>${lst.slice(0, 6).map((x) =>
       `<div class="rank"><span>${esc(nomeValor(c, x.valor))}</span><div class="trilho"><div class="bar" style="width:${Math.max(4, x.pontos)}%"></div></div><span class="dica">${x.pontos} pts · ${x.n}x</span></div>`).join("")}</div>`).join("") ||
     `<div class="painel dica">Ainda sem notas. Entre em transe e avalie no final, ou clique em “Avaliar agora”.</div>`;
 };
 $("#ap-sugerir").onclick = async () => {
-  const r = await api("/api/sugestao", {});
-  const s = r.sugestao;
-  S.frequencia.dose = s.dose; delete S.frequencia.etapas; S.visual.camada = s.camada; S.voz.modelo = s.voz; S.tema = s.tema;
-  mudou("visual.camada"); mudou("frequencia.dose");
-  $("#ap-sug").innerHTML = (r.explorando ? "🧭 Desta vez vou explorar algo novo.<br>" : "") + Object.entries(r.motivo).map(([k, v]) => `${NOMES_CAR[k] || k}: <b>${esc(s[k])}</b> <span class="dica">(${esc(v)})</span>`).join("<br>") + `<br>Para o tema, use ✨ Sessão Mágica com <b>${esc(s.tema)}</b>.`;
-  toast("🔮 Sugestão aplicada na sessão atual", "ok");
+  const b = $("#ap-sugerir"), g = sessaoGeracao, rev = sessaoRevisao;
+  if (b.disabled) return;
+  b.disabled = true;
+  let indisponivel = false;
+  try {
+    const r = await api("/api/sugestao", {});
+    if (g !== sessaoGeracao || rev !== sessaoRevisao || PAGINA !== "aprendizado") return;
+    const s = r.sugestao || {};
+    if (r.aviso || !r.total || !Object.keys(s).length) {
+      indisponivel = Boolean(r.aviso || !r.total);
+      $("#ap-sug").textContent = r.aviso || "Não há sugestão disponível.";
+      return;
+    }
+    if ("dose" in s) { S.frequencia.dose = s.dose; delete S.frequencia.etapas; }
+    if ("camada" in s) S.visual.camada = s.camada;
+    if ("voz" in s) S.voz.modelo = s.voz;
+    if ("tema" in s) S.tema = s.tema;
+    mudou("visual.camada"); mudou("frequencia.dose");
+    $("#ap-sug").innerHTML = (r.explorando ? "🧭 Desta vez vou explorar algo novo.<br>" : "") + Object.entries(r.motivo || {}).map(([k,v]) => `${esc(NOMES_CAR[k] || k)}: <b>${esc(s[k])}</b> <span class="dica">(${esc(v)})</span>`).join("<br>") + ("tema" in s ? `<br>Para o tema, use ✨ Sessão Mágica com <b>${esc(s.tema)}</b>.` : "");
+    toast("🔮 Sugestão aplicada na sessão atual", "ok");
+  } catch(e) { toast(esc(e.message), "erro"); }
+  finally { b.disabled = indisponivel; }
 };
 let AV = { nota: 4 };
 function abrirAvaliacao() {
