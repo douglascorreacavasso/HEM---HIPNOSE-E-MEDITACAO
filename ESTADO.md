@@ -11,6 +11,7 @@
 - **Relatórios:** `C:\Users\Douglas\Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso` (pastas com a data e o nome do projeto).
 
 ### Histórico (mais novo em cima)
+- 15/12: teste de funcionamento do ZIP extraído antes de publicar cada artefato, com servidor real, recursos web, biblioteca e mandala.
 - 15/12: matriz do lote 31 aprovada nos três sistemas; geração automatizada de ZIPs de teste condicionada à regressão aprovada.
 - 15/12: matriz anterior aprovada nos três sistemas; lançador Windows com conferência e compilação protegida.
 - 15/12: primeira regressão multiplataforma: Linux/macOS aprovados; corrigidos dois pontos encontrados no Windows, nova execução pendente.
