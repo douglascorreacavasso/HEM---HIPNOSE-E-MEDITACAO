@@ -16,7 +16,7 @@ Uso:  python instalar.py            (confere e instala o que faltar)
       python instalar.py --verificar-inicio  (somente dependências obrigatórias)
 O INICIAR.bat (Windows) e o iniciar.sh (Linux/macOS) chamam isto sozinhos.
 """
-import os, sys, subprocess, platform, shutil, json, glob, time
+import os, sys, subprocess, platform, shutil, json, glob, time, tempfile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 VENV = os.path.join(AQUI, ".venv")
@@ -164,24 +164,42 @@ def conferir_vozes():
 
 
 def compilar_exe():
-    """Windows: monta o HIPNO-LAB.exe (lancador com o icone) com o compilador C#
-    que ja vem no Windows (.NET Framework 4). Refaz se o icone ou o codigo mudou."""
+    """Compila em pasta temporária; preserva o EXE anterior em caso de falha."""
     if not WIN:
         return None
     exe = os.path.join(AQUI, "HIPNO-LAB.exe")
     cs = os.path.join(AQUI, "ferramentas", "lancador", "HipnoLab.cs")
     ico = os.path.join(AQUI, "app", "web", "icone.ico")
-    csc = os.path.join(os.environ.get("SystemRoot", r"C:\Windows"), "Microsoft.NET", "Framework64", "v4.0.30319", "csc.exe")
-    if not (os.path.exists(cs) and os.path.exists(ico) and os.path.exists(csc)):
-        return exe if os.path.exists(exe) else None
-    if os.path.exists(exe) and os.path.getmtime(exe) >= max(os.path.getmtime(cs), os.path.getmtime(ico)):
+    net = os.path.join(os.environ.get("SystemRoot", r"C:\Windows"), "Microsoft.NET")
+    csc = next((p for p in (os.path.join(net, arch, "v4.0.30319", "csc.exe")
+                           for arch in ("Framework64", "Framework"))
+                if os.path.isfile(p)), None)
+    if not (os.path.isfile(cs) and os.path.isfile(ico)):
+        diz("[aviso] Código ou ícone do lançador ausente.")
+        return None
+    if os.path.isfile(exe) and os.path.getmtime(exe) >= max(os.path.getmtime(cs), os.path.getmtime(ico)):
         return exe
-    r = roda([csc, "/nologo", "/target:winexe", "/win32icon:" + ico, "/out:" + exe, cs], timeout=120)
-    if os.path.exists(exe):
-        diz("[ok] programa HIPNO-LAB.exe (com o ícone)")
-        return exe
-    diz("[aviso] não consegui montar o HIPNO-LAB.exe: " + (r.stdout or r.stderr or "")[-300:])
-    return None
+    if not csc:
+        diz("[aviso] Compilador .NET Framework indisponível; lançador não atualizado.")
+        return None
+    try:
+        with tempfile.TemporaryDirectory(prefix=".hem-exe-", dir=AQUI) as tmp:
+            destino = os.path.join(tmp, "HIPNO-LAB.exe")
+            r = roda([csc, "/nologo", "/target:winexe", "/win32icon:" + ico,
+                      "/out:" + destino, cs], timeout=120)
+            if r.returncode != 0 or not os.path.isfile(destino) or os.path.getsize(destino) < 64:
+                diz("[aviso] Não consegui montar o HIPNO-LAB.exe: " + (r.stdout or r.stderr or "")[-300:])
+                return None
+            with open(destino, "rb") as f:
+                if f.read(2) != b"MZ":
+                    diz("[aviso] Compilação não produziu um executável Windows.")
+                    return None
+            os.replace(destino, exe)
+    except (OSError, subprocess.SubprocessError) as e:
+        diz("[aviso] Não consegui atualizar o HIPNO-LAB.exe: " + str(e))
+        return None
+    diz("[ok] programa HIPNO-LAB.exe (com o ícone)")
+    return exe
 
 
 def criar_atalho(refazer=False):
@@ -195,8 +213,8 @@ def criar_atalho(refazer=False):
     icone = os.path.join(AQUI, "app", "web", "icone.ico")
     if exe:
         alvo, args, ic = exe, "", exe + ",0"
-    elif os.path.exists(pyw):
-        alvo, args, ic = pyw, '\"' + alvo_main + '\"', icone + ",0"
+    elif os.path.isfile(os.path.join(AQUI, "INICIAR.bat")):
+        alvo, args, ic = os.path.join(AQUI, "INICIAR.bat"), "", icone + ",0"
     else:
         return False
     ps = os.path.join(os.environ.get("SystemRoot", r"C:\Windows"), "System32", "WindowsPowerShell", "v1.0", "powershell.exe")

@@ -226,3 +226,11 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 - O validador GEP agora fecha explicitamente a conexão SQLite mesmo em exceção, usa URI de leitura escapada e lê tabelas numa única transação. Os testes do importador fecham explicitamente suas conexões, preservando commits/rollbacks, e incluem remoção do banco após leitura bem-sucedida e após erro, com nome contendo caracteres reservados de URI.
 - O teste POSIX permanece ativo em Linux/macOS. Windows recebe teste do BAT real, em venv sem pip, com scripts de instalação e aplicação simulados, cobrindo pronto/reparar/falhar em caminho com espaço, acento e exclamação. Não executa pythonw ou GUI, nem instala dependências. Nenhum inicializador de produção removido ou alterado.
 - Alterações publicadas para nova execução da matriz. Resultado da nova versão depende dos logs do GitHub Actions; não declarar homologação antes de confirmar. Sem mudança no esquema GEP nem em dados pessoais.
+
+
+## 15/12/2026 — lançador Windows e compilação protegida
+
+- GitHub Actions 49462094891, commit 83646ca2: execução concluída com sucesso nos três sistemas (24 suítes por sistema). Correções de SQLite e inicializador Windows confirmadas na matriz anterior.
+- HIPNO-LAB.exe passa a chamar conferência local de dependências antes de iniciar pythonw, em processo sem console, com limite de 60 s. Se o ambiente falhar, chama INICIAR.bat para diagnóstico/reparação. O novo atalho sem EXE aponta para BAT. Atalhos preexistentes permanecem até refazer.
+- Compilação procura csc Framework64/Framework, gera saída temporária na pasta do aplicativo, verifica retorno e assinatura mínima MZ e só então substitui o EXE. Falha mantém o EXE anterior, sem retornar esse caminho como build atualizado. O teste de timestamp permanece para reutilização. Não é verificação completa de integridade PE.
+- Nova suíte: quatro testes de publicação simulada e um teste de compilação C# real no Windows. Resultado da nova matriz pendente; nenhum binário publicado neste commit. A janela WebView2 e o lançamento real do EXE continuam pendentes. Não foi alterado o design, motor de áudio ou geometria.
