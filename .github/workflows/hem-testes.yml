@@ -39,3 +39,33 @@ jobs:
           name: hem-testes-${{ matrix.os }}
           path: hem-testes.json
           if-no-files-found: warn
+  pacote:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: regressao
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            sistema: windows
+          - os: ubuntu-latest
+            sistema: linux
+          - os: macos-latest
+            sistema: macos
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Montar ZIP de teste
+        run: python PROGRAMA/ferramentas/empacotar.py --sistema ${{ matrix.sistema }} --saida dist/HIPNO-LAB-${{ matrix.sistema }}.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: HIPNO-LAB-${{ matrix.sistema }}
+          path: dist/
+          if-no-files-found: error
+          retention-days: 30
