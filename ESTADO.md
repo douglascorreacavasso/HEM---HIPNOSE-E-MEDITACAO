@@ -11,6 +11,7 @@
 - **Relatórios:** `C:\Users\Douglas\Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso` (pastas com a data e o nome do projeto).
 
 ### Histórico (mais novo em cima)
+- 14/12: homologação numérica do espectrograma e preservação de picos entre pixels logarítmicos; FFT de janelas repetidas eliminada.
 - 14/12: espectrograma estéreo por energia, escala absoluta e suporte a trechos curtos; regressão numérica pendente.
 - 14/12: cache de voz v2 separado por motor, registro do motor por fala e preservação do áudio em falhas de cache.
 - 14/12: validação PCM do cache de voz e publicação atômica para player/exportação.

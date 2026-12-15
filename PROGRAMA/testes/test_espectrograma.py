@@ -72,5 +72,34 @@ class Espectrograma(unittest.TestCase):
         self.assertAlmostEqual(float(d[0].max()),float(d[-1].max()), places=2)
 
 
+    def test_todos_bins_internos(self):
+        # Tons alinhados à FFT, incluindo agudos entre pixels logarítmicos.
+        for k in range(3, 1487):
+            x = self.tom(bin_fft=k, n=4096)
+            db = A._espectro_db(x, 1, 256)
+            self.assertAlmostEqual(float(db.max()), 20*np.log10(.5), places=3)
+
+    def test_janelas_repetidas(self):
+        from unittest.mock import patch
+        x = self.tom(n=4096)
+        with patch.object(np.fft, "rfft", wraps=np.fft.rfft) as fft:
+            d = A._espectro_db(x, 900, 256)
+            self.assertEqual(fft.call_count, 1)
+            self.assertEqual(fft.call_args.args[0].shape[0], 1)
+        np.testing.assert_array_equal(d, np.repeat(d[:1], 900, axis=0))
+
+    def test_amostra_invalida_entre_janelas(self):
+        x = np.zeros((40000, 2))
+        x[20000, 0] = np.nan
+        with self.assertRaises(ValueError):
+            A._espectro_db(x, 2, 8)
+
+    def test_altura_unitaria(self):
+        x = self.tom(bin_fft=1300)
+        d = A._espectro_db(x, 4, 1)
+        self.assertEqual(d.shape, (4, 1))
+        np.testing.assert_allclose(d, 20*np.log10(.5), atol=1e-4)
+
+
 if __name__=="__main__":
     unittest.main(verbosity=2)

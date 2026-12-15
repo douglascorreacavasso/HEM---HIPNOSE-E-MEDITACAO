@@ -285,23 +285,31 @@ def _espectro_db(mix, largura=900, altura=256):
     usados = min(n, janela)
     w = np.hanning(usados) if usados >= 3 else np.ones(usados)
     escala = 2.0 / w.sum()
+    for inicio in range(0, n, 65536):
+        if not np.isfinite(x[inicio:inicio + 65536]).all():
+            raise ValueError("Áudio contém amostras não finitas")
     pos = np.linspace(0, n - usados, largura, dtype=np.int64)
-    # Interpolação da potência na escala logarítmica; sem componente DC.
+    unicas, inversa = np.unique(pos, return_inverse=True)
+    # Interpolação central + pico por faixa logarítmica: nenhum bin interno
+    # desaparece só porque está entre dois pixels, especialmente nos agudos.
     bins = np.geomspace(30, 16000, altura) * janela / SR
     lo = np.clip(np.floor(bins).astype(np.int64), 1, janela // 2 - 1)
     peso = bins - lo
-    out = np.empty((largura, altura), dtype=np.float64)
-    # Limita os temporários da FFT; não duplica toda a sessão estéreo.
-    for inicio in range(0, largura, 32):
-        ps = pos[inicio:inicio + 32]
+    bordas = np.sqrt(bins[:-1] * bins[1:])
+    faixa = np.arange(int(np.ceil(30 * janela / SR)),
+                      int(np.floor(16000 * janela / SR)) + 1)
+    linhas = np.searchsorted(bordas, faixa, side="right")
+    out = np.empty((len(unicas), altura), dtype=np.float64)
+    # Limita os temporários da FFT e calcula cada posição apenas uma vez.
+    for inicio in range(0, len(unicas), 32):
+        ps = unicas[inicio:inicio + 32]
         quadros = np.stack([x[p:p + usados] for p in ps]).astype(np.float64)
-        if not np.isfinite(quadros).all():
-            raise ValueError("Áudio contém amostras não finitas")
         F = np.fft.rfft(quadros * w[None, :, None], n=janela, axis=1)
         potencia = np.mean(np.abs(F * escala) ** 2, axis=2)
         valores = potencia[:, lo] * (1 - peso) + potencia[:, lo + 1] * peso
+        np.maximum.at(valores.T, linhas, potencia[:, faixa].T)
         out[inicio:inicio + len(ps)] = 10 * np.log10(np.maximum(valores, 1e-8))
-    return np.clip(out, -80.0, 0.0)
+    return np.clip(out[inversa], -80.0, 0.0)
 
 
 def espectrograma(mix, largura=900, altura=256):
