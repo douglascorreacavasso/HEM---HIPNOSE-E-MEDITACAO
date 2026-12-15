@@ -6,6 +6,7 @@ import json
 import math
 import re
 import sqlite3
+from contextlib import closing
 import sys
 from pathlib import Path
 
@@ -17,11 +18,14 @@ def carregar(caminho):
     p = Path(caminho)
     if p.suffix == '.json':
         return json.loads(p.read_text(encoding='utf-8'))
-    con = sqlite3.connect(f'file:{p.as_posix()}?mode=ro', uri=True)
-    con.row_factory = sqlite3.Row
-    d = {'meta': {r['chave']: r['valor'] for r in con.execute('SELECT * FROM gep_meta')}}
-    for t, k in (('gep_nos', 'nos'), ('gep_arestas', 'arestas'), ('gep_variaveis', 'variaveis'), ('gep_episodios', 'episodios')):
-        d[k] = [dict(r) for r in con.execute(f'SELECT * FROM {t}')]
+    # Contexto de conexão SQLite não fecha o descritor por si só.
+    # URI escapada também aceita espaços e caracteres reservados no caminho.
+    with closing(sqlite3.connect(p.resolve().as_uri() + '?mode=ro', uri=True)) as con:
+        con.row_factory = sqlite3.Row
+        con.execute('BEGIN')
+        d = {'meta': {r['chave']: r['valor'] for r in con.execute('SELECT * FROM gep_meta')}}
+        for t, k in (('gep_nos', 'nos'), ('gep_arestas', 'arestas'), ('gep_variaveis', 'variaveis'), ('gep_episodios', 'episodios')):
+            d[k] = [dict(r) for r in con.execute(f'SELECT * FROM {t}')]
     for lst in (d['nos'], d['arestas']):
         for x in lst:
             x['fatos'] = json.loads(x.get('fatos') or '{}')

@@ -218,3 +218,11 @@ ambiente limpo, relatório de homologação e capturas revisadas.
 
 - Executor local: `node PROGRAMA/testes/executar_testes.js`. Descobre suítes Python e JavaScript próprias e preferências web; não executa MATERIAL_BASE. Subprocesso, raiz/cache/grafo temporários por suíte e timeout de 180 s. Continua após falhas, retorna código não zero quando necessário e gera relatório JSON opcional via HEM_TEST_RELATORIO. HEM_TEST_PYTHON permite escolher Python. Requer Node e dependências do núcleo.
 - Workflow Windows/Linux/macOS com Python 3.12, Node 22, relatório por sistema, sem baixar modelos de voz. Permissão de leitura. 43 asserções do executor aprovadas em V8 com filesystem/subprocessos simulados. Execução nativa e resultados do workflow pendentes; ambiente local indisponível. Não é sandbox: caminhos absolutos legados de modelos e ferramentas podem ser consultados pelo programa. Não homologa GUI, WebView2, vozes reais ou instaladores.
+
+
+## 15/12/2026 — correção da primeira regressão multiplataforma
+
+- Execução GitHub Actions 49461414492 do commit a13f9300: Linux e macOS passaram; Windows 22/24 suítes. Logs apontaram três erros no cenário Bash (iniciador destinado a POSIX, executado no Windows) e quatro erros de limpeza de SQLite com WinError 32. As outras 22 suítes do Windows passaram, incluindo áudio, cache, concorrência e geometria. Não houve falha de asserção matemática nos dois grupos com erros.
+- O validador GEP agora fecha explicitamente a conexão SQLite mesmo em exceção, usa URI de leitura escapada e lê tabelas numa única transação. Os testes do importador fecham explicitamente suas conexões, preservando commits/rollbacks, e incluem remoção do banco após leitura bem-sucedida e após erro, com nome contendo caracteres reservados de URI.
+- O teste POSIX permanece ativo em Linux/macOS. Windows recebe teste do BAT real, em venv sem pip, com scripts de instalação e aplicação simulados, cobrindo pronto/reparar/falhar em caminho com espaço, acento e exclamação. Não executa pythonw ou GUI, nem instala dependências. Nenhum inicializador de produção removido ou alterado.
+- Alterações publicadas para nova execução da matriz. Resultado da nova versão depende dos logs do GitHub Actions; não declarar homologação antes de confirmar. Sem mudança no esquema GEP nem em dados pessoais.

@@ -11,6 +11,7 @@
 - **Relatórios:** `C:\Users\Douglas\Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso` (pastas com a data e o nome do projeto).
 
 ### Histórico (mais novo em cima)
+- 15/12: primeira regressão multiplataforma: Linux/macOS aprovados; corrigidos dois pontos encontrados no Windows, nova execução pendente.
 - 15/12: executor isolado de regressão e automação multiplataforma.
 - 14/12: homologação numérica do espectrograma e preservação de picos entre pixels logarítmicos; FFT de janelas repetidas eliminada.
 - 14/12: espectrograma estéreo por energia, escala absoluta e suporte a trechos curtos; regressão numérica pendente.

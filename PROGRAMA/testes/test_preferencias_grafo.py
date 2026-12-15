@@ -4,6 +4,7 @@ import sys
 import tempfile
 import unittest
 import sqlite3
+from contextlib import closing
 from pathlib import Path
 
 APP = Path(__file__).resolve().parents[1] / "app"
@@ -54,7 +55,7 @@ class TestPreferenciasGrafo(unittest.TestCase):
         b = P.importar(doc(list(reversed(rows))))
         self.assertEqual(a["id"], b["id"])
         self.assertTrue(b["reutilizado"])
-        with sqlite3.connect(GA.ARQ) as con:
+        with closing(sqlite3.connect(GA.ARQ)) as con, con:
             self.assertEqual(con.execute("SELECT COUNT(*) FROM gep_episodios").fetchone()[0], 1)
             self.assertEqual(con.execute("SELECT COUNT(*) FROM gep_arestas").fetchone()[0], 2)
 
@@ -65,7 +66,7 @@ class TestPreferenciasGrafo(unittest.TestCase):
         self.assertEqual(P.atual()["total"], 2)
         P.importar(doc([row()]))
         self.assertEqual(P.atual()["total"], 1)
-        with sqlite3.connect(GA.ARQ) as con:
+        with closing(sqlite3.connect(GA.ARQ)) as con, con:
             self.assertEqual(con.execute("SELECT COUNT(*) FROM gep_episodios").fetchone()[0], 2)
 
     def test_invalido_preserva_fotografia(self):
@@ -77,12 +78,12 @@ class TestPreferenciasGrafo(unittest.TestCase):
 
     def test_rollback(self):
         a = P.importar(doc([row()]))
-        with sqlite3.connect(GA.ARQ) as con:
+        with closing(sqlite3.connect(GA.ARQ)) as con, con:
             con.execute("CREATE TRIGGER falha_snapshot BEFORE INSERT ON gep_episodios BEGIN SELECT RAISE(ABORT,'teste'); END")
         with self.assertRaises(sqlite3.IntegrityError):
             P.importar(doc([row("text")]))
         self.assertEqual(P.atual()["id"], a["id"])
-        with sqlite3.connect(GA.ARQ) as con:
+        with closing(sqlite3.connect(GA.ARQ)) as con, con:
             self.assertEqual(con.execute("SELECT COUNT(*) FROM gep_nos").fetchone()[0], 2)
 
     def test_contrato_preservado(self):
@@ -92,6 +93,28 @@ class TestPreferenciasGrafo(unittest.TestCase):
         self.assertEqual(antes, GA.pulso())
         errors, warnings = validar(carregar(GA.ARQ))
         self.assertEqual(errors, [])
+
+    def test_validador_libera_arquivo(self):
+        P.importar(doc([row()]))
+        original = Path(GA.ARQ)
+        # '?' é reservado no Windows; '#' e '%' são válidos nos três sistemas.
+        destino = original.with_name("grafo #50% espaço.gep.sqlite")
+        original.rename(destino)
+        antes = destino.read_bytes()
+        errors, warnings = validar(carregar(destino))
+        self.assertEqual(errors, [])
+        self.assertEqual(destino.read_bytes(), antes)
+        destino.unlink()
+        self.assertFalse(destino.exists())
+
+    def test_validador_libera_em_erro(self):
+        caminho = Path(self.tmp.name) / "incompleto.gep.sqlite"
+        with closing(sqlite3.connect(caminho)) as con, con:
+            con.execute("CREATE TABLE gep_meta(chave, valor)")
+        with self.assertRaises(sqlite3.OperationalError):
+            carregar(caminho)
+        caminho.unlink()
+        self.assertFalse(caminho.exists())
 
     def test_limite(self):
         with self.assertRaises(ValueError):
