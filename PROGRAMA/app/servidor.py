@@ -706,12 +706,15 @@ def analisar_job(p):
         prog(0.8, "Analisando forma de onda e espectro...")
         info = EA.analisar(canais, mix)
         png = info.pop("espectrograma_png")
-        cam_png = os.path.join(CACHE, f"espectro_{uuid.uuid4().hex[:8]}.png")
-        with open(cam_png, "wb") as fo:
-            fo.write(png)
+        url_png = None
+        if png:
+            cam_png = os.path.join(CACHE, f"espectro_{uuid.uuid4().hex[:8]}.png")
+            with open(cam_png, "wb") as fo:
+                fo.write(png)
+            url_png = _url_arquivo(cam_png)
         cam = os.path.join(CACHE, f"mix_{uuid.uuid4().hex[:8]}.wav")
         AF.salvar_wav(mix, cam)
-        info.update(url=_url_arquivo(cam), espectrograma=_url_arquivo(cam_png))
+        info.update(url=_url_arquivo(cam), espectrograma=url_png)
         return info
     return _novo_job("analise", f)
 
@@ -729,10 +732,12 @@ def clonar_job(p):
         info = CL.analisar(x)
         prog(0.85, "Desenhando o espectrograma...")
         png = EA.espectrograma(x)
-        cp = os.path.join(CACHE, f"clone_{uuid.uuid4().hex[:8]}.png")
-        with open(cp, "wb") as fo:
-            fo.write(png)
-        info["espectrograma"] = _url_arquivo(cp)
+        info["espectrograma"] = None
+        if png:
+            cp = os.path.join(CACHE, f"clone_{uuid.uuid4().hex[:8]}.png")
+            with open(cp, "wb") as fo:
+                fo.write(png)
+            info["espectrograma"] = _url_arquivo(cp)
         info["arquivo"] = _rel(cam)
         return info
     return _novo_job("clonar", f)

@@ -261,25 +261,62 @@ def analisar(canais, mix, pontos=600):
     return out
 
 
+def _espectro_db(mix, largura=900, altura=256):
+    """Potência média por canal, em escala dBFS de amplitude de senoide.
+
+    A análise não soma os sinais: canais em oposição de fase continuam
+    visíveis. Retorna matriz (tempo, frequência crescente) ou None se vazio.
+    """
+    if (type(largura) is not int or type(altura) is not int
+            or not 1 <= largura <= 4096 or not 1 <= altura <= 1024):
+        raise ValueError("Dimensões do espectrograma fora dos limites")
+    x = np.asarray(mix)
+    if x.ndim == 1:
+        x = x[:, None]
+    if x.ndim != 2 or x.shape[1] not in (1, 2):
+        raise ValueError("Áudio deve ser mono ou estéreo")
+    if not np.issubdtype(x.dtype, np.number) or np.iscomplexobj(x):
+        raise ValueError("Áudio deve conter amostras reais")
+    n = x.shape[0]
+    if n == 0:
+        return None
+
+    janela = 4096
+    usados = min(n, janela)
+    w = np.hanning(usados) if usados >= 3 else np.ones(usados)
+    escala = 2.0 / w.sum()
+    pos = np.linspace(0, n - usados, largura, dtype=np.int64)
+    # Interpolação da potência na escala logarítmica; sem componente DC.
+    bins = np.geomspace(30, 16000, altura) * janela / SR
+    lo = np.clip(np.floor(bins).astype(np.int64), 1, janela // 2 - 1)
+    peso = bins - lo
+    out = np.empty((largura, altura), dtype=np.float64)
+    # Limita os temporários da FFT; não duplica toda a sessão estéreo.
+    for inicio in range(0, largura, 32):
+        ps = pos[inicio:inicio + 32]
+        quadros = np.stack([x[p:p + usados] for p in ps]).astype(np.float64)
+        if not np.isfinite(quadros).all():
+            raise ValueError("Áudio contém amostras não finitas")
+        F = np.fft.rfft(quadros * w[None, :, None], n=janela, axis=1)
+        potencia = np.mean(np.abs(F * escala) ** 2, axis=2)
+        valores = potencia[:, lo] * (1 - peso) + potencia[:, lo + 1] * peso
+        out[inicio:inicio + len(ps)] = 10 * np.log10(np.maximum(valores, 1e-8))
+    return np.clip(out, -80.0, 0.0)
+
+
 def espectrograma(mix, largura=900, altura=256):
     import io
     from PIL import Image
-    mono = mix.mean(axis=1) if mix.ndim == 2 else mix
-    n = mono.shape[0]
-    janela = 4096
-    if n < janela * 2:
+
+    db = _espectro_db(mix, largura, altura)
+    if db is None:
         return b""
-    pos = np.linspace(0, n - janela, largura).astype(np.int64)
-    w = np.hanning(janela).astype(np.float32)
-    quadros = np.stack([mono[p:p + janela] * w for p in pos])
-    S = np.abs(np.fft.rfft(quadros, axis=1))[:, 1:]
-    f = np.fft.rfftfreq(janela, 1 / SR)[1:]
-    # eixo de frequencia em escala log de 30 Hz a 16 kHz
-    alvo = np.geomspace(30, 16000, altura)
-    idx = np.clip(np.searchsorted(f, alvo), 0, len(f) - 1)
-    S = 20 * np.log10(S[:, idx] + 1e-6)
-    S = np.clip((S - (S.max() - 80)) / 80, 0, 1).T[::-1]
-    r = np.clip(S * 3 - 1.2, 0, 1); g = np.clip(S * 2.2 - 0.9, 0, 1) * 0.9; b = np.clip(0.35 + S * 1.6, 0, 1) * (1 - r * 0.5)
+    # Mesma paleta visual, agora com escala absoluta: -80 a 0 dBFS.
+    S = ((db + 80.0) / 80.0).T[::-1]
+    r = np.clip(S * 3 - 1.2, 0, 1)
+    g = np.clip(S * 2.2 - 0.9, 0, 1) * 0.9
+    b = np.clip(0.35 + S * 1.6, 0, 1) * (1 - r * 0.5)
     img = Image.fromarray((np.stack([r, g, b], axis=-1) * 255).astype(np.uint8), "RGB")
-    buf = io.BytesIO(); img.save(buf, "PNG")
+    buf = io.BytesIO()
+    img.save(buf, "PNG")
     return buf.getvalue()

@@ -380,7 +380,8 @@
           <div class="dica mt" id="es-msg">Gera a mixagem completa e mostra a forma de onda de cada canal, o espectrograma e os níveis.</div>
           <canvas class="grafico mt" id="es-onda" width="900" height="260"></canvas>
           <div class="dica" id="es-legenda"></div>
-          <img id="es-espectro" style="width:100%;border-radius:12px;margin-top:12px;display:none;border:1px solid var(--borda)" alt="espectrograma">
+          <img id="es-espectro" style="width:100%;border-radius:12px;margin-top:12px;display:none;border:1px solid var(--borda)" alt="Espectrograma de energia média dos canais, frequências de 30 Hz a 16 kHz">
+          <p class="dica">Espectro: tempo da esquerda para a direita · graves embaixo, agudos acima (30 Hz–16 kHz, escala log) · energia média dos canais, de −80 a 0 dBFS; cores mais claras indicam maior nível.</p>
           <div class="grade g4 mt" id="es-niveis"></div>
           <audio id="es-audio" controls style="width:100%;margin-top:10px;display:none"></audio>
         </div>
@@ -407,7 +408,8 @@
             <div class="linha"><button class="bt neon" id="cl-aplicar" disabled>💊 Usar como dose desta sessão</button><button class="bt" id="cl-nova" disabled>✨ Criar sessão nova com ela</button></div>
           </div>
         </div>
-        <img id="cl-espectro" style="width:100%;border-radius:12px;margin-top:16px;display:none;border:1px solid var(--borda)" alt="espectrograma">
+        <img id="cl-espectro" style="width:100%;border-radius:12px;margin-top:16px;display:none;border:1px solid var(--borda)" alt="Espectrograma de energia média dos canais, frequências de 30 Hz a 16 kHz">
+        <p class="dica">Espectro: tempo da esquerda para a direita · graves embaixo, agudos acima (30 Hz–16 kHz, escala log) · energia média dos canais, de −80 a 0 dBFS; cores mais claras indicam maior nível.</p>
         <div class="painel mt col">
           <h2>🛠 3. Melhorar o arquivo</h2>
           <div class="grade g4">

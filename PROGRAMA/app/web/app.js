@@ -1820,13 +1820,23 @@ $("#es-arquivo").onchange = async (e) => {
   e.target.value = "";
 };
 $("#sel-musica").addEventListener("change", listarMusicas);
+function mostrarEspectrograma(id, url) {
+  const img = $("#" + id);
+  if (typeof url === "string" && url.trim()) {
+    img.src = url;
+    img.style.display = "";
+  } else {
+    img.removeAttribute("src");
+    img.style.display = "none";
+  }
+}
 $("#es-analisar").onclick = async () => {
   const b = $("#es-analisar"); b.disabled = true; $("#es-barra").style.display = "";
   try {
     const job = (await api("/api/audio/analisar", { sessao: S })).job;
     const r = await esperarJob(job, (j) => { $("#es-barra i").style.width = Math.max(3, j.progresso * 100) + "%"; $("#es-msg").textContent = j.msg; });
     desenharOnda(r);
-    $("#es-espectro").src = r.espectrograma; $("#es-espectro").style.display = "";
+    mostrarEspectrograma("es-espectro", r.espectrograma);
     const NM = { voz: "🗣 voz", batida_paisagem: "💊🌧 batida + paisagens", musica: "🎵 música", subliminar: "🤫 subliminar", total: "🎧 total" };
     $("#es-niveis").innerHTML = Object.entries(r.niveis).map(([k, v]) => `<div class="nivel"><b>${NM[k] || k}</b><span>${v.rms_db} dB</span> <span class="dica">RMS · pico ${v.pico_db} dB</span></div>`).join("");
     $("#es-audio").src = r.url; $("#es-audio").style.display = "";
@@ -1906,7 +1916,7 @@ function mostrarClone(r) {
     ys.forEach((y, i) => { const px = X(xs[i]), py = Y(y); i ? x.lineTo(px, py) : x.moveTo(px, py); }); x.stroke(); x.shadowBlur = 0;
   }
   x.fillStyle = "#a7a3d6"; x.font = "20px Bahnschrift"; x.fillText("pontos = medido · linha = dose clonada", 24, 26);
-  $("#cl-espectro").src = r.espectrograma; $("#cl-espectro").style.display = "";
+  mostrarEspectrograma("cl-espectro", r.espectrograma);
   $("#cl-aplicar").disabled = $("#cl-nova").disabled = !r.etapas.length;
 }
 function aplicarClone() {
