@@ -30,3 +30,5 @@ PROGRAMA/**/__pycache__/
 *.wav
 *.exe
 *.pyc
+instalador_gerado/
+_build_instalador/
