@@ -1,0 +1,20 @@
+{
+  "entrada": "PROGRAMA/app/main.py",
+  "janela": true,
+  "requirements": [
+    "PROGRAMA/requirements.txt"
+  ],
+  "incluir": [
+    "PROGRAMA"
+  ],
+  "excluir": [
+    "testes",
+    ".venv"
+  ],
+  "importar": [
+    "PIL",
+    "numpy",
+    "pyttsx3"
+  ],
+  "nome_dados": "HEM"
+}
