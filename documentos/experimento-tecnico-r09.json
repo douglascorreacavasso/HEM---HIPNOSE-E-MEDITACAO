@@ -1,0 +1,196 @@
+{
+  "treino": 24,
+  "reserva": 18,
+  "episodios": 96,
+  "arestas": 12,
+  "abstencoes": 12,
+  "mae": {
+    "baseline": 1.0029269242657328,
+    "candidato": 0.8600036598547259,
+    "oracle": 0.8600036598547259
+  },
+  "passesCandidato": 24,
+  "passesGrid": 72,
+  "rows": [
+    {
+      "perfil": "constante",
+      "seed": 110,
+      "baseline": 0.0005074407377385626,
+      "candidato": 0.0005074407377385626,
+      "oracle": 0.0005074407377385626,
+      "passes": 1,
+      "absteve": true,
+      "quadrosWav": 18345
+    },
+    {
+      "perfil": "constante",
+      "seed": 111,
+      "baseline": 0.002603137234608255,
+      "candidato": 0.002603137234608255,
+      "oracle": 0.002603137234608255,
+      "passes": 1,
+      "absteve": true,
+      "quadrosWav": 19139
+    },
+    {
+      "perfil": "constante",
+      "seed": 112,
+      "baseline": 0.0007398811850762854,
+      "candidato": 0.0007398811850762854,
+      "oracle": 0.0007398811850762854,
+      "passes": 1,
+      "absteve": true,
+      "quadrosWav": 19933
+    },
+    {
+      "perfil": "constante",
+      "seed": 113,
+      "baseline": 0.0018008146970132088,
+      "candidato": 0.0018008146970132088,
+      "oracle": 0.0018008146970132088,
+      "passes": 1,
+      "absteve": true,
+      "quadrosWav": 20727
+    },
+    {
+      "perfil": "constante",
+      "seed": 114,
+      "baseline": 0.009357037375913535,
+      "candidato": 0.009357037375913535,
+      "oracle": 0.009357037375913535,
+      "passes": 1,
+      "absteve": true,
+      "quadrosWav": 16758
+    },
+    {
+      "perfil": "constante",
+      "seed": 115,
+      "baseline": 0.004245151454636442,
+      "candidato": 0.004245151454636442,
+      "oracle": 0.004245151454636442,
+      "passes": 1,
+      "absteve": true,
+      "quadrosWav": 17551
+    },
+    {
+      "perfil": "transiente",
+      "seed": 110,
+      "baseline": 2.7967105613166723,
+      "candidato": 2.377604551637642,
+      "oracle": 2.377604551637642,
+      "passes": 2,
+      "absteve": false,
+      "quadrosWav": 18345
+    },
+    {
+      "perfil": "transiente",
+      "seed": 111,
+      "baseline": 3.0397343933900665,
+      "candidato": 2.610454317067326,
+      "oracle": 2.610454317067326,
+      "passes": 2,
+      "absteve": false,
+      "quadrosWav": 19139
+    },
+    {
+      "perfil": "transiente",
+      "seed": 112,
+      "baseline": 3.654812564337675,
+      "candidato": 3.186417333485977,
+      "oracle": 3.186417333485977,
+      "passes": 2,
+      "absteve": false,
+      "quadrosWav": 19933
+    },
+    {
+      "perfil": "transiente",
+      "seed": 113,
+      "baseline": 1.1498052450693557,
+      "candidato": 0.8079085758692699,
+      "oracle": 0.8079085758692699,
+      "passes": 2,
+      "absteve": false,
+      "quadrosWav": 20727
+    },
+    {
+      "perfil": "transiente",
+      "seed": 114,
+      "baseline": 4.608018078326182,
+      "candidato": 4.091020626534721,
+      "oracle": 4.091020626534721,
+      "passes": 2,
+      "absteve": false,
+      "quadrosWav": 16758
+    },
+    {
+      "perfil": "transiente",
+      "seed": 115,
+      "baseline": 2.0398269866961947,
+      "candidato": 1.642883665143085,
+      "oracle": 1.642883665143085,
+      "passes": 2,
+      "absteve": false,
+      "quadrosWav": 17551
+    },
+    {
+      "perfil": "alternado",
+      "seed": 110,
+      "baseline": 0.13881798250262278,
+      "candidato": 0.13881798250262278,
+      "oracle": 0.13881798250262278,
+      "passes": 1,
+      "absteve": true,
+      "quadrosWav": 18345
+    },
+    {
+      "perfil": "alternado",
+      "seed": 111,
+      "baseline": 0.03683161699749604,
+      "candidato": 0.03683161699749604,
+      "oracle": 0.03683161699749604,
+      "passes": 1,
+      "absteve": true,
+      "quadrosWav": 19139
+    },
+    {
+      "perfil": "alternado",
+      "seed": 112,
+      "baseline": 0.17352706826728692,
+      "candidato": 0.17352706826728692,
+      "oracle": 0.17352706826728692,
+      "passes": 1,
+      "absteve": true,
+      "quadrosWav": 19933
+    },
+    {
+      "perfil": "alternado",
+      "seed": 113,
+      "baseline": 0.09675461728485857,
+      "candidato": 0.09675461728485857,
+      "oracle": 0.09675461728485857,
+      "passes": 1,
+      "absteve": true,
+      "quadrosWav": 20727
+    },
+    {
+      "perfil": "alternado",
+      "seed": 114,
+      "baseline": 0.06004470676696805,
+      "candidato": 0.06004470676696805,
+      "oracle": 0.06004470676696805,
+      "passes": 1,
+      "absteve": true,
+      "quadrosWav": 16758
+    },
+    {
+      "perfil": "alternado",
+      "seed": 115,
+      "baseline": 0.2385473531428275,
+      "candidato": 0.2385473531428275,
+      "oracle": 0.2385473531428275,
+      "passes": 1,
+      "absteve": true,
+      "quadrosWav": 17551
+    }
+  ]
+}

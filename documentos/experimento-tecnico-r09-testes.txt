@@ -1,0 +1,1 @@
+PASS — bancada focal Python 3.12, código nativo oficial, memória GEP SQLite. Holdout executado sem gravação no grafo.
