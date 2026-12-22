@@ -9,6 +9,7 @@ Revisao 15/11 (doug: "tem que ser um programa no Windows, nao um navegador"):
   - o motor (servidor local 127.0.0.1) roda dentro do mesmo processo e fecha junto
     com a janela;
   - porta propria 47861 (a 8765 e usada por outro programa do doug);
+  - no Windows nunca abre no navegador: se a janela nativa falhar, avisa o motivo;
   - se o pywebview faltar (Linux/macOS sem as bibliotecas), cai para uma janela de
     aplicativo do Chrome/Edge.
 
@@ -26,6 +27,14 @@ if sys.stdout is None or sys.stderr is None or os.path.basename(sys.executable).
         os.replace(_reg, _reg + ".antigo")
     sys.stdout = sys.stderr = open(_reg, "a", encoding="utf-8", buffering=1)
 sys.path.insert(0, AQUI)
+if os.name == "nt":
+    # programas auxiliares (ffmpeg, PowerShell) rodam escondidos, sem janela preta piscando
+    class _PopenEscondido(subprocess.Popen):
+        def __init__(self, *args, **kw):
+            if len(args) < 14:   # creationflags nao veio por posicao
+                kw["creationflags"] = kw.get("creationflags", 0) | subprocess.CREATE_NO_WINDOW
+            super().__init__(*args, **kw)
+    subprocess.Popen = _PopenEscondido
 PORTA = int(os.environ.get("AUTOHIPNOSE_PORTA", "47861"))
 ICONE = os.path.join(AQUI, "web", "icone.ico")
 TITULO = "HIPNO·LAB — Estúdio de Transe"
@@ -74,6 +83,14 @@ def janela_navegador(url):
     return None
 
 
+def avisar_sem_janela():
+    """Windows: diz por que a janela nao abriu, em vez de cair no navegador."""
+    import ctypes
+    ctypes.windll.user32.MessageBoxW(None, "Não foi possível abrir a janela do HEM.\n\n" + ERRO_JANELA[0] +
+                                     "\n\nReinstale o programa ou instale o Microsoft Edge WebView2 Runtime.", TITULO, 0x10)
+
+
+ERRO_JANELA = [""]
 AO_FECHAR = []   # funcoes chamadas quando o usuario fecha a janela
 
 
@@ -81,7 +98,8 @@ def janela_nativa(url):
     """Janela nativa. Retorna quando o usuario fecha a janela. False se nao deu."""
     try:
         import webview
-    except Exception:
+    except Exception as e:
+        ERRO_JANELA[0] = str(e)
         return False
     if os.name == "nt":   # identidade propria na barra de tarefas (agrupa e usa o icone do HIPNO-LAB)
         try:
@@ -144,7 +162,7 @@ def main():
         if not sem_janela:
             url = f"http://127.0.0.1:{PORTA}/"
             if not janela_nativa(url):
-                janela_navegador(url)
+                avisar_sem_janela() if os.name == "nt" else janela_navegador(url)
         return
     import servidor
     try:
@@ -170,6 +188,9 @@ def main():
     AO_FECHAR.append(encerrar)
     try:
         if not janela_nativa(url):
+            if os.name == "nt":
+                avisar_sem_janela()
+                return
             # sem pywebview: janela de app do navegador + desligamento pelo vigia
             janela_navegador(url)
             servidor.servir_vigia(srv)

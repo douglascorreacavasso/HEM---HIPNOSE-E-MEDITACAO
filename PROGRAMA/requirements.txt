@@ -5,6 +5,9 @@ numpy>=1.24
 imageio>=2.31
 imageio-ffmpeg>=0.4.9
 
+# Janela propria do programa no Windows (obrigatorio la; sem isto nao abre):
+pywebview>=6.2,<7; sys_platform == "win32"
+
 # Voz offline (Windows SAPI5). Se falhar, o programa roda sem voz:
 pyttsx3>=2.90
 

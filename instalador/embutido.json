@@ -1,6 +1,7 @@
 {
   "entrada": "PROGRAMA/app/main.py",
   "janela": true,
+  "icone": "PROGRAMA/app/web/icone.ico",
   "requirements": [
     "PROGRAMA/requirements.txt"
   ],
@@ -14,7 +15,8 @@
   "importar": [
     "PIL",
     "numpy",
-    "pyttsx3"
+    "pyttsx3",
+    "webview"
   ],
   "nome_dados": "HEM"
 }

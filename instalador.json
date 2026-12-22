@@ -1,9 +1,11 @@
 {
   "app_id": "DouglasCorreaCavasso.HEM",
   "nome": "HEM Hipnose e Meditacao",
-  "versao": "0.1.0",
+  "versao": "0.1.1",
   "modo": "pronto",
   "executavel": "HEM.exe",
+  "icone": "PROGRAMA/app/web/icone.ico",
+  "webview2": true,
   "pronto": {
     "comando": "./instalador/build_embutido.ps1",
     "pasta_saida": "dist/HEM"
