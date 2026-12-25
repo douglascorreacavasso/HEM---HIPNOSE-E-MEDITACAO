@@ -1,0 +1,49 @@
+{
+  "candidate": {
+    "dom": true,
+    "aria": true,
+    "dragBinding": true,
+    "frameless": true,
+    "round": true,
+    "resizeEdges": true,
+    "resizeBounds": true,
+    "max": true,
+    "workarea": true,
+    "restore": true,
+    "keyboard": true,
+    "min": true
+  },
+  "installed": {
+    "dom": true,
+    "aria": true,
+    "dragBinding": true,
+    "frameless": true,
+    "round": true,
+    "resizeEdges": true,
+    "resizeBounds": true,
+    "max": true,
+    "workarea": true,
+    "restore": true,
+    "keyboard": true,
+    "min": true
+  },
+  "local": {
+    "before": {
+      "entry": "d32700bcb500f74654c8d63ae3697121ac9ac8dd1187f68c4bec101fcc6487ed",
+      "launcher": "adbdbb9daf7cad881e792ce81a7533e3ec2043af974b298f670d4d93bf323d9c",
+      "version": "0.1.1"
+    },
+    "no_audio_or_therapy": true,
+    "only_shell_source": true,
+    "after": {
+      "entry": "1026c31359019599878273904837f884f6f06fec34f2244ac59c773ac5817eb4",
+      "launcher": "adbdbb9daf7cad881e792ce81a7533e3ec2043af974b298f670d4d93bf323d9c",
+      "qa": "a4fd57a3ecc4e4507e3d0b966e38071de580195f644634d50c6b547904ec750b",
+      "shell": "a1d5071f5e26eb9578f000dda960c7d20cd9f8a11d12fad90ba8f8834a31033a",
+      "version": "0.1.1"
+    },
+    "rollback_exact": true
+  },
+  "final_fixture_qa_sha": "24cfa8d6e3eac5f3c362e9ac1cbdc0308ecbf84ecdad18de04aac890b010035c",
+  "screenshot": "b93b71690020b0393e5a41f5e198a4de86703aa4a772e0c8e35a521b210afe9c"
+}
