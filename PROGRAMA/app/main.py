@@ -17,6 +17,12 @@ Interface antiga (Tkinter): python app/main_classico.py
 """
 import os, sys, subprocess, webbrowser, threading, json
 
+if __name__=="__main__" and os.environ.get("HEM_WINDOW_QA"):
+    sys.argv=[sys.argv[0],os.environ["HEM_WINDOW_QA"]]
+    from qa_shell import run as shell_qa
+    shell_qa(sys.argv[1])
+    raise SystemExit(0)
+
 AQUI = os.path.dirname(os.path.abspath(__file__))
 # aberto pelo atalho (pythonw, sem console): avisos e erros vao para um registro
 if sys.stdout is None or sys.stderr is None or os.path.basename(sys.executable).lower() == "pythonw.exe":
@@ -109,8 +115,10 @@ def janela_nativa(url):
             pass
     dados = os.path.join(os.environ.get("LOCALAPPDATA", os.path.expanduser("~")), "HipnoLab", "janela")
     os.makedirs(dados, exist_ok=True)
+    from shell_window import options as shell_options,attach as attach_shell
     win = webview.create_window(TITULO, url, width=1440, height=920, min_size=(1000, 680),
-                                background_color="#05040d", text_select=True)
+                                background_color="#05040d", text_select=True, **shell_options())
+    desktop_shell = attach_shell(win)
 
     # o icone vai pelo webview.start(icon=...): o proprio pywebview poe na janela e
     # na barra de tarefas. (Revisao 15/11: trocar o icone pelo evento 'shown' travava
