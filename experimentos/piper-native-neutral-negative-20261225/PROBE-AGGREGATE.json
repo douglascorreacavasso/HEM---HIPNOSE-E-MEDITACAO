@@ -1,0 +1,45 @@
+{
+  "gates": {
+    "native_worker": true,
+    "format": true,
+    "duration": true,
+    "non_silent": true,
+    "secondary_asr": false,
+    "offline": false,
+    "model_unchanged": true,
+    "source_unchanged": true
+  },
+  "passed": false,
+  "model": "rhasspy/piper-voices@4ddc3e5fe132918785d98c0c8c7d6ca295c0034c/pt_BR-faber-medium",
+  "model_files": {
+    "pt_BR-faber-medium.onnx": "858555e3a064209c57088fe6bd70c4c3dc54d03eaa00c45d5ecaf43a33f95aa7",
+    "pt_BR-faber-medium.onnx.json": "7e694de195ae3fc36dd732c445eb04fb49b649854893cb5506b978f0d50a1d6f"
+  },
+  "piper": "1.6.0",
+  "onnxruntime": "1.28.0",
+  "elapsed_s": 7.74323020002339,
+  "worker": [
+    {
+      "returncode": 0,
+      "guard": true,
+      "worker_ok": true,
+      "manifest_items": 1
+    }
+  ],
+  "duration_s": 2.2871655328798184,
+  "rate": 22050,
+  "frames": 50432,
+  "channels": 1,
+  "sample_bytes": 2,
+  "rms": 4147.044723239456,
+  "expected": "O caderno verde está sobre a mesa.",
+  "secondary_asr": "O caderno vê de estar sobre a mesa.",
+  "wer": 0.42857142857142855,
+  "fixture_sha": "d25437ed330f72e83eb10390e7a8fd047e0a864862b6a07c8b48b2c31926e85a",
+  "offline_attempts": [
+    "socket.__new__"
+  ],
+  "stable_changed": false,
+  "training": false,
+  "audio_exported": false
+}
