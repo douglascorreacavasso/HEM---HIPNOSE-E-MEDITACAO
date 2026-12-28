@@ -64,8 +64,8 @@ def _tem_piper_aqui():
 
 
 # 1o a propria .venv (Windows/Linux/macOS), depois a venv do Orfeu
-PIPER_PY = sys.executable if _tem_piper_aqui() else next((c for c in _CANDIDATOS_PY if c and os.path.exists(c)), None)
-PIPER_VOZES = next((c for c in _CANDIDATOS_VOZES if c and os.path.isdir(c)), None)
+PIPER_PY = None if os.environ.get("HEM_QA_ISOLADO")=="1" else sys.executable if _tem_piper_aqui() else next((c for c in _CANDIDATOS_PY if c and os.path.exists(c)), None)
+PIPER_VOZES = None if os.environ.get("HEM_QA_ISOLADO")=="1" else next((c for c in _CANDIDATOS_VOZES if c and os.path.isdir(c)), None)
 _PIPER_WORKER = os.path.join(_AQUI, "piper_worker.py")
 NEURAIS = {
     "neural_faber": dict(arquivo="pt_BR-faber-medium.onnx", genero="male", onecore="Microsoft Daniel",
@@ -90,9 +90,9 @@ for _k in NEURAIS:
 
 # ---- voz XTTS v2 (Coqui): pronuncia portugues muito melhor; pesada (GPU) e
 # respeita a trava de processo pesado. Python com o pacote TTS = venv do Orfeu.
-XTTS_PY = next((c for c in [os.environ.get("AUTOHIPNOSE_XTTS_PY", ""),
+XTTS_PY = None if os.environ.get("HEM_QA_ISOLADO")=="1" else next((c for c in [os.environ.get("AUTOHIPNOSE_XTTS_PY", ""),
                             r"E:\ORFEU_TRABALHO\ORFEU\venv\Scripts\python.exe"] if c and os.path.exists(c)), None)
-XTTS_PASTA = next((c for c in [os.environ.get("AUTOHIPNOSE_XTTS_MODELO", ""),
+XTTS_PASTA = None if os.environ.get("HEM_QA_ISOLADO")=="1" else next((c for c in [os.environ.get("AUTOHIPNOSE_XTTS_MODELO", ""),
                                r"E:\MODELOS_AI\coqui\tts\tts_models--multilingual--multi-dataset--xtts_v2"]
                    if c and os.path.exists(os.path.join(c, "model.pth")) and os.path.exists(os.path.join(c, "tos_agreed.txt"))), None)
 _XTTS_WORKER = os.path.join(_AQUI, "xtts_worker.py")

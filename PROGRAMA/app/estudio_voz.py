@@ -21,7 +21,7 @@ import numpy as np
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.environ.get("AUTOHIPNOSE_RAIZ") or os.path.dirname(AQUI)
 ARQ_DICIONARIO = os.path.join(RAIZ, "dados", "pronuncia.json")
-WHISPER_PY = next((c for c in [os.environ.get("AUTOHIPNOSE_WHISPER_PY", ""),
+WHISPER_PY = None if os.environ.get("HEM_QA_ISOLADO")=="1" else next((c for c in [os.environ.get("AUTOHIPNOSE_WHISPER_PY", ""),
                                r"C:\Users\Douglas\Downloads\ARCH-NEURAL 3D-MNLS v3\.venv\Scripts\python.exe"]
                    if c and os.path.exists(c)), None)
 _SEM_JANELA = 0x08000000 if os.name == "nt" else 0

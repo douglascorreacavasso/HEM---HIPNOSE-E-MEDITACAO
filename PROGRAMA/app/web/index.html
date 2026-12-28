@@ -184,6 +184,14 @@
           </div>
           <label class="campo mt">Objetivo da sessão (usado nas sugestões)<input type="text" data-bind="objetivo" placeholder="ex.: eu durmo fundo e acordo descansado"></label>
         </div>
+        <div class="painel mt" id="cain-pausa">
+          <h3>Pausa textual · CAIN R24</h3>
+          <p class="dica">Roteiro de leitura voluntária, sem finalidade clínica, áudio, hipnose ou efeitos visuais. Use em lugar seguro e encerre quando quiser.</p>
+          <div class="linha"><label>Preferência <select id="cain-pa-goal"><option value="general">Geral</option><option value="relax">Pausa</option><option value="focus">Atenção cotidiana</option><option value="rest">Descanso</option></select></label>
+          <label>Duração <select id="cain-pa-secs"><option value="60">60 s</option><option value="90">90 s</option><option value="120">120 s</option></select></label>
+          <button class="bt" id="cain-pa-gen">Criar roteiro e alternativas</button></div>
+          <div role="status" id="cain-pa-status"></div><div id="cain-pa-results"></div>
+        </div>
         <div class="mt" id="lista-frases"></div>
         <div class="dica" id="fr-info"></div>
       </section>
@@ -712,5 +720,6 @@
 <script src="/web/app.js"></script>
 <script src="/web/guia.js"></script>
 <script src="/web/guia-ui.js"></script>
+<script src="/web/cain-pausa.js"></script>
 </body>
 </html>

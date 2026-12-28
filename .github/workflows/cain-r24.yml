@@ -1,0 +1,24 @@
+name: HEM CAIN R24 text contracts
+on:
+  push:
+    branches: ['candidate/hem-cain-r24']
+  pull_request:
+    paths:
+      - 'PROGRAMA/app/cain*'
+      - 'PROGRAMA/testes/test_cain_pausa.py'
+      - '.github/workflows/cain-r24.yml'
+jobs:
+  text-contract:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            PROGRAMA/app
+            PROGRAMA/testes
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python PROGRAMA/testes/test_cain_pausa.py
+      - run: node --check PROGRAMA/app/web/cain-pausa.js
