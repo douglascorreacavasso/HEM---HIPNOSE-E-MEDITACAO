@@ -30,7 +30,7 @@ import os, sys, json, math, time, hashlib, sqlite3, threading
 AQUI = os.path.dirname(os.path.abspath(__file__))
 _GEP_DIR = r"C:\Users\Douglas\Downloads\ARCH-NEURAL 3D-MNLS v3\FORJA\CONTRATO_GRAFO_PROGRAMAS"
 _LOCAL_GEP = os.path.join(AQUI, "_gep_contrato")      # copia da biblioteca para rodar em outro PC
-for _p in (_GEP_DIR, _LOCAL_GEP):
+for _p in ((_LOCAL_GEP,) if os.environ.get("HEM_QA_ISOLADO")=="1" else (_GEP_DIR, _LOCAL_GEP)):
     if os.path.exists(os.path.join(_p, "gep.py")) and _p not in sys.path:
         sys.path.insert(0, _p)
         break

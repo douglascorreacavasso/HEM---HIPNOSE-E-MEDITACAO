@@ -11,3 +11,6 @@ O código-fonte original do aplicativo desktop está em [PROGRAMA/](PROGRAMA/). 
 ## English
 
 Official HIPNO·LAB repository: local application source, voices and research. The experimental preference lab (`preferencias/index.html`) compares static visual, text and quiet practices without clinical claims. Open it in a modern browser after downloading the source; responses stay in memory, separated by goal, with optional JSON export and import (schemas 1 and 2). Never use while driving. Desktop source is in `PROGRAMA/`; see its original manual. Session library includes recoverable trash, collision protection and atomic saves. Test packages are produced by [GitHub Actions](https://github.com/douglascorreacavasso/HEM---HIPNOSE-E-MEDITACAO/actions/workflows/hem-testes.yml) after regression tests pass. Extract the inner ZIP to a new folder; Python 3.10+ and internet for first setup are required. Standalone installers and real-device tests are not approved. See the documentation and history above.
+
+## Candidato 0.1.2 — rotas textuais CAIN R24
+[Documentação e limites](CAIN-R24-HEM.md). Pausas textuais inéditas, sem tratamento clínico, áudio ou indução; avaliação estética isolada. A função de reprodução e sessões anteriores permanecem intactas.

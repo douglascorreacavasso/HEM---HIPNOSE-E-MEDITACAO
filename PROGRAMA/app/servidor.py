@@ -1229,6 +1229,29 @@ class Handler(BaseHTTPRequestHandler):
                 return self._json(apagar_sessao(p.get("arquivo", "")))
             if r == "/api/sessao/magica":
                 return self._json(sessao_magica(p))
+            if r in ("/api/cain/pausa","/api/cain/pausa/feedback","/api/cain/pausa/guardar"):
+                porta=self.server.server_address[1];host=self.headers.get("Host","")
+                if host not in (f"127.0.0.1:{porta}",f"localhost:{porta}") or self.headers.get("Origin")!="http://"+host or self.headers.get("X-HEM-Action")!="cain-text" or self.headers.get("Content-Type","").split(";")[0].strip().lower()!="application/json":
+                    return self._json({"erro":"Ação permitida somente na interface local"},403)
+                import cain_pausa as CP
+                if r=="/api/cain/pausa":
+                    goal=p.get("goal","general");duration=p.get("seconds",60);n=p.get("n",3)
+                    if goal not in CP.GOALS or type(duration) is not int or duration not in (60,90,120) or type(n) is not int or not 1<=n<=3:raise ValueError("Opções fora dos limites")
+                    try: result=CP.variants(RAIZ,goal,duration,n)
+                    except (OSError,ValueError,ImportError,TimeoutError) as ex:
+                        if n==1: raise
+                        result=CP.variants(RAIZ,goal,duration,1)
+                    return self._json({"variants":result})
+                if r.endswith("/feedback"):return self._json(CP.feedback(RAIZ,p.get("id"),p.get("useful")))
+                duration,steps=CP.load(RAIZ,p.get("id"))
+                # Save a separate text-only artifact, never a playable hypnosis session.
+                pasta=os.path.join(RAIZ,"cain-r24","roteiros")
+                os.makedirs(pasta,exist_ok=True)
+                cam=os.path.join(pasta,"pausa-"+uuid.uuid4().hex+".txt")
+                with open(cam,"x",encoding="utf-8") as f:
+                    f.write("Pausa textual voluntária ("+str(duration)+" s planejados), sem finalidade clínica.\\n\\n")
+                    for step in steps:f.write(str(step["seconds"])+" s — "+step["text"]+"\\n")
+                return self._json({"arquivo":_rel(cam),"duration":duration})
             if r == "/api/roteiro":
                 out = []
                 for fr in RI.roteiro_inducao(str(p.get("objetivo", ""))[:300],
