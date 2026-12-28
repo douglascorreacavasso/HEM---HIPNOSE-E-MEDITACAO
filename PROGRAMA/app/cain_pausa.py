@@ -1,7 +1,7 @@
 """Original, optional, ordinary textual pause. No induction, diagnosis, voice, sound or flashing."""
 from pathlib import Path
 from contextlib import closing
-import hashlib,json,os,sqlite3,subprocess,uuid,random
+import hashlib,json,os,sqlite3,subprocess,uuid,random,shutil
 P=Path(__file__).parent/"cain_r24"
 BLOCKS=[
  ("Se estiver em um lugar seguro, reserve este momento para uma pausa. Você pode parar quando quiser.",
@@ -21,6 +21,10 @@ GOALS=("general","relax","focus","rest")
 def sha(x):return hashlib.sha256(json.dumps(x,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
 def call(path,data):
     n=Path(os.environ.get("ProgramFiles",r"C:\\Program Files"))/"nodejs/node.exe"
+    if os.name!="nt":
+        found=shutil.which("node")
+        if not found:raise ValueError("Node.js local indisponível")
+        n=Path(found).resolve()
     if not n.is_file():raise ValueError("Node.js local indisponível")
     for rel,h in json.loads((P/"MANIFEST.json").read_text(encoding="utf8")).items():
         f=(P/rel).resolve()
